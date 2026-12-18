@@ -7556,7 +7556,5380 @@
    "coord_source": "Weedmaps listing",
    "miles": 513.8,
    "minutes": 575
+  },
+  "w:d-s-nugs": {
+   "name": "D's Nugs",
+   "city": "Detroit",
+   "lat": 42.41349,
+   "lon": -83.02304,
+   "coord_source": "Weedmaps listing",
+   "miles": 44.5,
+   "minutes": 57
+  },
+  "d:blow": {
+   "name": "Blow Cannabis",
+   "city": "New Buffalo",
+   "lat": 41.7602819,
+   "lon": -86.799663,
+   "coord_source": "Dutchie listing",
+   "miles": 209.3,
+   "minutes": 241
+  },
+  "d:jars-new-buffalo-rec": {
+   "name": "JARS Cannabis - New Buffalo US-12",
+   "city": "New Buffalo",
+   "lat": 41.7609989,
+   "lon": -86.7988513,
+   "coord_source": "Dutchie listing",
+   "miles": 209.4,
+   "minutes": 242
+  },
+  "d:bowdega-new-buffalo": {
+   "name": "Bowdega Cannabis Store - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.78857,
+   "lon": -86.757235,
+   "coord_source": "Weedmaps listing",
+   "miles": 212.6,
+   "minutes": 238
+  },
+  "d:timber-cannabis-co-new-buffalo": {
+   "name": "Timber Cannabis Co. - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7640692,
+   "lon": -86.79452789999999,
+   "coord_source": "Dutchie listing",
+   "miles": 209.5,
+   "minutes": 241
+  },
+  "d:vibe-new-buffalo": {
+   "name": "Vibe New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.765056,
+   "lon": -86.79350199999999,
+   "coord_source": "Dutchie listing",
+   "miles": 209.4,
+   "minutes": 241
+  },
+  "d:trapperz-alley-new-buffalo": {
+   "name": "Trapperz Alley - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.764687,
+   "lon": -86.792687,
+   "coord_source": "Dutchie listing",
+   "miles": 209.4,
+   "minutes": 241
+  },
+  "d:supergood-new-buffalo": {
+   "name": "Supergood New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.765598,
+   "lon": -86.7917756,
+   "coord_source": "Dutchie listing",
+   "miles": 209.4,
+   "minutes": 241
+  },
+  "d:trap-stars-nb-checkout": {
+   "name": "Trap Stars",
+   "city": "New Buffalo",
+   "lat": 41.76564700000001,
+   "lon": -86.7914922,
+   "coord_source": "Dutchie listing",
+   "miles": 209.4,
+   "minutes": 241
+  },
+  "d:the-trap-cannabis-co-new-buffalo": {
+   "name": "The Trap Cannabis Co - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7661073,
+   "lon": -86.7911856,
+   "coord_source": "Dutchie listing",
+   "miles": 209.4,
+   "minutes": 241
+  },
+  "d:elevated-exotics-new-buffalo": {
+   "name": "Elevated Exotics - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7652028,
+   "lon": -86.79025229999999,
+   "coord_source": "Dutchie listing",
+   "miles": 209.4,
+   "minutes": 241
+  },
+  "d:lume-cannabis-co-new-buffalo": {
+   "name": "Lume Cannabis Co. (New Buffalo)",
+   "city": "New Buffalo",
+   "lat": 41.7669793,
+   "lon": -86.790669,
+   "coord_source": "Dutchie listing",
+   "miles": 209.2,
+   "minutes": 241
+  },
+  "d:dispo-new-buffalo": {
+   "name": "Dispo New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.769304,
+   "lon": -86.786487,
+   "coord_source": "Weedmaps listing",
+   "miles": 209.0,
+   "minutes": 241
+  },
+  "d:dacut-new-buffalo": {
+   "name": "DACUT - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.76982,
+   "lon": -86.78667,
+   "coord_source": "Weedmaps listing",
+   "miles": 209.0,
+   "minutes": 241
+  },
+  "d:refinery-new-buffalo": {
+   "name": "The Refinery (New Buffalo)",
+   "city": "New Buffalo",
+   "lat": 41.7704818,
+   "lon": -86.78591519999999,
+   "coord_source": "Dutchie listing",
+   "miles": 208.9,
+   "minutes": 241
+  },
+  "d:new-buffalo-dispensary-menu": {
+   "name": "Backpack Boyz - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7705473,
+   "lon": -86.7853911,
+   "coord_source": "Dutchie listing",
+   "miles": 208.9,
+   "minutes": 241
+  },
+  "d:kush-e-mart-new-buffalo": {
+   "name": "Kush E Mart - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7716125,
+   "lon": -86.7841414,
+   "coord_source": "Dutchie listing",
+   "miles": 208.8,
+   "minutes": 240
+  },
+  "d:high-society-new-buffalo": {
+   "name": "High Society - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7718049,
+   "lon": -86.78399139999999,
+   "coord_source": "Dutchie listing",
+   "miles": 208.7,
+   "minutes": 240
+  },
+  "d:the-plug-new-buffalo-mi": {
+   "name": "The Plug New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7746486,
+   "lon": -86.7796743,
+   "coord_source": "Dutchie listing",
+   "miles": 209.0,
+   "minutes": 241
+  },
+  "d:new-buffalo": {
+   "name": "New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7741716,
+   "lon": -86.77900620000001,
+   "coord_source": "Dutchie listing",
+   "miles": 209.0,
+   "minutes": 241
+  },
+  "d:mint-cannabis-new-buffalo": {
+   "name": "The Mint - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7939302,
+   "lon": -86.74391539999999,
+   "coord_source": "Dutchie listing",
+   "miles": 211.8,
+   "minutes": 237
+  },
+  "d:supergood-new-buffalo-exit-1": {
+   "name": "Supergood New Buffalo Exit 1",
+   "city": "New Buffalo",
+   "lat": 41.7939302,
+   "lon": -86.74391539999999,
+   "coord_source": "Dutchie listing",
+   "miles": 211.8,
+   "minutes": 237
+  },
+  "d:information-entropy-new-buffalo": {
+   "name": "Information Entropy - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7940614,
+   "lon": -86.7436439,
+   "coord_source": "Dutchie listing",
+   "miles": 211.8,
+   "minutes": 237
+  },
+  "d:urb-cannabis-new-buffalo": {
+   "name": "URB Cannabis - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7715009,
+   "lon": -86.733111,
+   "coord_source": "Dutchie listing",
+   "miles": 206.1,
+   "minutes": 237
+  },
+  "d:jars-new-buffalo-obrien": {
+   "name": "JARS Cannabis - New Buffalo Exit 1",
+   "city": "New Buffalo",
+   "lat": 41.7719141,
+   "lon": -86.7313975,
+   "coord_source": "Dutchie listing",
+   "miles": 206.0,
+   "minutes": 237
+  },
+  "d:the-bloomery-new-buffalo": {
+   "name": "The Bloomery – New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7720178,
+   "lon": -86.7302102,
+   "coord_source": "Dutchie listing",
+   "miles": 206.0,
+   "minutes": 237
+  },
+  "d:border-buds1": {
+   "name": "Border Buds",
+   "city": "New Buffalo",
+   "lat": 41.76844,
+   "lon": -86.72734,
+   "coord_source": "Dutchie listing",
+   "miles": 205.7,
+   "minutes": 236
+  },
+  "d:king-of-budz-new-buffalo": {
+   "name": "King of Budz - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.770137,
+   "lon": -86.727558,
+   "coord_source": "Weedmaps listing",
+   "miles": 205.7,
+   "minutes": 236
+  },
+  "d:house-of-dank-new-buffalo": {
+   "name": "House of Dank Recreational Cannabis - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.769593,
+   "lon": -86.726826,
+   "coord_source": "Dutchie listing",
+   "miles": 205.7,
+   "minutes": 236
+  },
+  "d:gramz-new-buffalo": {
+   "name": "Gramz - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.778042,
+   "lon": -86.729827,
+   "coord_source": "Weedmaps listing",
+   "miles": 212.2,
+   "minutes": 237
+  },
+  "d:puff-new-buffalo": {
+   "name": "PUFF New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7783758,
+   "lon": -86.7287343,
+   "coord_source": "Dutchie listing",
+   "miles": 212.2,
+   "minutes": 237
+  },
+  "d:rolling-embers-rec-menu": {
+   "name": "Rolling Embers - Rec Menu",
+   "city": "New Buffalo",
+   "lat": 41.7704303,
+   "lon": -86.72617489999999,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:rolling-embers": {
+   "name": "Rolling Embers",
+   "city": "New Buffalo",
+   "lat": 41.7704303,
+   "lon": -86.72617489999999,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:new-buffalo-cannabis-club": {
+   "name": "New Buffalo - Cannabis Club",
+   "city": "New Buffalo",
+   "lat": 41.7634451,
+   "lon": -86.7243508,
+   "coord_source": "Dutchie listing",
+   "miles": 205.2,
+   "minutes": 235
+  },
+  "d:uniq-cannabis-new-buffalo": {
+   "name": "Uniq Cannabis New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.799658,
+   "lon": -86.7024687,
+   "coord_source": "Dutchie listing",
+   "miles": 210.7,
+   "minutes": 235
+  },
+  "d:pure-new-buffalo": {
+   "name": "Pure New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7996523,
+   "lon": -86.7015176,
+   "coord_source": "Dutchie listing",
+   "miles": 210.7,
+   "minutes": 236
+  },
+  "d:mango-cannabis-michigan-2": {
+   "name": "Mango Cannabis New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7997648,
+   "lon": -86.7010164,
+   "coord_source": "Dutchie listing",
+   "miles": 210.7,
+   "minutes": 236
+  },
+  "d:the-flower-bowl-new-buffalo": {
+   "name": "The Flower Bowl - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.798567,
+   "lon": -86.69898289999999,
+   "coord_source": "Dutchie listing",
+   "miles": 210.7,
+   "minutes": 235
+  },
+  "d:lifted-craft-cannabis-market": {
+   "name": "Lifted Craft Cannabis Market",
+   "city": "Buchanan",
+   "lat": 41.8206772,
+   "lon": -86.3573454,
+   "coord_source": "Dutchie listing",
+   "miles": 184.6,
+   "minutes": 214
+  },
+  "d:mint-cannabis-buchanan": {
+   "name": "Mint Cannabis – Buchanan",
+   "city": "Buchanan",
+   "lat": 41.8275046,
+   "lon": -86.3592925,
+   "coord_source": "Dutchie listing",
+   "miles": 185.3,
+   "minutes": 214
+  },
+  "d:mi-buchanan-hp": {
+   "name": "High Profile - Buchanan",
+   "city": "Buchanan",
+   "lat": 41.8269149,
+   "lon": -86.35027989999999,
+   "coord_source": "Dutchie listing",
+   "miles": 184.9,
+   "minutes": 214
+  },
+  "d:primitiv-niles-mi": {
+   "name": "Primitiv Group - Niles",
+   "city": "Niles",
+   "lat": 41.8130792,
+   "lon": -86.2484368,
+   "coord_source": "Dutchie listing",
+   "miles": 175.2,
+   "minutes": 207
+  },
+  "d:green-stem-provisioning": {
+   "name": "Green Stem Provisioning",
+   "city": "Niles",
+   "lat": 41.81585159999999,
+   "lon": -86.2484169,
+   "coord_source": "Dutchie listing",
+   "miles": 174.5,
+   "minutes": 207
+  },
+  "d:niles": {
+   "name": "Cookies Niles",
+   "city": "Niles",
+   "lat": 41.8143706,
+   "lon": -86.2475493,
+   "coord_source": "Dutchie listing",
+   "miles": 174.6,
+   "minutes": 207
+  },
+  "d:levels-niles": {
+   "name": "Levels – Niles",
+   "city": "Niles",
+   "lat": 41.81501189999999,
+   "lon": -86.24704799999999,
+   "coord_source": "Dutchie listing",
+   "miles": 174.6,
+   "minutes": 208
+  },
+  "d:joyology-niles": {
+   "name": "Joyology Niles",
+   "city": "Niles",
+   "lat": 41.823556,
+   "lon": -86.248291,
+   "coord_source": "Weedmaps listing",
+   "miles": 174.5,
+   "minutes": 207
+  },
+  "d:releaf-center-niles-rec": {
+   "name": "ReLeaf Center - Niles REC",
+   "city": "Niles",
+   "lat": 41.8551314,
+   "lon": -86.22787880000001,
+   "coord_source": "Dutchie listing",
+   "miles": 177.6,
+   "minutes": 212
+  },
+  "d:nobo-edwardsburg": {
+   "name": "NOBO - Edwardsburg",
+   "city": "Edwardsburg",
+   "lat": 41.7903497,
+   "lon": -86.08479539999999,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:cheech-and-chongs-dispensoria-edwardsburg": {
+   "name": "Cheech & Chong's Dispensoria Edwardsburg",
+   "city": "Edwardsburg",
+   "lat": 41.8005192,
+   "lon": -86.0755293,
+   "coord_source": "Dutchie listing",
+   "miles": 164.3,
+   "minutes": 192
+  },
+  "d:twisted-bee-rec": {
+   "name": "Twisted Bee - REC",
+   "city": "Dowagiac",
+   "lat": 41.9805242,
+   "lon": -86.128186,
+   "coord_source": "Dutchie listing",
+   "miles": 179.7,
+   "minutes": 212
+  },
+  "d:sunset-coast": {
+   "name": "Sunset Coast",
+   "city": "Cassopolis",
+   "lat": 41.9109762,
+   "lon": -85.9950136,
+   "coord_source": "Dutchie listing",
+   "miles": 170.5,
+   "minutes": 202
+  },
+  "d:highatus": {
+   "name": "Highatus",
+   "city": "White Pigeon",
+   "lat": 41.7995545,
+   "lon": -85.75430020000002,
+   "coord_source": "Dutchie listing",
+   "miles": 147.2,
+   "minutes": 175
+  },
+  "d:lrs-3-dispensary": {
+   "name": "Space Station Cannabis Center",
+   "city": "White Pigeon",
+   "lat": 41.7944594,
+   "lon": -85.6598112,
+   "coord_source": "Dutchie listing",
+   "miles": 142.8,
+   "minutes": 169
+  },
+  "d:mi-constantine-hp": {
+   "name": "High Profile - Constantine",
+   "city": "Constantine",
+   "lat": 41.8417204,
+   "lon": -85.6691124,
+   "coord_source": "Dutchie listing",
+   "miles": 145.6,
+   "minutes": 173
+  },
+  "d:harbor-farmz": {
+   "name": "Harbor Farmz - Three Rivers",
+   "city": "Three Rivers",
+   "lat": 41.9370542,
+   "lon": -85.6509275,
+   "coord_source": "Dutchie listing",
+   "miles": 152.8,
+   "minutes": 182
+  },
+  "d:smilez-three-rivers": {
+   "name": "Three Rivers-Smilez",
+   "city": "Three Rivers",
+   "lat": 41.9393725,
+   "lon": -85.653261,
+   "coord_source": "Dutchie listing",
+   "miles": 153.1,
+   "minutes": 182
+  },
+  "d:confluence-cannabis": {
+   "name": "Confluence Cannabis",
+   "city": "Three Rivers",
+   "lat": 41.93744890000001,
+   "lon": -85.650099,
+   "coord_source": "Dutchie listing",
+   "miles": 152.9,
+   "minutes": 182
+  },
+  "d:gramz-cannabis-three-rivers": {
+   "name": "Gramz Cannabis - Three Rivers",
+   "city": "Three Rivers",
+   "lat": 41.945169,
+   "lon": -85.651182,
+   "coord_source": "Weedmaps listing",
+   "miles": 153.3,
+   "minutes": 182
+  },
+  "d:puff-canna-co-sturgis-rec": {
+   "name": "PUFF Sturgis",
+   "city": "Sturgis",
+   "lat": 41.7757437,
+   "lon": -85.42623259999999,
+   "coord_source": "Dutchie listing",
+   "miles": 128.8,
+   "minutes": 152
+  },
+  "d:bloom-city-club-sturgis": {
+   "name": "Bloom City Club (Sturgis)",
+   "city": "Sturgis",
+   "lat": 41.7850882,
+   "lon": -85.4294694,
+   "coord_source": "Dutchie listing",
+   "miles": 129.4,
+   "minutes": 153
+  },
+  "d:urb-cannabis-sturgis": {
+   "name": "URB Cannabis - Sturgis",
+   "city": "Sturgis",
+   "lat": 41.782419,
+   "lon": -85.427513,
+   "coord_source": "Weedmaps listing",
+   "miles": 129.2,
+   "minutes": 153
+  },
+  "d:smilez-sturgis": {
+   "name": "Sturgis-Smilez",
+   "city": "Sturgis",
+   "lat": 41.7870474,
+   "lon": -85.4296182,
+   "coord_source": "Dutchie listing",
+   "miles": 129.5,
+   "minutes": 153
+  },
+  "d:true-leaf-sturgis": {
+   "name": "True Leaf - Sturgis (CLOSED)",
+   "city": "Sturgis",
+   "lat": 41.80741039999999,
+   "lon": -85.4327618,
+   "coord_source": "Dutchie listing",
+   "miles": 131.2,
+   "minutes": 157
+  },
+  "d:timber-cannabis-co-sturgis": {
+   "name": "Timber Cannabis Co. (Sturgis)",
+   "city": "Sturgis",
+   "lat": 41.804863,
+   "lon": -85.42913449999999,
+   "coord_source": "Dutchie listing",
+   "miles": 130.7,
+   "minutes": 156
+  },
+  "d:budder-brothers": {
+   "name": "Budder Brothers",
+   "city": "Burr Oak",
+   "lat": 41.84489809999999,
+   "lon": -85.31707500000002,
+   "coord_source": "Dutchie listing",
+   "miles": 107.5,
+   "minutes": 158
+  },
+  "d:craft-leaf": {
+   "name": "Craft Leaf",
+   "city": "Coldwater",
+   "lat": 41.9271108,
+   "lon": -85.0154572,
+   "coord_source": "Dutchie listing",
+   "miles": 88.7,
+   "minutes": 130
+  },
+  "d:lume-cannabis-co-coldwater": {
+   "name": "Lume Cannabis Co. (Coldwater)",
+   "city": "Coldwater",
+   "lat": 41.9338849,
+   "lon": -84.9704774,
+   "coord_source": "Dutchie listing",
+   "miles": 85.7,
+   "minutes": 124
+  },
+  "d:nirvana-center-coldwater1": {
+   "name": "Nirvana Cannabis - Coldwater",
+   "city": "Coldwater",
+   "lat": 41.9351954,
+   "lon": -84.97171689999999,
+   "coord_source": "Dutchie listing",
+   "miles": 85.7,
+   "minutes": 124
+  },
+  "d:northeast-alternatives-coldwater": {
+   "name": "Sapura - Coldwater - Adult Use",
+   "city": "Coldwater",
+   "lat": 41.934764,
+   "lon": -84.9698068,
+   "coord_source": "Dutchie listing",
+   "miles": 85.7,
+   "minutes": 124
+  },
+  "d:exclusive-cold-water": {
+   "name": "Exclusive ColdWater",
+   "city": "Coldwater",
+   "lat": 41.9374485,
+   "lon": -84.97639029999999,
+   "coord_source": "Dutchie listing",
+   "miles": 86.0,
+   "minutes": 124
+  },
+  "d:herbology-cannabis-co-coldwater-rec": {
+   "name": "Herbology Cannabis Co. - Coldwater",
+   "city": "Coldwater",
+   "lat": 41.93434209999999,
+   "lon": -84.9639006,
+   "coord_source": "Dutchie listing",
+   "miles": 85.3,
+   "minutes": 123
+  },
+  "d:mint-cannabis-coldwater": {
+   "name": "The Mint - Coldwater",
+   "city": "Coldwater",
+   "lat": 41.9363852,
+   "lon": -84.9688721,
+   "coord_source": "Dutchie listing",
+   "miles": 85.6,
+   "minutes": 124
+  },
+  "d:first-class-camden": {
+   "name": "First Class - Camden",
+   "city": "Camden",
+   "lat": 41.7557358,
+   "lon": -84.75730279999999,
+   "coord_source": "Dutchie listing",
+   "miles": 98.1,
+   "minutes": 122
+  },
+  "d:green-pharm-camden": {
+   "name": "Green Pharm - Camden",
+   "city": "Camden",
+   "lat": 41.7517086,
+   "lon": -84.7514922,
+   "coord_source": "Dutchie listing",
+   "miles": 98.2,
+   "minutes": 122
+  },
+  "d:vibe-the-ultimate-experience-quincy": {
+   "name": "Vibe  - Quincy",
+   "city": "Quincy",
+   "lat": 41.9412285,
+   "lon": -84.89811130000001,
+   "coord_source": "Dutchie listing",
+   "miles": 81.8,
+   "minutes": 118
+  },
+  "d:ssn-quincy-llc-dba-blazed-cannabis": {
+   "name": "Blazed Cannabis - Quincy",
+   "city": "Quincy",
+   "lat": 41.941344,
+   "lon": -84.897741,
+   "coord_source": "Dutchie listing",
+   "miles": 81.7,
+   "minutes": 117
+  },
+  "d:smilez-of-quincy": {
+   "name": "Quincy-Smilez",
+   "city": "Quincy",
+   "lat": 41.9422386,
+   "lon": -84.89468509999999,
+   "coord_source": "Dutchie listing",
+   "miles": 81.6,
+   "minutes": 117
+  },
+  "d:smilez-reading": {
+   "name": "Reading-Smilez",
+   "city": "Reading",
+   "lat": 41.8394264,
+   "lon": -84.74824459999999,
+   "coord_source": "Dutchie listing",
+   "miles": 82.9,
+   "minutes": 118
+  },
+  "d:lume-cannabis-co-morenci": {
+   "name": "Lume Cannabis Co (Morenci)",
+   "city": "Morenci",
+   "lat": 41.7177594,
+   "lon": -84.20529839999999,
+   "coord_source": "Dutchie listing",
+   "miles": 51.3,
+   "minutes": 80
+  },
+  "d:remedii-stateline": {
+   "name": "Trap Kingz Cannabis",
+   "city": "Morenci",
+   "lat": 41.718643,
+   "lon": -84.20413549999999,
+   "coord_source": "Dutchie listing",
+   "miles": 51.4,
+   "minutes": 80
+  },
+  "d:morenci-michigan": {
+   "name": "Ascend Dispensary - Morenci",
+   "city": "Morenci",
+   "lat": 41.71756,
+   "lon": -84.2030791,
+   "coord_source": "Dutchie listing",
+   "miles": 51.2,
+   "minutes": 80
+  },
+  "d:better-buds": {
+   "name": "Butch's Better Buds",
+   "city": "Addison",
+   "lat": 41.9847403,
+   "lon": -84.35124139999999,
+   "coord_source": "Dutchie listing",
+   "miles": 56.4,
+   "minutes": 84
+  },
+  "d:levels-adrian": {
+   "name": "Levels – Adrian",
+   "city": "Adrian",
+   "lat": 41.88319449999999,
+   "lon": -84.0437307,
+   "coord_source": "Dutchie listing",
+   "miles": 36.8,
+   "minutes": 61
+  },
+  "d:heads-cannabis-co": {
+   "name": "Heads Cannabis Co.",
+   "city": "Adrian",
+   "lat": 41.885698,
+   "lon": -84.0431646,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:olswell-cannabis-co-adrian": {
+   "name": "Olswell Cannabis Co. (Adrian)",
+   "city": "Adrian",
+   "lat": 41.8882993,
+   "lon": -84.0457859,
+   "coord_source": "Dutchie listing",
+   "miles": 36.6,
+   "minutes": 60
+  },
+  "d:lume-cannabis-co-adrian": {
+   "name": "Lume Cannabis Co. (Adrian)",
+   "city": "Adrian",
+   "lat": 41.8878867,
+   "lon": -84.0437208,
+   "coord_source": "Dutchie listing",
+   "miles": 36.5,
+   "minutes": 60
+  },
+  "d:exotics-cannabis-adrian": {
+   "name": "Exotics Cannabis - Adrian",
+   "city": "Adrian",
+   "lat": 41.9051953,
+   "lon": -84.071657,
+   "coord_source": "Dutchie listing",
+   "miles": 38.2,
+   "minutes": 64
+  },
+  "d:royal-highness-adrian": {
+   "name": "Herbology Cannabis Co. - Adrian",
+   "city": "Adrian",
+   "lat": 41.9051208,
+   "lon": -84.0702977,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:north-coast-provisions-adrian": {
+   "name": "North Coast - Adrian",
+   "city": "Adrian",
+   "lat": 41.88949789999999,
+   "lon": -84.0234961,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:eden-east": {
+   "name": "Eden East",
+   "city": "Adrian",
+   "lat": 41.893061,
+   "lon": -84.0105772,
+   "coord_source": "Dutchie listing",
+   "miles": 34.9,
+   "minutes": 58
+  },
+  "d:lume-cannabis-co-petersburg": {
+   "name": "Lume Cannabis Co. (Petersburg)",
+   "city": "Petersburg",
+   "lat": 41.9063148,
+   "lon": -83.6644668,
+   "coord_source": "Dutchie listing",
+   "miles": 16.4,
+   "minutes": 25
+  },
+  "d:mi-luna-pier-hp": {
+   "name": "High Profile - Luna Pier",
+   "city": "Luna Pier",
+   "lat": 41.8083551,
+   "lon": -83.4474121,
+   "coord_source": "Dutchie listing",
+   "miles": 10.0,
+   "minutes": 16
+  },
+  "d:bowz-luna-pier": {
+   "name": "Bowz Luna Pier",
+   "city": "Luna Pier",
+   "lat": 41.8075145,
+   "lon": -83.4463257,
+   "coord_source": "Dutchie listing",
+   "miles": 9.9,
+   "minutes": 15
+  },
+  "d:green-labs-provisions": {
+   "name": "Green Labs Provisions",
+   "city": "Luna Pier",
+   "lat": 41.810659,
+   "lon": -83.445856,
+   "coord_source": "Weedmaps listing",
+   "miles": 10.0,
+   "minutes": 15
+  },
+  "d:glass-jar": {
+   "name": "NAR Monroe",
+   "city": "Monroe",
+   "lat": 41.8836404,
+   "lon": -83.4406589,
+   "coord_source": "Dutchie listing",
+   "miles": 3.7,
+   "minutes": 7
+  },
+  "d:uniq-cannabis-monroe": {
+   "name": "Uniq Cannabis",
+   "city": "Monroe",
+   "lat": 41.8763727,
+   "lon": -83.39477029999999,
+   "coord_source": "Dutchie listing",
+   "miles": 2.8,
+   "minutes": 8
+  },
+  "d:pure-dixie-monroe-rec": {
+   "name": "Pure - Monroe",
+   "city": "Monroe",
+   "lat": 41.8930786,
+   "lon": -83.4177068,
+   "coord_source": "Dutchie listing",
+   "miles": 1.9,
+   "minutes": 4
+  },
+  "d:monroe-dispensary-menu": {
+   "name": "Backpack Boyz - Monroe REC",
+   "city": "Monroe",
+   "lat": 41.8809759,
+   "lon": -83.39575099999999,
+   "coord_source": "Dutchie listing",
+   "miles": 2.5,
+   "minutes": 7
+  },
+  "d:urb-cannabis-monroe": {
+   "name": "URB Cannabis Monroe",
+   "city": "Monroe",
+   "lat": 41.882439,
+   "lon": -83.39575590000001,
+   "coord_source": "Dutchie listing",
+   "miles": 2.4,
+   "minutes": 7
+  },
+  "d:happy-daze-monroe": {
+   "name": "Happy Daze - Monroe",
+   "city": "Monroe",
+   "lat": 41.8818914,
+   "lon": -83.3944554,
+   "coord_source": "Dutchie listing",
+   "miles": 2.4,
+   "minutes": 7
+  },
+  "d:monroe-mi": {
+   "name": "King of Budz - Monroe",
+   "city": "Monroe",
+   "lat": 41.882177,
+   "lon": -83.3918755,
+   "coord_source": "Dutchie listing",
+   "miles": 2.7,
+   "minutes": 8
+  },
+  "d:jars-monroe": {
+   "name": "JARS Cannabis – Monroe",
+   "city": "Monroe",
+   "lat": 41.90286,
+   "lon": -83.42734,
+   "coord_source": "Weedmaps listing",
+   "miles": 2.2,
+   "minutes": 5
+  },
+  "d:dacut-monroe": {
+   "name": "DACUT - Monroe",
+   "city": "Monroe",
+   "lat": 41.886495,
+   "lon": -83.396619,
+   "coord_source": "Weedmaps listing",
+   "miles": 2.1,
+   "minutes": 6
+  },
+  "d:trap-stars-monroe": {
+   "name": "Trap Stars Monroe",
+   "city": "Monroe",
+   "lat": 41.8873225,
+   "lon": -83.39397079999999,
+   "coord_source": "Dutchie listing",
+   "miles": 2.1,
+   "minutes": 6
+  },
+  "d:puff-monroe-rec": {
+   "name": "PUFF Monroe",
+   "city": "Monroe",
+   "lat": 41.8861938,
+   "lon": -83.3918755,
+   "coord_source": "Dutchie listing",
+   "miles": 2.3,
+   "minutes": 7
+  },
+  "d:house-of-dank-monroe-laplaisance": {
+   "name": "House of Dank Recreational Cannabis - Monroe",
+   "city": "Monroe",
+   "lat": 41.8861938,
+   "lon": -83.3918755,
+   "coord_source": "Dutchie listing",
+   "miles": 2.3,
+   "minutes": 7
+  },
+  "d:heads-monroe": {
+   "name": "Exclusive Monroe",
+   "city": "Monroe",
+   "lat": 41.8861938,
+   "lon": -83.3918755,
+   "coord_source": "Dutchie listing",
+   "miles": 2.3,
+   "minutes": 7
+  },
+  "d:lume-monroe": {
+   "name": "Lume Cannabis Co. (Monroe)",
+   "city": "Monroe",
+   "lat": 41.8991918,
+   "lon": -83.41275619999999,
+   "coord_source": "Dutchie listing",
+   "miles": 1.4,
+   "minutes": 3
+  },
+  "d:quality-roots-monroe": {
+   "name": "Quality Roots - Monroe",
+   "city": "Monroe",
+   "lat": 41.90586,
+   "lon": -83.4061,
+   "coord_source": "Weedmaps listing",
+   "miles": 0.9,
+   "minutes": 3
+  },
+  "d:firefarm-monroe": {
+   "name": "Crave Cannabis (Monroe)",
+   "city": "Monroe",
+   "lat": 41.9063373,
+   "lon": -83.4067493,
+   "coord_source": "Dutchie listing",
+   "miles": 0.8,
+   "minutes": 2
+  },
+  "d:the-mint": {
+   "name": "The Mint - Monroe",
+   "city": "Monroe",
+   "lat": 41.9161343,
+   "lon": -83.4186813,
+   "coord_source": "Dutchie listing",
+   "miles": 1.5,
+   "minutes": 5
+  },
+  "d:nobo-benton-harbor": {
+   "name": "NOBO - Benton Harbor",
+   "city": "Benton Harbor",
+   "lat": 42.1162144,
+   "lon": -86.455322,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:bloc-michigan-benton-harbor": {
+   "name": "BLOC Dispensary - Benton Harbor",
+   "city": "Benton Harbor",
+   "lat": 42.116134,
+   "lon": -86.453484,
+   "coord_source": "Dutchie listing",
+   "miles": 184.1,
+   "minutes": 209
+  },
+  "d:rave-cannabis-benton-harbor": {
+   "name": "Rave Cannabis",
+   "city": "Benton Harbor",
+   "lat": 42.1170106,
+   "lon": -86.4525901,
+   "coord_source": "Dutchie listing",
+   "miles": 184.1,
+   "minutes": 209
+  },
+  "d:releaf-center-benton-harbor-rec": {
+   "name": "Best Budz Outlet",
+   "city": "Benton Harbor",
+   "lat": 42.1168166,
+   "lon": -86.4504546,
+   "coord_source": "Dutchie listing",
+   "miles": 183.9,
+   "minutes": 209
+  },
+  "d:krewe-cannabis-co": {
+   "name": "Krewe Cannabis Company",
+   "city": "Benton Harbor",
+   "lat": 42.0743807,
+   "lon": -86.4176651,
+   "coord_source": "Dutchie listing",
+   "miles": 184.2,
+   "minutes": 207
+  },
+  "d:doja-watervliet": {
+   "name": "Doja - Watervliet",
+   "city": "Watervliet",
+   "lat": 42.180198,
+   "lon": -86.25767809999999,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:med-leaf": {
+   "name": "Med + Leaf | Hartford",
+   "city": "Hartford",
+   "lat": 42.207274,
+   "lon": -86.17046669999999,
+   "coord_source": "Dutchie listing",
+   "miles": 168.7,
+   "minutes": 192
+  },
+  "d:trueleaf": {
+   "name": "True Leaf - Lawrence",
+   "city": "Lawrence",
+   "lat": 42.1996461,
+   "lon": -86.05396119999999,
+   "coord_source": "Dutchie listing",
+   "miles": 162.1,
+   "minutes": 183
+  },
+  "d:royal-weed-cannabis-co": {
+   "name": "Royal Weed Cannabis Co.",
+   "city": "Paw Paw",
+   "lat": 42.2113468,
+   "lon": -85.9646527,
+   "coord_source": "Dutchie listing",
+   "miles": 158.2,
+   "minutes": 179
+  },
+  "d:purple-planet": {
+   "name": "Planet Purple",
+   "city": "Paw Paw",
+   "lat": 42.2128228,
+   "lon": -85.93245759999999,
+   "coord_source": "Dutchie listing",
+   "miles": 156.0,
+   "minutes": 179
+  },
+  "d:bloom-city-club-paw-paw": {
+   "name": "Bloom City Club (Paw Paw)",
+   "city": "Paw Paw",
+   "lat": 42.214788,
+   "lon": -85.91212569999999,
+   "coord_source": "Dutchie listing",
+   "miles": 155.0,
+   "minutes": 177
+  },
+  "d:canna43": {
+   "name": "Canna43",
+   "city": "Gobles",
+   "lat": 42.2991302,
+   "lon": -85.80693,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:hog-cannabis-co-provisioning-portage": {
+   "name": "HOG Cannabis Co Provisioning - Portage",
+   "city": "Portage",
+   "lat": 42.20350310000001,
+   "lon": -85.56034129999999,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:doja": {
+   "name": "Doja - Portage",
+   "city": "Portage",
+   "lat": 42.2014603,
+   "lon": -85.5392936,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:the-mint-portage": {
+   "name": "The Mint - Portage",
+   "city": "Portage",
+   "lat": 42.2330798,
+   "lon": -85.5889846,
+   "coord_source": "Dutchie listing",
+   "miles": 137.6,
+   "minutes": 157
+  },
+  "d:lake-effect-kalamazoo-rec": {
+   "name": "Lake Effect - Kalamazoo",
+   "city": "Portage",
+   "lat": 42.2419021,
+   "lon": -85.59056029999999,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:jars-kalamazoo": {
+   "name": "JARS Cannabis – Kalamazoo",
+   "city": "Portage",
+   "lat": 42.2398246,
+   "lon": -85.5595819,
+   "coord_source": "Dutchie listing",
+   "miles": 136.0,
+   "minutes": 155
+  },
+  "d:puff-kalamazoo-rec": {
+   "name": "PUFF Kalamazoo",
+   "city": "Kalamazoo",
+   "lat": 42.2476245,
+   "lon": -85.5597425,
+   "coord_source": "Dutchie listing",
+   "miles": 135.7,
+   "minutes": 155
+  },
+  "d:lume-portage": {
+   "name": "Lume Cannabis Co. (Portage)",
+   "city": "Portage",
+   "lat": 42.503,
+   "lon": -83.177,
+   "coord_source": "Weedmaps listing",
+   "miles": 53.0,
+   "minutes": 68
+  },
+  "d:bloom-city-club-kalamazoo": {
+   "name": "Bloom City Club - Kalamazoo",
+   "city": "Kalamazoo",
+   "lat": 42.2712539,
+   "lon": -85.64001549999999,
+   "coord_source": "Dutchie listing",
+   "miles": 142.6,
+   "minutes": 163
+  },
+  "d:mint-cannabis-": {
+   "name": "The Mint - Kalamazoo",
+   "city": "Kalamazoo",
+   "lat": 42.2593318,
+   "lon": -85.5717025,
+   "coord_source": "Dutchie listing",
+   "miles": 136.9,
+   "minutes": 157
+  },
+  "d:lume-cannabis-co-kalamazoo": {
+   "name": "Lume Cannabis Co. (Kalamazoo)",
+   "city": "Kalamazoo",
+   "lat": 42.2719157,
+   "lon": -85.63232599999999,
+   "coord_source": "Dutchie listing",
+   "miles": 140.3,
+   "minutes": 164
+  },
+  "d:levels-cannabis-kalamazoo-rec": {
+   "name": "Levels – Kalamazoo",
+   "city": "Kalamazoo",
+   "lat": 42.2777299,
+   "lon": -85.6449821,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:herbana-kalamazoo": {
+   "name": "Herbana (Kalamazoo)",
+   "city": "Kalamazoo",
+   "lat": 42.2811023,
+   "lon": -85.6227172,
+   "coord_source": "Dutchie listing",
+   "miles": 140.2,
+   "minutes": 164
+  },
+  "d:the-refinery": {
+   "name": "The Refinery (Kalamazoo)",
+   "city": "Kalamazoo",
+   "lat": 42.26391940000001,
+   "lon": -85.5347644,
+   "coord_source": "Dutchie listing",
+   "miles": 133.9,
+   "minutes": 153
+  },
+  "d:house-of-dank-kalamazoo-rec": {
+   "name": "House of Dank Recreational Cannabis - Kalamazoo",
+   "city": "Kalamazoo",
+   "lat": 42.2709942,
+   "lon": -85.5314096,
+   "coord_source": "Dutchie listing",
+   "miles": 133.7,
+   "minutes": 153
+  },
+  "d:nirvana-center-kalamazoo": {
+   "name": "Nirvana Cannabis - Kalamazoo",
+   "city": "Kalamazoo",
+   "lat": 42.2956186,
+   "lon": -85.6437881,
+   "coord_source": "Dutchie listing",
+   "miles": 140.4,
+   "minutes": 164
+  },
+  "d:mi-kalamazoo-hp": {
+   "name": "High Profile - Kalamazoo",
+   "city": "Kalamazoo",
+   "lat": 42.2895399,
+   "lon": -85.59655769999999,
+   "coord_source": "Dutchie listing",
+   "miles": 138.2,
+   "minutes": 160
+  },
+  "d:exclusive-kalamazoo": {
+   "name": "Exclusive Kalamazoo",
+   "city": "Kalamazoo",
+   "lat": 42.2815092,
+   "lon": -85.53251589999999,
+   "coord_source": "Dutchie listing",
+   "miles": 134.5,
+   "minutes": 155
+  },
+  "d:skunkies": {
+   "name": "Skunkies",
+   "city": "Kalamazoo",
+   "lat": 42.3129498,
+   "lon": -85.5845284,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:cloud-cannabis-kalamazoo": {
+   "name": "Cloud Cannabis (Kalamazoo)",
+   "city": "Kalamazoo",
+   "lat": 42.3185207,
+   "lon": -85.57720929999999,
+   "coord_source": "Dutchie listing",
+   "miles": 138.7,
+   "minutes": 162
+  },
+  "d:potters-cannabis-boutique-rec": {
+   "name": "Evergreen Dispensary",
+   "city": "Battle Creek",
+   "lat": 42.2598795,
+   "lon": -85.19813169999999,
+   "coord_source": "Dutchie listing",
+   "miles": 116.4,
+   "minutes": 134
+  },
+  "d:battle-creek-michigan": {
+   "name": "Ascend Dispensary - Battle Creek",
+   "city": "Battle Creek",
+   "lat": 42.2601576,
+   "lon": -85.17889679999999,
+   "coord_source": "Dutchie listing",
+   "miles": 116.5,
+   "minutes": 135
+  },
+  "d:herbology-cannabis-co-tekonsha-rec": {
+   "name": "Herbology Cannabis Co. - Tekonsha",
+   "city": "Tekonsha",
+   "lat": 42.1059405,
+   "lon": -84.985939,
+   "coord_source": "Dutchie listing",
+   "miles": 94.4,
+   "minutes": 132
+  },
+  "d:capital-dank-battle-creek": {
+   "name": "Capital Dank - Battle Creek",
+   "city": "Battle Creek",
+   "lat": 42.298345,
+   "lon": -85.1927554,
+   "coord_source": "Dutchie listing",
+   "miles": 116.2,
+   "minutes": 135
+  },
+  "d:natures-medicines-emmett-township": {
+   "name": "Nature's Medicines - Emmett Township",
+   "city": "Battle Creek",
+   "lat": 42.2993194,
+   "lon": -85.1760644,
+   "coord_source": "Dutchie listing",
+   "miles": 115.3,
+   "minutes": 133
+  },
+  "d:jars-battle-creek": {
+   "name": "JARS Cannabis – Battle Creek",
+   "city": "Battle Creek",
+   "lat": 42.2993926,
+   "lon": -85.17575060000001,
+   "coord_source": "Dutchie listing",
+   "miles": 115.3,
+   "minutes": 133
+  },
+  "d:dispo-fire-creek": {
+   "name": "Fire Creek Battle Creek",
+   "city": "Battle Creek",
+   "lat": 42.2990481,
+   "lon": -85.17378699999999,
+   "coord_source": "Dutchie listing",
+   "miles": 115.2,
+   "minutes": 133
+  },
+  "d:canna-vibes-emporium": {
+   "name": "Canna Vibes Emporium",
+   "city": "Battle Creek",
+   "lat": 42.319453,
+   "lon": -85.20826799999999,
+   "coord_source": "Dutchie listing",
+   "miles": 116.8,
+   "minutes": 136
+  },
+  "d:gatsby-cannabis-battle-creek": {
+   "name": "Gatsby Cannabis - Battle Creek",
+   "city": "Ceresco",
+   "lat": 42.2979206,
+   "lon": -85.081093,
+   "coord_source": "Dutchie listing",
+   "miles": 109.8,
+   "minutes": 127
+  },
+  "d:trap-house-company": {
+   "name": "Trap House Company",
+   "city": "Battle Creek",
+   "lat": 42.3242327,
+   "lon": -85.16507399999999,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:sams-exotics": {
+   "name": "Sam's Exotics",
+   "city": "Battle Creek",
+   "lat": 42.3484364,
+   "lon": -85.1811839,
+   "coord_source": "Dutchie listing",
+   "miles": 117.2,
+   "minutes": 139
+  },
+  "d:five-point-farms": {
+   "name": "Five Point Farms",
+   "city": "Jackson",
+   "lat": 42.2261998,
+   "lon": -84.3869692,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:mood-jackson": {
+   "name": "Mood (Jackson)",
+   "city": "Jackson",
+   "lat": 42.240279,
+   "lon": -84.363643,
+   "coord_source": "Weedmaps listing",
+   "miles": 74.9,
+   "minutes": 90
+  },
+  "d:jars-jackson": {
+   "name": "JARS Cannabis - Jackson",
+   "city": "Jackson",
+   "lat": 42.2623353,
+   "lon": -84.42433079999999,
+   "coord_source": "Dutchie listing",
+   "miles": 75.9,
+   "minutes": 91
+  },
+  "d:lume-cannabis-co-jackson": {
+   "name": "Lume Cannabis Co. (Jackson)",
+   "city": "Jackson",
+   "lat": 42.2666426,
+   "lon": -84.42379059999999,
+   "coord_source": "Dutchie listing",
+   "miles": 75.5,
+   "minutes": 90
+  },
+  "d:king-of-budz-jackson": {
+   "name": "King of Budz - Jackson",
+   "city": "Jackson",
+   "lat": 42.256147,
+   "lon": -84.3615627,
+   "coord_source": "Dutchie listing",
+   "miles": 72.5,
+   "minutes": 89
+  },
+  "d:first-class-jackson": {
+   "name": "420 Dank",
+   "city": "Jackson",
+   "lat": 42.2766768,
+   "lon": -84.3122497,
+   "coord_source": "Dutchie listing",
+   "miles": 69.5,
+   "minutes": 84
+  },
+  "d:rush-saline": {
+   "name": "Rush Cannabis - Saline",
+   "city": "Saline",
+   "lat": 42.1617448,
+   "lon": -83.7931978,
+   "coord_source": "Dutchie listing",
+   "miles": 32.8,
+   "minutes": 51
+  },
+  "d:high-society-saline": {
+   "name": "High Society (Saline)",
+   "city": "Saline",
+   "lat": 42.17041,
+   "lon": -83.77357,
+   "coord_source": "Weedmaps listing",
+   "miles": 34.6,
+   "minutes": 48
+  },
+  "d:jars-milan": {
+   "name": "JARS Cannabis - Milan",
+   "city": "Milan",
+   "lat": 42.0948106,
+   "lon": -83.6759494,
+   "coord_source": "Dutchie listing",
+   "miles": 24.9,
+   "minutes": 36
+  },
+  "d:exclusive-ann-arbor": {
+   "name": "Exclusive Ann Arbor",
+   "city": "Ann Arbor",
+   "lat": 42.2321318,
+   "lon": -83.72663779999999,
+   "coord_source": "Dutchie listing",
+   "miles": 36.8,
+   "minutes": 51
+  },
+  "d:first-class-ann-arbor": {
+   "name": "First Class Ann Arbor",
+   "city": "Ann Arbor",
+   "lat": 42.2305251,
+   "lon": -83.7112736,
+   "coord_source": "Dutchie listing",
+   "miles": 35.8,
+   "minutes": 49
+  },
+  "d:green-acres-pittsfield": {
+   "name": "District Green - Ellsworth",
+   "city": "Ann Arbor",
+   "lat": 42.2296489,
+   "lon": -83.6917577,
+   "coord_source": "Dutchie listing",
+   "miles": 34.6,
+   "minutes": 48
+  },
+  "d:ch-ann-arbor": {
+   "name": "The Cake House - Ann Arbor",
+   "city": "Ann Arbor",
+   "lat": 42.2555804,
+   "lon": -83.738973,
+   "coord_source": "Dutchie listing",
+   "miles": 38.0,
+   "minutes": 51
+  },
+  "d:ann-arbor-michigan": {
+   "name": "Ascend Dispensary - Ann Arbor",
+   "city": "Ann Arbor",
+   "lat": 42.2696195,
+   "lon": -83.7741307,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:jars-ann-arbor-packard": {
+   "name": "JARS Cannabis – Ann Arbor",
+   "city": "Ypsilanti",
+   "lat": 42.24515,
+   "lon": -83.7006,
+   "coord_source": "Weedmaps listing",
+   "miles": 37.2,
+   "minutes": 50
+  },
+  "d:lume-ann-arbor-rec": {
+   "name": "Lume Cannabis Co. (Ann Arbor)",
+   "city": "Ann Arbor",
+   "lat": 42.2734646,
+   "lon": -83.7800065,
+   "coord_source": "Dutchie listing",
+   "miles": 41.8,
+   "minutes": 55
+  },
+  "d:arborside": {
+   "name": "ArborSide",
+   "city": "Ann Arbor",
+   "lat": 42.2593367,
+   "lon": -83.7293356,
+   "coord_source": "Dutchie listing",
+   "miles": 38.4,
+   "minutes": 52
+  },
+  "d:winewood-organics": {
+   "name": "Winewood Organics",
+   "city": "Ann Arbor",
+   "lat": 42.2766631,
+   "lon": -83.7797837,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:herbana": {
+   "name": "Herbana (Ann Arbor)",
+   "city": "Ann Arbor",
+   "lat": 42.2724959,
+   "lon": -83.7500633,
+   "coord_source": "Dutchie listing",
+   "miles": 40.3,
+   "minutes": 55
+  },
+  "d:house-of-dank-ann-arbor-rec": {
+   "name": "House of Dank Recreational Cannabis - Ann Arbor",
+   "city": "Ann Arbor",
+   "lat": 42.2822013,
+   "lon": -83.78517889999999,
+   "coord_source": "Dutchie listing",
+   "miles": 41.3,
+   "minutes": 54
+  },
+  "d:green-acres-washtenaw-ave": {
+   "name": "Green Acres - Ann Arbor Washtenaw Ave",
+   "city": "Ann Arbor",
+   "lat": 42.2554824,
+   "lon": -83.69139899999999,
+   "coord_source": "Dutchie listing",
+   "miles": 36.2,
+   "minutes": 48
+  },
+  "d:vibe-ann-arbor": {
+   "name": "Vibe Ann Arbor",
+   "city": "Ann Arbor",
+   "lat": 42.2779659,
+   "lon": -83.74184509999999,
+   "coord_source": "Dutchie listing",
+   "miles": 39.5,
+   "minutes": 54
+  },
+  "d:blue-sky-ann-arbor": {
+   "name": "Blue Sky Ann Arbor",
+   "city": "Ann Arbor",
+   "lat": 42.2796928,
+   "lon": -83.7451686,
+   "coord_source": "Dutchie listing",
+   "miles": 39.6,
+   "minutes": 55
+  },
+  "d:bloom-city-club-ann-arbor": {
+   "name": "Bloom City Club (Ann Arbor)",
+   "city": "Ann Arbor",
+   "lat": 42.2835921,
+   "lon": -83.752419,
+   "coord_source": "Dutchie listing",
+   "miles": 40.3,
+   "minutes": 57
+  },
+  "d:the-wellflower-ypsilanti": {
+   "name": "Exotics Cannabis",
+   "city": "Ypsilanti",
+   "lat": 42.24827,
+   "lon": -83.64124,
+   "coord_source": "Weedmaps listing",
+   "miles": 37.1,
+   "minutes": 49
+  },
+  "d:informatiomn-entropy": {
+   "name": "Information Entropy (Broadway)",
+   "city": "Ann Arbor",
+   "lat": 42.290202,
+   "lon": -83.7378641,
+   "coord_source": "Dutchie listing",
+   "miles": 40.9,
+   "minutes": 56
+  },
+  "d:oz-cannabis": {
+   "name": "Muha Meds - Ypsilanti",
+   "city": "Ypsilanti",
+   "lat": 42.2419842,
+   "lon": -83.61792299999999,
+   "coord_source": "Dutchie listing",
+   "miles": 35.6,
+   "minutes": 47
+  },
+  "d:the-clinic-ypsilanti": {
+   "name": "The Clinic Ypsilanti",
+   "city": "Ypsilanti",
+   "lat": 42.245496,
+   "lon": -83.622378,
+   "coord_source": "Weedmaps listing",
+   "miles": 36.1,
+   "minutes": 48
+  },
+  "d:herbal-solutions": {
+   "name": "Herbal Solutions",
+   "city": "Ypsilanti",
+   "lat": 42.241293,
+   "lon": -83.61420799999999,
+   "coord_source": "Dutchie listing",
+   "miles": 35.3,
+   "minutes": 46
+  },
+  "d:bloom": {
+   "name": "Bloom City Club - Ypsilanti",
+   "city": "Ypsilanti",
+   "lat": 42.241302,
+   "lon": -83.6080891,
+   "coord_source": "Dutchie listing",
+   "miles": 35.5,
+   "minutes": 46
+  },
+  "d:cloud-cannabis-ann-arbor": {
+   "name": "Cloud Cannabis (Ann Arbor)",
+   "city": "Ann Arbor",
+   "lat": 42.2978184,
+   "lon": -83.7228815,
+   "coord_source": "Dutchie listing",
+   "miles": 41.6,
+   "minutes": 55
+  },
+  "d:planet-jane": {
+   "name": "Planet Jane",
+   "city": "Ypsilanti",
+   "lat": 42.253455,
+   "lon": -83.62067,
+   "coord_source": "Weedmaps listing",
+   "miles": 36.3,
+   "minutes": 49
+  },
+  "d:house-of-dank-ypsilanti": {
+   "name": "House of Dank Recreational Cannabis - Ypsilanti",
+   "city": "Ypsilanti",
+   "lat": 42.240098,
+   "lon": -83.5979376,
+   "coord_source": "Dutchie listing",
+   "miles": 34.8,
+   "minutes": 47
+  },
+  "d:blue-sky-cannabis-co": {
+   "name": "Blue Sky Cannabis Co.",
+   "city": "Belleville",
+   "lat": 42.202846,
+   "lon": -83.478712,
+   "coord_source": "Dutchie listing",
+   "miles": 25.2,
+   "minutes": 40
+  },
+  "d:michigans-finest": {
+   "name": "Michigan's Finest",
+   "city": "Wayne",
+   "lat": 42.2659041,
+   "lon": -83.42444619999999,
+   "coord_source": "Dutchie listing",
+   "miles": 27.8,
+   "minutes": 37
+  },
+  "d:natures-medicines-wayne-adult-use": {
+   "name": "Nature's Medicines - Wayne",
+   "city": "Wayne",
+   "lat": 42.2692287,
+   "lon": -83.41559269999999,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:smilez-by-holistic-health-wayne": {
+   "name": "Wayne-Smilez",
+   "city": "Wayne",
+   "lat": 42.2792351,
+   "lon": -83.4119011,
+   "coord_source": "Dutchie listing",
+   "miles": 29.8,
+   "minutes": 39
+  },
+  "d:wayne-releaf": {
+   "name": "Wayne Releaf",
+   "city": "Wayne",
+   "lat": 42.281745,
+   "lon": -83.3995527,
+   "coord_source": "Dutchie listing",
+   "miles": 30.2,
+   "minutes": 39
+  },
+  "d:bowz-cannabis": {
+   "name": "Bowz Riverview",
+   "city": "Riverview",
+   "lat": 42.155731,
+   "lon": -83.211842,
+   "coord_source": "Weedmaps listing",
+   "miles": 21.9,
+   "minutes": 30
+  },
+  "d:king-of-budz-taylor": {
+   "name": "King of Budz - Taylor",
+   "city": "Taylor",
+   "lat": 42.19881,
+   "lon": -83.23794,
+   "coord_source": "Weedmaps listing",
+   "miles": 23.7,
+   "minutes": 30
+  },
+  "d:green-acres-riverview": {
+   "name": "Green Acres - Riverview",
+   "city": "Riverview",
+   "lat": 42.1562045,
+   "lon": -83.1892032,
+   "coord_source": "Dutchie listing",
+   "miles": 22.1,
+   "minutes": 31
+  },
+  "d:glass-jar-inkster": {
+   "name": "NAR Inkster",
+   "city": "Inkster",
+   "lat": 42.2875682,
+   "lon": -83.334288,
+   "coord_source": "Dutchie listing",
+   "miles": 29.7,
+   "minutes": 43
+  },
+  "d:jars-riverview-rec": {
+   "name": "JARS Cannabis - Riverview",
+   "city": "Riverview",
+   "lat": 42.1732005,
+   "lon": -83.1898681,
+   "coord_source": "Dutchie listing",
+   "miles": 23.2,
+   "minutes": 33
+  },
+  "d:the-clinic-riverview": {
+   "name": "The Clinic Riverview",
+   "city": "Riverview",
+   "lat": 42.174679,
+   "lon": -83.189706,
+   "coord_source": "Weedmaps listing",
+   "miles": 23.4,
+   "minutes": 33
+  },
+  "d:king-of-budz-inkster": {
+   "name": "King of Budz - Inkster",
+   "city": "Inkster",
+   "lat": 42.289078,
+   "lon": -83.328881,
+   "coord_source": "Weedmaps listing",
+   "miles": 30.9,
+   "minutes": 42
+  },
+  "d:the-flower-bowl": {
+   "name": "The Flower Bowl",
+   "city": "Inkster",
+   "lat": 42.29062990000001,
+   "lon": -83.3229593,
+   "coord_source": "Dutchie listing",
+   "miles": 31.3,
+   "minutes": 43
+  },
+  "d:green-acres-ecorse-rec": {
+   "name": "Green Acres - Ecorse REC",
+   "city": "Ecorse",
+   "lat": 42.2443945,
+   "lon": -83.15801669999999,
+   "coord_source": "Dutchie listing",
+   "miles": 29.8,
+   "minutes": 38
+  },
+  "d:good-vibes-cannabis-co": {
+   "name": "Good Vibes Cannabis Co.",
+   "city": "Ecorse",
+   "lat": 42.2443308,
+   "lon": -83.157732,
+   "coord_source": "Dutchie listing",
+   "miles": 29.8,
+   "minutes": 38
+  },
+  "d:the-flower-bowl-ecorse": {
+   "name": "The Flower Bowl - Ecorse",
+   "city": "Ecorse",
+   "lat": 42.2432428,
+   "lon": -83.15109919999999,
+   "coord_source": "Dutchie listing",
+   "miles": 30.1,
+   "minutes": 39
+  },
+  "d:pleasantrees-lincoln-park": {
+   "name": "Pleasantrees - Lincoln Park",
+   "city": "Lincoln Park",
+   "lat": 42.2570859,
+   "lon": -83.1821777,
+   "coord_source": "Dutchie listing",
+   "miles": 28.8,
+   "minutes": 36
+  },
+  "d:moses-roses-lincoln-park-rec": {
+   "name": "Moses Roses - Lincoln Park",
+   "city": "Lincoln Park",
+   "lat": 42.2643148,
+   "lon": -83.1755043,
+   "coord_source": "Dutchie listing",
+   "miles": 29.9,
+   "minutes": 37
+  },
+  "d:house-of-dank-recreational-cannabis-fort-st": {
+   "name": "House of Dank Recreational Cannabis - Fort St",
+   "city": "Detroit",
+   "lat": 42.2639682,
+   "lon": -83.1662819,
+   "coord_source": "Dutchie listing",
+   "miles": 29.7,
+   "minutes": 37
+  },
+  "d:puff-river-rouge": {
+   "name": "PUFF River Rouge",
+   "city": "River Rouge",
+   "lat": 42.262243,
+   "lon": -83.13705,
+   "coord_source": "Weedmaps listing",
+   "miles": 32.7,
+   "minutes": 43
+  },
+  "d:herbology-jefferson-ave-rec": {
+   "name": "Herbology Cannabis Co. - River Rouge",
+   "city": "River Rouge",
+   "lat": 42.2624046,
+   "lon": -83.1376349,
+   "coord_source": "Dutchie listing",
+   "miles": 32.6,
+   "minutes": 42
+  },
+  "d:jars-river-rouge": {
+   "name": "JARS Cannabis – River Rouge",
+   "city": "River Rouge",
+   "lat": 42.262733,
+   "lon": -83.136896,
+   "coord_source": "Weedmaps listing",
+   "miles": 32.6,
+   "minutes": 42
+  },
+  "d:jazz-club-2-inkster": {
+   "name": "Jazz Club 2 - Inkster",
+   "city": "Inkster",
+   "lat": 42.2947876,
+   "lon": -83.3091594,
+   "coord_source": "Dutchie listing",
+   "miles": 32.4,
+   "minutes": 45
+  },
+  "d:greencare-provisioning-center": {
+   "name": "Greencare Provisioning Center",
+   "city": "River Rouge",
+   "lat": 42.269276,
+   "lon": -83.1357914,
+   "coord_source": "Dutchie listing",
+   "miles": 32.3,
+   "minutes": 42
+  },
+  "d:green-acres-michigan-ave": {
+   "name": "Green Acres - Michigan Ave",
+   "city": "Inkster",
+   "lat": 42.2959558,
+   "lon": -83.2954598,
+   "coord_source": "Dutchie listing",
+   "miles": 32.8,
+   "minutes": 46
+  },
+  "d:green-pharm-detroit": {
+   "name": "Green Pharm - Detroit",
+   "city": "Detroit",
+   "lat": 42.2758913,
+   "lon": -83.1463362,
+   "coord_source": "Dutchie listing",
+   "miles": 31.2,
+   "minutes": 38
+  },
+  "d:green-acres": {
+   "name": "Green Acres - Inkster",
+   "city": "Inkster",
+   "lat": 42.3008704,
+   "lon": -83.3106449,
+   "coord_source": "Dutchie listing",
+   "miles": 32.8,
+   "minutes": 45
+  },
+  "d:the-flower-bowl-river-rouge": {
+   "name": "The Flower Bowl - River Rouge",
+   "city": "River Rouge",
+   "lat": 42.2782463,
+   "lon": -83.131396,
+   "coord_source": "Dutchie listing",
+   "miles": 32.3,
+   "minutes": 42
+  },
+  "d:the-flower-bowl-inkster-rd-rec": {
+   "name": "The Flower Bowl - Cherry Hill",
+   "city": "Inkster",
+   "lat": 42.3101771,
+   "lon": -83.310248,
+   "coord_source": "Dutchie listing",
+   "miles": 33.4,
+   "minutes": 47
+  },
+  "d:vibe": {
+   "name": "Vibe - Inkster",
+   "city": "Inkster",
+   "lat": 42.3109119,
+   "lon": -83.3293022,
+   "coord_source": "Dutchie listing",
+   "miles": 32.5,
+   "minutes": 45
+  },
+  "d:house-of-dank-garden-city": {
+   "name": "House of Dank Recreational Cannabis - Garden City",
+   "city": "Garden City",
+   "lat": 42.3267899,
+   "lon": -83.3594523,
+   "coord_source": "Dutchie listing",
+   "miles": 35.4,
+   "minutes": 47
+  },
+  "d:dearborn-heights-rec": {
+   "name": "Green Genie Dearborn Heights",
+   "city": "Detroit",
+   "lat": 42.3432644,
+   "lon": -83.2363804,
+   "coord_source": "Dutchie listing",
+   "miles": 37.3,
+   "minutes": 50
+  },
+  "d:the-flower-bowl-west-warren-rec": {
+   "name": "The Flower Bowl - West Warren",
+   "city": "Detroit",
+   "lat": 42.3429617,
+   "lon": -83.2323457,
+   "coord_source": "Dutchie listing",
+   "miles": 37.1,
+   "minutes": 49
+  },
+  "d:pure-options-or-store-106-au": {
+   "name": "Pure Options - Detroit | 106",
+   "city": "Detroit",
+   "lat": 42.3216288,
+   "lon": -83.11308180000002,
+   "coord_source": "Dutchie listing",
+   "miles": 35.3,
+   "minutes": 46
+  },
+  "d:green-acres-westland": {
+   "name": "Green Acres - Westland",
+   "city": "Westland",
+   "lat": 42.3516044,
+   "lon": -83.31296069999999,
+   "coord_source": "Dutchie listing",
+   "miles": 36.3,
+   "minutes": 53
+  },
+  "d:muha-meds-michigan-ave": {
+   "name": "Muha Meds - Michigan Ave",
+   "city": "Detroit",
+   "lat": 42.3314314,
+   "lon": -83.1408336,
+   "coord_source": "Dutchie listing",
+   "miles": 35.7,
+   "minutes": 47
+  },
+  "d:green-acres-detroit-greenfield": {
+   "name": "Green Acres - Detroit Greenfield",
+   "city": "Detroit",
+   "lat": 42.3439237,
+   "lon": -83.19652549999999,
+   "coord_source": "Dutchie listing",
+   "miles": 36.0,
+   "minutes": 49
+  },
+  "d:green-door-exclusive-rec": {
+   "name": "URB Cannabis - Detroit",
+   "city": "Detroit",
+   "lat": 42.3314702,
+   "lon": -83.1339795,
+   "coord_source": "Dutchie listing",
+   "miles": 35.8,
+   "minutes": 47
+  },
+  "d:420-factory": {
+   "name": "420 Factory",
+   "city": "Detroit",
+   "lat": 42.348214,
+   "lon": -83.196999,
+   "coord_source": "Weedmaps listing",
+   "miles": 36.4,
+   "minutes": 49
+  },
+  "d:fly-shifter-rec-cannabis-westdetroit": {
+   "name": "Fly Shifter Recreational Cannabis - West Detroit",
+   "city": "Detroit",
+   "lat": 42.3537008,
+   "lon": -83.216713,
+   "coord_source": "Dutchie listing",
+   "miles": 37.5,
+   "minutes": 49
+  },
+  "d:the-flower-bowl-detroit": {
+   "name": "The Flower Bowl - Corktown",
+   "city": "Detroit",
+   "lat": 42.32152079999999,
+   "lon": -83.0706584,
+   "coord_source": "Dutchie listing",
+   "miles": 36.8,
+   "minutes": 47
+  },
+  "d:green-acres-detroit-8-mile": {
+   "name": "Green Acres - Detroit 8 Mile",
+   "city": "Detroit",
+   "lat": 42.32971819999999,
+   "lon": -83.0424533,
+   "coord_source": "Dutchie listing",
+   "miles": 39.7,
+   "minutes": 49
+  },
+  "d:cloud-cannabis-detroit": {
+   "name": "Cloud Cannabis (Detroit)",
+   "city": "Detroit",
+   "lat": 42.331427,
+   "lon": -83.0457538,
+   "coord_source": "Dutchie listing",
+   "miles": 38.6,
+   "minutes": 49
+  },
+  "d:luxury-loud": {
+   "name": "Luxury Loud",
+   "city": "Detroit",
+   "lat": 42.3298552,
+   "lon": -83.0878147,
+   "coord_source": "Dutchie listing",
+   "miles": 36.6,
+   "minutes": 45
+  },
+  "d:utopia-gardens": {
+   "name": "Utopia Gardens",
+   "city": "Detroit",
+   "lat": 42.34847389999999,
+   "lon": -83.00898649999999,
+   "coord_source": "Dutchie listing",
+   "miles": 40.8,
+   "minutes": 53
+  },
+  "d:light-em-up-detroit-med": {
+   "name": "Light Em Up - Detroit",
+   "city": "Detroit",
+   "lat": 42.34414,
+   "lon": -83.12840899999999,
+   "coord_source": "Dutchie listing",
+   "miles": 37.5,
+   "minutes": 50
+  },
+  "d:nobo-south-haven": {
+   "name": "NOBO South Haven",
+   "city": "South Haven",
+   "lat": 42.3750985,
+   "lon": -86.2681932,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:jars-saugatuck": {
+   "name": "JARS Cannabis – Saugatuck",
+   "city": "Fennville",
+   "lat": 42.6272761,
+   "lon": -86.2083658,
+   "coord_source": "Dutchie listing",
+   "miles": 178.7,
+   "minutes": 219
+  },
+  "d:timber-cannabis-allegan": {
+   "name": "Timber Cannabis Co. (Allegan)",
+   "city": "Allegan",
+   "lat": 42.5252659,
+   "lon": -85.8493033,
+   "coord_source": "Dutchie listing",
+   "miles": 155.3,
+   "minutes": 186
+  },
+  "d:trikhoma-llc-allegan-rec": {
+   "name": "Trikhoma LLC Allegan Rec",
+   "city": "Allegan",
+   "lat": 42.5222679,
+   "lon": -85.83466639999999,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:smilez-allegan": {
+   "name": "Allegan-Smilez",
+   "city": "Allegan",
+   "lat": 42.5288161,
+   "lon": -85.84856359999999,
+   "coord_source": "Dutchie listing",
+   "miles": 155.6,
+   "minutes": 187
+  },
+  "d:heritage-provisioning-battle-creek": {
+   "name": "Heritage Provisioning (Bedford Charter)",
+   "city": "Battle Creek",
+   "lat": 42.3604816,
+   "lon": -85.28239169999999,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:lumberjacks": {
+   "name": "Lumberjacks - Dowling",
+   "city": "Dowling",
+   "lat": 42.5225543,
+   "lon": -85.25295849999999,
+   "coord_source": "Dutchie listing",
+   "miles": 131.3,
+   "minutes": 159
+  },
+  "d:harbor-farms-pc-charlotte": {
+   "name": "Harbor Farmz - Charlotte",
+   "city": "Charlotte",
+   "lat": 42.5656956,
+   "lon": -84.82940839999999,
+   "coord_source": "Dutchie listing",
+   "miles": 122.3,
+   "minutes": 138
+  },
+  "d:checkout-charlotte": {
+   "name": "High Society - Charlotte",
+   "city": "Charlotte",
+   "lat": 42.5715991,
+   "lon": -84.8270605,
+   "coord_source": "Dutchie listing",
+   "miles": 122.1,
+   "minutes": 139
+  },
+  "d:depot-dispo": {
+   "name": "Depot Dispo",
+   "city": "Leslie",
+   "lat": 42.4517286,
+   "lon": -84.4289951,
+   "coord_source": "Dutchie listing",
+   "miles": 88.2,
+   "minutes": 104
+  },
+  "d:mi-pinckney-hp": {
+   "name": "High Profile - Pinckney",
+   "city": "Pinckney",
+   "lat": 42.45692760000001,
+   "lon": -83.9347897,
+   "coord_source": "Dutchie listing",
+   "miles": 58.7,
+   "minutes": 81
+  },
+  "d:dispo-whitmore-lake": {
+   "name": "Dispo Whitmore Lake",
+   "city": "Whitmore Lake",
+   "lat": 42.3788,
+   "lon": -83.760335,
+   "coord_source": "Weedmaps listing",
+   "miles": 47.4,
+   "minutes": 59
+  },
+  "d:quest-cannabis": {
+   "name": "Quest Cannabis (REC)",
+   "city": "Whitmore Lake",
+   "lat": 42.4084078,
+   "lon": -83.76167939999999,
+   "coord_source": "Dutchie listing",
+   "miles": 49.3,
+   "minutes": 62
+  },
+  "d:planted-provisioning": {
+   "name": "Planted Provisioning",
+   "city": "Whitmore Lake",
+   "lat": 42.42302,
+   "lon": -83.76197,
+   "coord_source": "Weedmaps listing",
+   "miles": 50.6,
+   "minutes": 63
+  },
+  "d:mi-webberville-hp": {
+   "name": "High Profile - Webberville",
+   "city": "Webberville",
+   "lat": 42.657807,
+   "lon": -84.191566,
+   "coord_source": "Dutchie listing",
+   "miles": 86.4,
+   "minutes": 100
+  },
+  "d:levels-redford": {
+   "name": "Levels - Redford",
+   "city": "Redford Township",
+   "lat": 42.3708097,
+   "lon": -83.280656,
+   "coord_source": "Dutchie listing",
+   "miles": 36.9,
+   "minutes": 53
+  },
+  "d:the-greenhouse-of-walled-lake-rec": {
+   "name": "The Greenhouse of Walled Lake - Rec",
+   "city": "Walled Lake",
+   "lat": 42.531656,
+   "lon": -83.48504109999999,
+   "coord_source": "Dutchie listing",
+   "miles": 48.6,
+   "minutes": 62
+  },
+  "d:the-green-house-of-walled-lake": {
+   "name": "The Greenhouse of Walled Lake",
+   "city": "Walled Lake",
+   "lat": 42.531656,
+   "lon": -83.48504109999999,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:green-acres-redford": {
+   "name": "Green Acres Redford",
+   "city": "Redford Township",
+   "lat": 42.3624269,
+   "lon": -83.2747641,
+   "coord_source": "Dutchie listing",
+   "miles": 35.7,
+   "minutes": 51
+  },
+  "d:lume-cannabis-co-walled-lake": {
+   "name": "Lume Cannabis Co. (Walled Lake)",
+   "city": "Walled Lake",
+   "lat": 42.5392642,
+   "lon": -83.4808788,
+   "coord_source": "Dutchie listing",
+   "miles": 49.2,
+   "minutes": 63
+  },
+  "d:zazen-dispensary-redford": {
+   "name": "Zazen Dispensary - Redford",
+   "city": "Redford Township",
+   "lat": 42.4281674,
+   "lon": -83.29746779999999,
+   "coord_source": "Dutchie listing",
+   "miles": 45.6,
+   "minutes": 58
+  },
+  "d:bazonzoes-walled-lake-rec": {
+   "name": "Bazonzoes - Walled Lake (Rec)",
+   "city": "Walled Lake",
+   "lat": 42.5393976,
+   "lon": -83.4661473,
+   "coord_source": "Dutchie listing",
+   "miles": 48.3,
+   "minutes": 60
+  },
+  "d:jazz-club-2-detroit": {
+   "name": "Jazz Club 2 - Detroit",
+   "city": "Detroit",
+   "lat": 42.413334,
+   "lon": -83.2764426,
+   "coord_source": "Dutchie listing",
+   "miles": 45.6,
+   "minutes": 57
+  },
+  "d:detroit-michigan": {
+   "name": "Ascend Dispensary - Detroit",
+   "city": "Detroit",
+   "lat": 42.4255753,
+   "lon": -83.28124919999999,
+   "coord_source": "Dutchie listing",
+   "miles": 46.4,
+   "minutes": 60
+  },
+  "d:hytek-detroit": {
+   "name": "Hytek Detroit",
+   "city": "Detroit",
+   "lat": 42.3798954,
+   "lon": -83.2410589,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:the-refinery-detroit": {
+   "name": "The Refinery (Detroit)",
+   "city": "Detroit",
+   "lat": 42.379937,
+   "lon": -83.241089,
+   "coord_source": "Weedmaps listing",
+   "miles": 40.2,
+   "minutes": 54
+  },
+  "d:ZAZA-detroit": {
+   "name": "ZAZA - Detroit",
+   "city": "Detroit",
+   "lat": 42.3832648,
+   "lon": -83.235968,
+   "coord_source": "Dutchie listing",
+   "miles": 40.0,
+   "minutes": 53
+  },
+  "d:love-cannabis-co": {
+   "name": "LUV Cannabis Co.",
+   "city": "Detroit",
+   "lat": 42.4293629,
+   "lon": -83.2369452,
+   "coord_source": "Dutchie listing",
+   "miles": 43.2,
+   "minutes": 58
+  },
+  "d:plan-b-wellness-detroit-rec": {
+   "name": "Plan B Wellness (Detroit) REC",
+   "city": "Detroit",
+   "lat": 42.4435933,
+   "lon": -83.24078,
+   "coord_source": "Dutchie listing",
+   "miles": 44.4,
+   "minutes": 59
+  },
+  "d:dreams-canna": {
+   "name": "Dreams Canna",
+   "city": "Southfield",
+   "lat": 42.50067,
+   "lon": -83.28449,
+   "coord_source": "Weedmaps listing",
+   "miles": 48.9,
+   "minutes": 64
+  },
+  "d:lume-southfield-med": {
+   "name": "Lume Cannabis Co. (Southfield)",
+   "city": "Southfield",
+   "lat": 42.48467710000001,
+   "lon": -83.260775,
+   "coord_source": "Dutchie listing",
+   "miles": 47.1,
+   "minutes": 62
+  },
+  "d:the-house-of-mary-jane": {
+   "name": "The House of Mary Jane",
+   "city": "Detroit",
+   "lat": 42.4316593,
+   "lon": -83.1871858,
+   "coord_source": "Dutchie listing",
+   "miles": 45.7,
+   "minutes": 58
+  },
+  "d:green-blaze": {
+   "name": "Green Blaze",
+   "city": "Detroit",
+   "lat": 42.4449306,
+   "lon": -83.1866931,
+   "coord_source": "Dutchie listing",
+   "miles": 44.8,
+   "minutes": 60
+  },
+  "d:detroit-herbal-center1": {
+   "name": "High Club Cannabis Detroit",
+   "city": "Detroit",
+   "lat": 42.3932747,
+   "lon": -83.1597913,
+   "coord_source": "Dutchie listing",
+   "miles": 42.6,
+   "minutes": 53
+  },
+  "d:casino-cannabis-retail": {
+   "name": "High Roller Cannabis",
+   "city": "Detroit",
+   "lat": 42.40228279999999,
+   "lon": -83.16139609999999,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:the-clinic-detroit": {
+   "name": "The Clinic Detroit",
+   "city": "Detroit",
+   "lat": 42.444885,
+   "lon": -83.183779,
+   "coord_source": "Weedmaps listing",
+   "miles": 45.0,
+   "minutes": 60
+  },
+  "d:dank-garden-detroit": {
+   "name": "Dank Garden",
+   "city": "Detroit",
+   "lat": 42.3949912,
+   "lon": -83.14865379999999,
+   "coord_source": "Dutchie listing",
+   "miles": 43.2,
+   "minutes": 54
+  },
+  "d:leaf-and-bud-livernois-rec": {
+   "name": "Leaf and Bud - Livernois",
+   "city": "Detroit",
+   "lat": 42.3957848,
+   "lon": -83.1391008,
+   "coord_source": "Dutchie listing",
+   "miles": 42.6,
+   "minutes": 54
+  },
+  "d:eleven-cannabis-company": {
+   "name": "Eleven Cannabis Company",
+   "city": "Berkley",
+   "lat": 42.4890345,
+   "lon": -83.1896733,
+   "coord_source": "Dutchie listing",
+   "miles": 47.9,
+   "minutes": 65
+  },
+  "d:simply-loud": {
+   "name": "Simply Loud",
+   "city": "Detroit",
+   "lat": 42.369915,
+   "lon": -83.069782,
+   "coord_source": "Weedmaps listing",
+   "miles": 40.1,
+   "minutes": 51
+  },
+  "d:jars-detroit-west": {
+   "name": "JARS Cannabis – West Detroit",
+   "city": "Detroit",
+   "lat": 42.445577,
+   "lon": -83.147494,
+   "coord_source": "Weedmaps listing",
+   "miles": 46.8,
+   "minutes": 63
+  },
+  "d:pleasantrees-detroit": {
+   "name": "Pleasantrees (Hamtramck)",
+   "city": "Hamtramck",
+   "lat": 42.3911026,
+   "lon": -83.06044659999999,
+   "coord_source": "Dutchie listing",
+   "miles": 42.1,
+   "minutes": 54
+  },
+  "d:puff-canna-co-hamtramck-rec": {
+   "name": "Exclusive Hamtramck",
+   "city": "Hamtramck",
+   "lat": 42.40411779999999,
+   "lon": -83.0632147,
+   "coord_source": "Dutchie listing",
+   "miles": 43.1,
+   "minutes": 57
+  },
+  "d:weed-mart-new-buffalo": {
+   "name": "Weed Mart - Hamtramck",
+   "city": "Hamtramck",
+   "lat": 42.4032798,
+   "lon": -83.06252800000001,
+   "coord_source": "Dutchie listing",
+   "miles": 43.1,
+   "minutes": 56
+  },
+  "d:noxx-woodward": {
+   "name": "NOXX - Woodward",
+   "city": "Pleasant Ridge",
+   "lat": 42.46802479999999,
+   "lon": -83.1389961,
+   "coord_source": "Dutchie listing",
+   "miles": 51.2,
+   "minutes": 64
+  },
+  "d:green-buddha-ferndale-rec": {
+   "name": "Green Buddha - Ferndale (REC)",
+   "city": "Ferndale",
+   "lat": 42.4620723,
+   "lon": -83.1234693,
+   "coord_source": "Dutchie listing",
+   "miles": 48.5,
+   "minutes": 62
+  },
+  "d:ferndale-mi": {
+   "name": "King of Budz - Ferndale",
+   "city": "Ferndale",
+   "lat": 42.46078320000001,
+   "lon": -83.1179257,
+   "coord_source": "Dutchie listing",
+   "miles": 48.1,
+   "minutes": 60
+  },
+  "d:natures-remedy-ferndale": {
+   "name": "Nature's Remedy - Ferndale",
+   "city": "Ferndale",
+   "lat": 42.4668698,
+   "lon": -83.1259639,
+   "coord_source": "Dutchie listing",
+   "miles": 49.0,
+   "minutes": 63
+  },
+  "d:the-hive-at-bdt": {
+   "name": "The Hive at BDT",
+   "city": "Hazel Park",
+   "lat": 42.4544447,
+   "lon": -83.1029794,
+   "coord_source": "Dutchie listing",
+   "miles": 47.7,
+   "minutes": 59
+  },
+  "d:dispo-hazel-park": {
+   "name": "Dispo Hazel Park",
+   "city": "Hazel Park",
+   "lat": 42.461395,
+   "lon": -83.110782,
+   "coord_source": "Weedmaps listing",
+   "miles": 47.8,
+   "minutes": 59
+  },
+  "d:ch-pleasant-ridge": {
+   "name": "The Cake House - Pleasant Ridge",
+   "city": "Pleasant Ridge",
+   "lat": 42.4751454,
+   "lon": -83.1345399,
+   "coord_source": "Dutchie listing",
+   "miles": 49.8,
+   "minutes": 62
+  },
+  "d:shango-hazel-park": {
+   "name": "Gramz - Hazel Park",
+   "city": "Hazel Park",
+   "lat": 42.46004019999999,
+   "lon": -83.10620879999999,
+   "coord_source": "Dutchie listing",
+   "miles": 47.6,
+   "minutes": 59
+  },
+  "d:wraps-detroit-rec": {
+   "name": "Vive Cannabis Co. REC",
+   "city": "Detroit",
+   "lat": 42.3775343,
+   "lon": -83.0287949,
+   "coord_source": "Dutchie listing",
+   "miles": 41.9,
+   "minutes": 53
+  },
+  "d:high-club-royal-oak": {
+   "name": "Royal Treatment",
+   "city": "Royal Oak",
+   "lat": 42.480042,
+   "lon": -83.13896299999999,
+   "coord_source": "Dutchie listing",
+   "miles": 50.8,
+   "minutes": 64
+  },
+  "d:jars-hazel-park": {
+   "name": "JARS Cannabis - Hazel Park",
+   "city": "Hazel Park",
+   "lat": 42.4477493,
+   "lon": -83.0836538,
+   "coord_source": "Dutchie listing",
+   "miles": 46.9,
+   "minutes": 59
+  },
+  "d:green-pharm-hazel-park-rec": {
+   "name": "Green Pharm - Hazel Park REC",
+   "city": "Hazel Park",
+   "lat": 42.4612845,
+   "lon": -83.0973858,
+   "coord_source": "Dutchie listing",
+   "miles": 47.8,
+   "minutes": 59
+  },
+  "d:house-of-dank-woodward": {
+   "name": "House of Dank Recreational Cannabis - Woodward",
+   "city": "Berkley",
+   "lat": 42.4988929,
+   "lon": -83.1683755,
+   "coord_source": "Dutchie listing",
+   "miles": 52.4,
+   "minutes": 66
+  },
+  "d:berkeley-rec": {
+   "name": "Lume Cannabis Co. (Berkley)",
+   "city": "Berkley",
+   "lat": 42.503116,
+   "lon": -83.17736599999999,
+   "coord_source": "Dutchie listing",
+   "miles": 53.1,
+   "minutes": 68
+  },
+  "d:house-of-dank-recreational-cannabis-8-mile": {
+   "name": "House of Dank Recreational Cannabis - 8 Mile",
+   "city": "Detroit",
+   "lat": 42.44684489999999,
+   "lon": -83.0705207,
+   "coord_source": "Dutchie listing",
+   "miles": 47.4,
+   "minutes": 60
+  },
+  "d:clarity": {
+   "name": "Clarity",
+   "city": "Hazel Park",
+   "lat": 42.4728327,
+   "lon": -83.1047291,
+   "coord_source": "Dutchie listing",
+   "miles": 48.2,
+   "minutes": 61
+  },
+  "d:rush-cannabis": {
+   "name": "Rush Cannabis - Hazel Park",
+   "city": "Hazel Park",
+   "lat": 42.47447,
+   "lon": -83.104815,
+   "coord_source": "Weedmaps listing",
+   "miles": 48.3,
+   "minutes": 61
+  },
+  "d:ds-nugs": {
+   "name": "D's Nugs",
+   "city": "Detroit",
+   "lat": 42.3650105,
+   "lon": -83.0046635,
+   "coord_source": "Dutchie listing",
+   "miles": 41.4,
+   "minutes": 54
+  },
+  "d:pure-warren-rec": {
+   "name": "Pure - Warren REC",
+   "city": "Warren",
+   "lat": 42.4767612,
+   "lon": -83.08396839999999,
+   "coord_source": "Dutchie listing",
+   "miles": 50.0,
+   "minutes": 63
+  },
+  "d:fly-shifter-rec-cannabis-detroit": {
+   "name": "Fly Shifter Recreational Cannabis - East Detroit",
+   "city": "Detroit",
+   "lat": 42.4474145,
+   "lon": -83.0402072,
+   "coord_source": "Dutchie listing",
+   "miles": 47.2,
+   "minutes": 63
+  },
+  "d:detroit-dispensary-menu": {
+   "name": "Backpack Boyz - Detroit",
+   "city": "Detroit",
+   "lat": 42.4474557,
+   "lon": -83.03985159999999,
+   "coord_source": "Dutchie listing",
+   "miles": 49.0,
+   "minutes": 63
+  },
+  "d:detroit-mi": {
+   "name": "King of Budz - Detroit",
+   "city": "Detroit",
+   "lat": 42.4003132,
+   "lon": -83.0010111,
+   "coord_source": "Dutchie listing",
+   "miles": 44.2,
+   "minutes": 56
+  },
+  "d:jars-madison-heights": {
+   "name": "JARS Cannabis - Madison Heights",
+   "city": "Madison Heights",
+   "lat": 42.5040969,
+   "lon": -83.1165213,
+   "coord_source": "Dutchie listing",
+   "miles": 50.8,
+   "minutes": 62
+  },
+  "d:gramz-cannabis-detroit": {
+   "name": "Gramz Cannabis - Detroit",
+   "city": "Detroit",
+   "lat": 42.4475251,
+   "lon": -83.0350364,
+   "coord_source": "Dutchie listing",
+   "miles": 47.5,
+   "minutes": 63
+  },
+  "d:cd-ventures-2-llc": {
+   "name": "Zippy Cannabis",
+   "city": "Warren",
+   "lat": 42.4874525,
+   "lon": -83.0844087,
+   "coord_source": "Dutchie listing",
+   "miles": 50.4,
+   "minutes": 63
+  },
+  "d:liberty-madison-heights": {
+   "name": "Liberty (Madison Heights REC)",
+   "city": "Madison Heights",
+   "lat": 42.510829,
+   "lon": -83.11686,
+   "coord_source": "Weedmaps listing",
+   "miles": 51.3,
+   "minutes": 63
+  },
+  "d:hyde-cannabis-co": {
+   "name": "Hyde Cannabis Co.",
+   "city": "Detroit",
+   "lat": 42.4478751,
+   "lon": -83.0239273,
+   "coord_source": "Dutchie listing",
+   "miles": 46.9,
+   "minutes": 63
+  },
+  "d:house-of-dank-gratiot": {
+   "name": "House of Dank Recreational Cannabis - Gratiot",
+   "city": "Detroit",
+   "lat": 42.4126708,
+   "lon": -82.9929362,
+   "coord_source": "Dutchie listing",
+   "miles": 45.8,
+   "minutes": 59
+  },
+  "d:gatsby-cannabis-royal-oak": {
+   "name": "Gatsby Cannabis - Royal Oak",
+   "city": "Royal Oak",
+   "lat": 42.53825519999999,
+   "lon": -83.17858199999999,
+   "coord_source": "Dutchie listing",
+   "miles": 56.1,
+   "minutes": 72
+  },
+  "d:puff-cannabis-co-madison-heights-rec": {
+   "name": "PUFF Madison Heights",
+   "city": "Madison Heights",
+   "lat": 42.5117257,
+   "lon": -83.1068397,
+   "coord_source": "Dutchie listing",
+   "miles": 51.5,
+   "minutes": 64
+  },
+  "d:burn-cannabis-warren": {
+   "name": "Burn Cannabis Warren",
+   "city": "Warren",
+   "lat": 42.4744948,
+   "lon": -83.0463,
+   "coord_source": "Dutchie listing",
+   "miles": 53.2,
+   "minutes": 66
+  },
+  "d:dacut-detroit": {
+   "name": "DACUT - Detroit",
+   "city": "Detroit",
+   "lat": 42.4189549,
+   "lon": -82.98770259999999,
+   "coord_source": "Dutchie listing",
+   "miles": 46.3,
+   "minutes": 60
+  },
+  "d:nirvana-center-center-line": {
+   "name": "Nirvana Cannabis - Center Line",
+   "city": "Center Line",
+   "lat": 42.4721169,
+   "lon": -83.03585509999999,
+   "coord_source": "Dutchie listing",
+   "miles": 49.3,
+   "minutes": 67
+  },
+  "d:mood": {
+   "name": "Mood (Center Line)",
+   "city": "Center Line",
+   "lat": 42.4724987,
+   "lon": -83.03591019999999,
+   "coord_source": "Dutchie listing",
+   "miles": 49.3,
+   "minutes": 67
+  },
+  "d:center-line-sherwood": {
+   "name": "Joyology - Center Line - Sherwood",
+   "city": "Center Line",
+   "lat": 42.47633159999999,
+   "lon": -83.0372541,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:district-3-detroit": {
+   "name": "JARS Cannabis – East Detroit",
+   "city": "Detroit",
+   "lat": 42.4484195,
+   "lon": -83.0071816,
+   "coord_source": "Dutchie listing",
+   "miles": 47.7,
+   "minutes": 65
+  },
+  "d:test-dispo-engineering": {
+   "name": "Engineering Sandbox - Ostrowski's Oasis",
+   "city": "Birmingham",
+   "lat": 42.5548457,
+   "lon": -83.2074275,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:house-of-zen": {
+   "name": "House Of Zen",
+   "city": "Detroit",
+   "lat": 42.3869126,
+   "lon": -82.9518025,
+   "coord_source": "Dutchie listing",
+   "miles": 46.5,
+   "minutes": 61
+  },
+  "d:puff-centerline": {
+   "name": "PUFF Center Line",
+   "city": "Center Line",
+   "lat": 42.4884122,
+   "lon": -83.033884,
+   "coord_source": "Dutchie listing",
+   "miles": 53.9,
+   "minutes": 67
+  },
+  "d:the-grove-center-line": {
+   "name": "The Grove (Center Line)",
+   "city": "Center Line",
+   "lat": 42.4873438,
+   "lon": -83.031858,
+   "coord_source": "Dutchie listing",
+   "miles": 53.9,
+   "minutes": 67
+  },
+  "d:jars-centerline1": {
+   "name": "JARS Cannabis – Center Line",
+   "city": "Center Line",
+   "lat": 42.489787,
+   "lon": -83.0337461,
+   "coord_source": "Dutchie listing",
+   "miles": 54.0,
+   "minutes": 67
+  },
+  "d:house-of-dank-centerline": {
+   "name": "House of Dank Recreational Cannabis - Center Line",
+   "city": "Center Line",
+   "lat": 42.4908963,
+   "lon": -83.0331587,
+   "coord_source": "Dutchie listing",
+   "miles": 54.0,
+   "minutes": 67
+  },
+  "d:the-chronic-warren": {
+   "name": "The Chronic - Warren",
+   "city": "Warren",
+   "lat": 42.4690212,
+   "lon": -83.0068458,
+   "coord_source": "Dutchie listing",
+   "miles": 49.2,
+   "minutes": 68
+  },
+  "d:420-Dank-Detroit": {
+   "name": "420 Dank Detroit",
+   "city": "Detroit",
+   "lat": 42.4490962,
+   "lon": -82.986401,
+   "coord_source": "Dutchie listing",
+   "miles": 48.7,
+   "minutes": 66
+  },
+  "d:muha-meds-harper-ave": {
+   "name": "Muha Meds - Harper Ave",
+   "city": "Detroit",
+   "lat": 42.4151319,
+   "lon": -82.9390487,
+   "coord_source": "Dutchie listing",
+   "miles": 47.4,
+   "minutes": 60
+  },
+  "d:essense-kelly-rd": {
+   "name": "Essence HW - Retail",
+   "city": "Harper Woods",
+   "lat": 42.4400524,
+   "lon": -82.94833349999999,
+   "coord_source": "Dutchie listing",
+   "miles": 50.0,
+   "minutes": 65
+  },
+  "d:moses-roses-east-pointe": {
+   "name": "Moses Roses - East Pointe",
+   "city": "Eastpointe",
+   "lat": 42.4508522,
+   "lon": -82.94127429999999,
+   "coord_source": "Dutchie listing",
+   "miles": 51.0,
+   "minutes": 65
+  },
+  "d:GazzzCannabis": {
+   "name": "Gazzz Cannabis Co.",
+   "city": "Roseville",
+   "lat": 42.4999326,
+   "lon": -82.9656614,
+   "coord_source": "Dutchie listing",
+   "miles": 56.9,
+   "minutes": 70
+  },
+  "d:the-chronic-harper-woods": {
+   "name": "The Chronic - Harper Woods",
+   "city": "Harper Woods",
+   "lat": 42.447113,
+   "lon": -82.915905,
+   "coord_source": "Weedmaps listing",
+   "miles": 49.7,
+   "minutes": 63
+  },
+  "d:mint-cannabis-roseville": {
+   "name": "The Mint - Roseville",
+   "city": "Roseville",
+   "lat": 42.5080326,
+   "lon": -82.96770219999999,
+   "coord_source": "Dutchie listing",
+   "miles": 57.7,
+   "minutes": 72
+  },
+  "d:king-of-budz-roseville": {
+   "name": "King of Budz - Roseville",
+   "city": "Roseville",
+   "lat": 42.516353,
+   "lon": -82.952877,
+   "coord_source": "Weedmaps listing",
+   "miles": 58.2,
+   "minutes": 72
+  },
+  "d:burn-cannabis-roseville": {
+   "name": "Burn Cannabis Roseville",
+   "city": "Roseville",
+   "lat": 42.5176265,
+   "lon": -82.95074389999999,
+   "coord_source": "Dutchie listing",
+   "miles": 58.3,
+   "minutes": 72
+  },
+  "d:liv-pontiac-rec": {
+   "name": "LIV Pontiac REC",
+   "city": "Pontiac",
+   "lat": 42.637355,
+   "lon": -83.288495,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:kulture-81": {
+   "name": "Kulture 81",
+   "city": "Pontiac",
+   "lat": 42.63936,
+   "lon": -83.2931892,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:exotics-of-pontiac": {
+   "name": "Exotics of Pontiac",
+   "city": "Pontiac",
+   "lat": 42.6555236,
+   "lon": -83.31378350000001,
+   "coord_source": "Dutchie listing",
+   "miles": 59.5,
+   "minutes": 83
+  },
+  "d:mt-clemens": {
+   "name": "Mt. Clemens (Malow Street)",
+   "city": "Mt Clemens",
+   "lat": 42.59264090000001,
+   "lon": -82.8999264,
+   "coord_source": "Dutchie listing",
+   "miles": 61.7,
+   "minutes": 80
+  },
+  "d:jars-mount-clemens": {
+   "name": "JARS Cannabis – Mt Clemens",
+   "city": "Mt Clemens",
+   "lat": 42.600174,
+   "lon": -82.89928309999999,
+   "coord_source": "Dutchie listing",
+   "miles": 62.2,
+   "minutes": 81
+  },
+  "d:bank-of-buds": {
+   "name": "Bank of Buds",
+   "city": "Mt Clemens",
+   "lat": 42.5927335,
+   "lon": -82.8598477,
+   "coord_source": "Dutchie listing",
+   "miles": 67.8,
+   "minutes": 83
+  },
+  "d:joyology-of-mt-clemens": {
+   "name": "Xhale Cannabis Co.",
+   "city": "Mt Clemens",
+   "lat": 42.6014233,
+   "lon": -82.89177699999999,
+   "coord_source": "Dutchie listing",
+   "miles": 62.7,
+   "minutes": 83
+  },
+  "d:the-bloomery-mtclemens": {
+   "name": "The Bloomery – Mt.Clemens",
+   "city": "Mt Clemens",
+   "lat": 42.6001231,
+   "lon": -82.8741151,
+   "coord_source": "Dutchie listing",
+   "miles": 63.2,
+   "minutes": 79
+  },
+  "d:cloud-cannabis-utica": {
+   "name": "Cloud Cannabis (Utica)",
+   "city": "Utica",
+   "lat": 42.6199294,
+   "lon": -83.0324873,
+   "coord_source": "Dutchie listing",
+   "miles": 62.6,
+   "minutes": 81
+  },
+  "d:puff-cannabis-utica": {
+   "name": "Puff Canna Co. (Utica)",
+   "city": "Utica",
+   "lat": 42.6249549,
+   "lon": -83.03280199999999,
+   "coord_source": "Dutchie listing",
+   "miles": 64.5,
+   "minutes": 81
+  },
+  "d:jars-utica": {
+   "name": "JARS Cannabis - Utica",
+   "city": "Utica",
+   "lat": 42.628025,
+   "lon": -83.00912389999999,
+   "coord_source": "Dutchie listing",
+   "miles": 65.4,
+   "minutes": 84
+  },
+  "d:bowdega-cannabis-store": {
+   "name": "Bowdega Cannabis Store - Utica",
+   "city": "Utica",
+   "lat": 42.6291473,
+   "lon": -83.0117094,
+   "coord_source": "Dutchie listing",
+   "miles": 65.5,
+   "minutes": 84
+  },
+  "d:jars-wayland-rec": {
+   "name": "JARS Cannabis - Wayland",
+   "city": "Wayland",
+   "lat": 42.673161,
+   "lon": -85.6435363,
+   "coord_source": "Dutchie listing",
+   "miles": 159.8,
+   "minutes": 192
+  },
+  "d:the-botanical-co-middleville-rec": {
+   "name": "The Botanical Co. - Middleville - REC",
+   "city": "Middleville",
+   "lat": 42.7174573,
+   "lon": -85.46942349999999,
+   "coord_source": "Dutchie listing",
+   "miles": 152.9,
+   "minutes": 191
+  },
+  "d:lume-grand-rapids": {
+   "name": "Lume Cannabis Co. (Grand Rapids)",
+   "city": "Grand Rapids",
+   "lat": 42.8880164,
+   "lon": -85.6454585,
+   "coord_source": "Dutchie listing",
+   "miles": 171.2,
+   "minutes": 194
+  },
+  "d:mi-grand-rapids-44th-st-hp": {
+   "name": "High Profile - Grand Rapids - 44th St",
+   "city": "Grand Rapids",
+   "lat": 42.88445340000001,
+   "lon": -85.6082897,
+   "coord_source": "Dutchie listing",
+   "miles": 169.1,
+   "minutes": 190
+  },
+  "d:jars-grand-rapids-alpine": {
+   "name": "JARS Cannabis - Grand Rapids 40th St",
+   "city": "Grand Rapids",
+   "lat": 42.8916237,
+   "lon": -85.6442014,
+   "coord_source": "Dutchie listing",
+   "miles": 171.5,
+   "minutes": 194
+  },
+  "d:grand-rapids": {
+   "name": "Cloud Cannabis - (GR 28th St.)",
+   "city": "Grand Rapids",
+   "lat": 42.9121472,
+   "lon": -85.64388850000002,
+   "coord_source": "Dutchie listing",
+   "miles": 170.4,
+   "minutes": 192
+  },
+  "d:exclusive-grand-rapids": {
+   "name": "Exclusive Grand Rapids",
+   "city": "Wyoming",
+   "lat": 42.909278,
+   "lon": -85.609218,
+   "coord_source": "Dutchie listing",
+   "miles": 168.8,
+   "minutes": 190
+  },
+  "d:olswell-cannabis-co-grand-rapids": {
+   "name": "Olswell Cannabis Co. (Grand Rapids)",
+   "city": "Grand Rapids",
+   "lat": 42.912236,
+   "lon": -85.61881319999999,
+   "coord_source": "Dutchie listing",
+   "miles": 169.1,
+   "minutes": 190
+  },
+  "d:noxx-28th-st": {
+   "name": "NOXX - 28th St.",
+   "city": "Grand Rapids",
+   "lat": 42.9120923,
+   "lon": -85.6066226,
+   "coord_source": "Dutchie listing",
+   "miles": 168.4,
+   "minutes": 189
+  },
+  "d:grand-rapids-28th-street-michigan": {
+   "name": "Ascend Dispensary - Grand Rapids - 28th Street",
+   "city": "Grand Rapids",
+   "lat": 42.9134188,
+   "lon": -85.59805209999999,
+   "coord_source": "Dutchie listing",
+   "miles": 168.1,
+   "minutes": 188
+  },
+  "d:house-of-dank-grand-rapids": {
+   "name": "House of Dank Recreational Cannabis - Grand Rapids",
+   "city": "Grand Rapids",
+   "lat": 42.9161395,
+   "lon": -85.5826878,
+   "coord_source": "Dutchie listing",
+   "miles": 167.8,
+   "minutes": 187
+  },
+  "d:levels-cannabis-grand-rapids": {
+   "name": "SKUNKZ Cannabis",
+   "city": "Grand Rapids",
+   "lat": 42.9336541,
+   "lon": -85.66652429999999,
+   "coord_source": "Dutchie listing",
+   "miles": 172.9,
+   "minutes": 198
+  },
+  "d:grand-rapids-century-avenue-michigan": {
+   "name": "Ascend Dispensary - Grand Rapids - Century Ave.",
+   "city": "Grand Rapids",
+   "lat": 42.953837,
+   "lon": -85.67343679999999,
+   "coord_source": "Dutchie listing",
+   "miles": 175.6,
+   "minutes": 195
+  },
+  "d:exclusive-lowell": {
+   "name": "Exclusive Lowell",
+   "city": "Lowell",
+   "lat": 42.9305867,
+   "lon": -85.3677573,
+   "coord_source": "Dutchie listing",
+   "miles": 158.3,
+   "minutes": 180
+  },
+  "d:nirvana-center-lowell": {
+   "name": "Nirvana Cannabis - Lowell",
+   "city": "Lowell",
+   "lat": 42.93031,
+   "lon": -85.353403,
+   "coord_source": "Dutchie listing",
+   "miles": 157.6,
+   "minutes": 179
+  },
+  "d:premier-botanics": {
+   "name": "Premier Botanics",
+   "city": "Lowell",
+   "lat": 42.9308688,
+   "lon": -85.35597399999999,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:lume-cannabis-co-lowell": {
+   "name": "Lume Cannabis Co. (Lowell)",
+   "city": "Lowell",
+   "lat": 42.9317003,
+   "lon": -85.3558932,
+   "coord_source": "Dutchie listing",
+   "miles": 157.7,
+   "minutes": 179
+  },
+  "d:fortuo-lansing": {
+   "name": "Fortuo - Lansing",
+   "city": "Lansing",
+   "lat": 42.6846007,
+   "lon": -84.56832179999999,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:mango-cannabis-lansing-mi": {
+   "name": "Mango Cannabis Lansing",
+   "city": "Lansing",
+   "lat": 42.6757297,
+   "lon": -84.5480967,
+   "coord_source": "Dutchie listing",
+   "miles": 104.3,
+   "minutes": 118
+  },
+  "d:jars-lansing": {
+   "name": "JARS Cannabis – Lansing",
+   "city": "Lansing",
+   "lat": 42.655117,
+   "lon": -84.532522,
+   "coord_source": "Weedmaps listing",
+   "miles": 104.3,
+   "minutes": 118
+  },
+  "d:bazonzoes-south-lansing": {
+   "name": "Bazonzoes - South Lansing",
+   "city": "Lansing",
+   "lat": 42.6614881,
+   "lon": -84.53978819999999,
+   "coord_source": "Dutchie listing",
+   "miles": 103.8,
+   "minutes": 118
+  },
+  "d:ch-lansing": {
+   "name": "The Cake House - Lansing",
+   "city": "Lansing",
+   "lat": 42.6833502,
+   "lon": -84.5474368,
+   "coord_source": "Dutchie listing",
+   "miles": 104.8,
+   "minutes": 119
+  },
+  "d:pure-options-lansing-south": {
+   "name": "Pure Options - Lansing South | 101",
+   "city": "Lansing",
+   "lat": 42.6730278,
+   "lon": -84.5372493,
+   "coord_source": "Dutchie listing",
+   "miles": 103.9,
+   "minutes": 117
+  },
+  "d:homegrown-cannabis-company": {
+   "name": "Homegrown - Lansing",
+   "city": "Lansing",
+   "lat": 42.6833341,
+   "lon": -84.5376588,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:herbana-lansing": {
+   "name": "Herbana (Lansing)",
+   "city": "Lansing",
+   "lat": 42.7408139,
+   "lon": -84.57908479999999,
+   "coord_source": "Dutchie listing",
+   "miles": 109.1,
+   "minutes": 125
+  },
+  "d:bazonzoes-provisioning-center": {
+   "name": "Bazonzoes Provisioning Center",
+   "city": "Lansing",
+   "lat": 42.74777539999999,
+   "lon": -84.5790439,
+   "coord_source": "Dutchie listing",
+   "miles": 109.4,
+   "minutes": 127
+  },
+  "d:the-botanical-co-lansing-rec": {
+   "name": "The Botanical Co. - Lansing - REC",
+   "city": "Lansing",
+   "lat": 42.7690825,
+   "lon": -84.5902444,
+   "coord_source": "Dutchie listing",
+   "miles": 110.5,
+   "minutes": 129
+  },
+  "d:pure-options-express-lansing-south": {
+   "name": "Pure Options Express – Dunckel | 107",
+   "city": "Lansing",
+   "lat": 42.6893691,
+   "lon": -84.5081371,
+   "coord_source": "Dutchie listing",
+   "miles": 102.4,
+   "minutes": 117
+  },
+  "d:first-class-lansing": {
+   "name": "First Class - Lansing",
+   "city": "Lansing",
+   "lat": 42.7592484,
+   "lon": -84.5666437,
+   "coord_source": "Dutchie listing",
+   "miles": 109.1,
+   "minutes": 126
+  },
+  "d:Pure-Options-Lansing-Midtown": {
+   "name": "Pure Options - Lansing Midtown | 103",
+   "city": "Lansing",
+   "lat": 42.7433844,
+   "lon": -84.5460452,
+   "coord_source": "Dutchie listing",
+   "miles": 107.5,
+   "minutes": 124
+  },
+  "d:house-of-dank-lansing": {
+   "name": "House of Dank Recreational Cannabis - Lansing",
+   "city": "Lansing",
+   "lat": 42.7629247,
+   "lon": -84.54314579999999,
+   "coord_source": "Dutchie listing",
+   "miles": 108.7,
+   "minutes": 126
+  },
+  "d:cannaisseur-rec": {
+   "name": "Cannaisseur REC",
+   "city": "Lansing",
+   "lat": 42.7657814,
+   "lon": -84.5423904,
+   "coord_source": "Dutchie listing",
+   "miles": 108.9,
+   "minutes": 126
+  },
+  "d:pure-options-frandor": {
+   "name": "Pure Options - East Lansing | 100",
+   "city": "Lansing",
+   "lat": 42.7344566,
+   "lon": -84.50870049999999,
+   "coord_source": "Dutchie listing",
+   "miles": 105.0,
+   "minutes": 119
+  },
+  "d:jars-okemo": {
+   "name": "JARS Cannabis - Okemos",
+   "city": "Meridian Charter Township",
+   "lat": 42.6838713,
+   "lon": -84.4316676,
+   "coord_source": "Dutchie listing",
+   "miles": 98.0,
+   "minutes": 111
+  },
+  "d:pleasantrees": {
+   "name": "Pleasantrees (East Lansing)",
+   "city": "East Lansing",
+   "lat": 42.747435,
+   "lon": -84.45149920000001,
+   "coord_source": "Dutchie listing",
+   "miles": 103.5,
+   "minutes": 122
+  },
+  "d:high-society-llc-east-lansing": {
+   "name": "High Society (East Lansing)",
+   "city": "East Lansing",
+   "lat": 42.749362,
+   "lon": -84.448151,
+   "coord_source": "Dutchie listing",
+   "miles": 103.4,
+   "minutes": 122
+  },
+  "d:herbana-haslett": {
+   "name": "Herbana (Haslett)",
+   "city": "Meridian Charter Township",
+   "lat": 42.7464776,
+   "lon": -84.42643129999999,
+   "coord_source": "Dutchie listing",
+   "miles": 102.4,
+   "minutes": 121
+  },
+  "d:flora1": {
+   "name": "Flora Cannabis",
+   "city": "East Lansing",
+   "lat": 42.7759295,
+   "lon": -84.40862829999999,
+   "coord_source": "Dutchie listing",
+   "miles": 101.9,
+   "minutes": 125
+  },
+  "d:local-roots-cannabis": {
+   "name": "Local Roots Cannabis - Laingsburg",
+   "city": "Laingsburg",
+   "lat": 42.8912853,
+   "lon": -84.3528494,
+   "coord_source": "Dutchie listing",
+   "miles": 109.5,
+   "minutes": 133
+  },
+  "d:local-roots-perry": {
+   "name": "Local Roots Cannabis - Perry",
+   "city": "Perry",
+   "lat": 42.8336584,
+   "lon": -84.2200629,
+   "coord_source": "Dutchie listing",
+   "miles": 98.4,
+   "minutes": 116
+  },
+  "d:timber-cannabis-co-holly": {
+   "name": "Timber Cannabis Co. - Holly",
+   "city": "Holly",
+   "lat": 42.79747,
+   "lon": -83.62738,
+   "coord_source": "Weedmaps listing",
+   "miles": 73.6,
+   "minutes": 100
+  },
+  "d:holly-rec": {
+   "name": "Lume Cannabis Co. (Holly)",
+   "city": "Holly",
+   "lat": 42.8059213,
+   "lon": -83.6291273,
+   "coord_source": "Dutchie listing",
+   "miles": 74.6,
+   "minutes": 100
+  },
+  "d:planet-59-waterford-mi": {
+   "name": "Planet 59 - Waterford MI",
+   "city": "Waterford Twp",
+   "lat": 42.6579183,
+   "lon": -83.3810063,
+   "coord_source": "Dutchie listing",
+   "miles": 58.2,
+   "minutes": 79
+  },
+  "d:moses-roses-waterford-med": {
+   "name": "Moses Roses - Waterford",
+   "city": "Waterford Twp",
+   "lat": 42.7024443,
+   "lon": -83.4025509,
+   "coord_source": "Dutchie listing",
+   "miles": 60.3,
+   "minutes": 81
+  },
+  "d:levels-cannabis-waterford-rec": {
+   "name": "Levels – Waterford",
+   "city": "Waterford Twp",
+   "lat": 42.6661907,
+   "lon": -83.3284609,
+   "coord_source": "Dutchie listing",
+   "miles": 60.0,
+   "minutes": 83
+  },
+  "d:grams-club-rec": {
+   "name": "Joyology Orion",
+   "city": "Auburn Hills",
+   "lat": 42.708583,
+   "lon": -83.2325693,
+   "coord_source": "Dutchie listing",
+   "miles": 70.7,
+   "minutes": 85
+  },
+  "d:jars-oxford-rec": {
+   "name": "JARS Cannabis – Oxford",
+   "city": "Oxford",
+   "lat": 42.8078875,
+   "lon": -83.2490325,
+   "coord_source": "Dutchie listing",
+   "miles": 77.3,
+   "minutes": 95
+  },
+  "d:lume-cannabis-co-oxford": {
+   "name": "Lume Cannabis Co. (Oxford)",
+   "city": "Oxford",
+   "lat": 42.8152107,
+   "lon": -83.2522525,
+   "coord_source": "Dutchie listing",
+   "miles": 78.2,
+   "minutes": 97
+  },
+  "d:rush-oxford": {
+   "name": "Rush Cannabis - Oxford",
+   "city": "Oxford",
+   "lat": 42.8277337,
+   "lon": -83.2666465,
+   "coord_source": "Dutchie listing",
+   "miles": 79.0,
+   "minutes": 98
+  },
+  "d:pure-oxford-rec": {
+   "name": "Pure - Oxford REC",
+   "city": "Oxford",
+   "lat": 42.8155545,
+   "lon": -83.2506844,
+   "coord_source": "Dutchie listing",
+   "miles": 78.2,
+   "minutes": 98
+  },
+  "d:the-gardenz": {
+   "name": "The Gardenz",
+   "city": "Oxford",
+   "lat": 42.8265616,
+   "lon": -83.24791420000001,
+   "coord_source": "Dutchie listing",
+   "miles": 79.4,
+   "minutes": 99
+  },
+  "d:dispo-romeo": {
+   "name": "Dispo Romeo",
+   "city": "Romeo",
+   "lat": 42.8096267,
+   "lon": -82.98077219999999,
+   "coord_source": "Dutchie listing",
+   "miles": 78.9,
+   "minutes": 98
+  },
+  "d:michigan-aspire-iv-llc-dba-gramz-cannabis-romeo": {
+   "name": "Gramz Cannabis - Romeo",
+   "city": "Romeo",
+   "lat": 42.81803619999999,
+   "lon": -82.9810512,
+   "coord_source": "Dutchie listing",
+   "miles": 79.5,
+   "minutes": 100
+  },
+  "d:zips-dispo": {
+   "name": "High Q Cannabis",
+   "city": "New Baltimore",
+   "lat": 42.6668951,
+   "lon": -82.8439283,
+   "coord_source": "Dutchie listing",
+   "miles": 68.0,
+   "minutes": 85
+  },
+  "d:jars-chesterfield": {
+   "name": "JARS Cannabis - Chesterfield/New Baltimore",
+   "city": "New Baltimore",
+   "lat": 42.68003,
+   "lon": -82.82987,
+   "coord_source": "Weedmaps listing",
+   "miles": 69.0,
+   "minutes": 85
+  },
+  "d:pure-chesterfield-new-baltimore-rec": {
+   "name": "Pure - Chesterfield/New Baltimore",
+   "city": "New Baltimore",
+   "lat": 42.683161,
+   "lon": -82.7553365,
+   "coord_source": "Dutchie listing",
+   "miles": 71.9,
+   "minutes": 91
+  },
+  "d:mindright": {
+   "name": "Mindright",
+   "city": "New Baltimore",
+   "lat": 42.6818977,
+   "lon": -82.7541967,
+   "coord_source": "Dutchie listing",
+   "miles": 71.8,
+   "minutes": 91
+  },
+  "d:cloud-cannabis-new-baltimore": {
+   "name": "Cloud Cannabis (New Baltimore)",
+   "city": "New Baltimore",
+   "lat": 42.67819,
+   "lon": -82.751222,
+   "coord_source": "Weedmaps listing",
+   "miles": 71.4,
+   "minutes": 89
+  },
+  "d:high-society-llc-lenox": {
+   "name": "High Society (Lenox)",
+   "city": "New Haven",
+   "lat": 42.7474455,
+   "lon": -82.7746257,
+   "coord_source": "Dutchie listing",
+   "miles": 74.6,
+   "minutes": 92
+  },
+  "d:mystic-cannabis-memphis": {
+   "name": "Mystic Cannabis - Memphis",
+   "city": "Memphis",
+   "lat": 42.8967521,
+   "lon": -82.7688076,
+   "coord_source": "Dutchie listing",
+   "miles": 86.5,
+   "minutes": 110
+  },
+  "d:31-cannabis-grand-haven": {
+   "name": "31 Cannabis - Grand Haven",
+   "city": "Grand Haven",
+   "lat": 43.0497612,
+   "lon": -86.22106579999999,
+   "coord_source": "Dutchie listing",
+   "miles": 206.9,
+   "minutes": 233
+  },
+  "d:supergood-grand-haven": {
+   "name": "Supergood Grand Haven",
+   "city": "Grand Haven",
+   "lat": 43.0630734,
+   "lon": -86.22838639999999,
+   "coord_source": "Dutchie listing",
+   "miles": 206.3,
+   "minutes": 232
+  },
+  "d:levels-cannabis-grand-haven": {
+   "name": "Levels – Grand Haven",
+   "city": "Grand Haven",
+   "lat": 43.0674909,
+   "lon": -86.217078,
+   "coord_source": "Dutchie listing",
+   "miles": 205.9,
+   "minutes": 231
+  },
+  "d:the-reef-powered-by-highway-dispo-muskegon": {
+   "name": "The Reef Powered By Highway Dispo - Muskegon",
+   "city": "Muskegon Heights",
+   "lat": 43.1904171,
+   "lon": -86.25797050000001,
+   "coord_source": "Dutchie listing",
+   "miles": 210.5,
+   "minutes": 232
+  },
+  "d:the-grassy-knoll": {
+   "name": "The Grassy Knoll",
+   "city": "Muskegon Heights",
+   "lat": 43.2125253,
+   "lon": -86.2582087,
+   "coord_source": "Dutchie listing",
+   "miles": 212.0,
+   "minutes": 234
+  },
+  "d:the-chronic-muskegon": {
+   "name": "The Chronic - Muskegon",
+   "city": "Muskegon",
+   "lat": 43.2129736,
+   "lon": -86.2590895,
+   "coord_source": "Dutchie listing",
+   "miles": 212.0,
+   "minutes": 234
+  },
+  "d:park-place-provisionary": {
+   "name": "New Standard (Park Place)",
+   "city": "Muskegon",
+   "lat": 43.2174989,
+   "lon": -86.2537138,
+   "coord_source": "Dutchie listing",
+   "miles": 212.9,
+   "minutes": 236
+  },
+  "d:31-cannabis-muskegon": {
+   "name": "31 Cannabis - Park Place",
+   "city": "Muskegon",
+   "lat": 43.2175457,
+   "lon": -86.2536877,
+   "coord_source": "Dutchie listing",
+   "miles": 212.9,
+   "minutes": 236
+  },
+  "d:timber-cannabis-co": {
+   "name": "Timber Cannabis Co.",
+   "city": "Muskegon",
+   "lat": 43.2194846,
+   "lon": -86.2515118,
+   "coord_source": "Dutchie listing",
+   "miles": 212.9,
+   "minutes": 236
+  },
+  "d:the-trap-cannabis-co": {
+   "name": "The Trap Cannabis Co.",
+   "city": "Muskegon",
+   "lat": 43.2195442,
+   "lon": -86.24976149999999,
+   "coord_source": "Dutchie listing",
+   "miles": 213.0,
+   "minutes": 236
+  },
+  "d:jars-muskegon1": {
+   "name": "JARS Cannabis – Muskegon",
+   "city": "Muskegon",
+   "lat": 43.2193589,
+   "lon": -86.2447861,
+   "coord_source": "Dutchie listing",
+   "miles": 211.4,
+   "minutes": 236
+  },
+  "d:mi-muskegon-hp": {
+   "name": "High Profile - Muskegon",
+   "city": "Muskegon",
+   "lat": 43.2191698,
+   "lon": -86.2129193,
+   "coord_source": "Dutchie listing",
+   "miles": 211.1,
+   "minutes": 233
+  },
+  "d:nobo-muskegon": {
+   "name": "NOBO - Muskegon",
+   "city": "Muskegon",
+   "lat": 43.2341682,
+   "lon": -86.20922279999999,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:seed2soul-muskegon": {
+   "name": "Envy Canna Co. Muskegon",
+   "city": "Muskegon Charter Township",
+   "lat": 43.2338351,
+   "lon": -86.1512752,
+   "coord_source": "Dutchie listing",
+   "miles": 214.2,
+   "minutes": 237
+  },
+  "d:fields": {
+   "name": "Fields Dispensary",
+   "city": "Muskegon",
+   "lat": 43.2446779,
+   "lon": -86.2033649,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:exclusive-muskegon": {
+   "name": "Exclusive Muskegon",
+   "city": "Muskegon",
+   "lat": 43.2343722,
+   "lon": -86.13103410000001,
+   "coord_source": "Dutchie listing",
+   "miles": 211.6,
+   "minutes": 238
+  },
+  "d:mi-grand-rapids-leonard-st-hp": {
+   "name": "High Profile - Grand Rapids - Leonard St",
+   "city": "Grand Rapids",
+   "lat": 42.985306,
+   "lon": -85.6974525,
+   "coord_source": "Dutchie listing",
+   "miles": 176.0,
+   "minutes": 196
+  },
+  "d:cloud-cannabis-co-grand-rapids-fulton": {
+   "name": "Cloud Cannabis - (GR Fulton St.)",
+   "city": "Grand Rapids",
+   "lat": 42.9636007,
+   "lon": -85.6838291,
+   "coord_source": "Dutchie listing",
+   "miles": 175.9,
+   "minutes": 196
+  },
+  "d:jars-grand-rapids": {
+   "name": "JARS Cannabis – Grand Rapids Alpine",
+   "city": "Grand Rapids",
+   "lat": 42.9965777,
+   "lon": -85.6887094,
+   "coord_source": "Dutchie listing",
+   "miles": 176.3,
+   "minutes": 197
+  },
+  "d:timber-cannabis-co-grand-rapids-ann-st": {
+   "name": "Timber Cannabis Co. - Grand Rapids Ann St",
+   "city": "Grand Rapids",
+   "lat": 42.9971612,
+   "lon": -85.6841424,
+   "coord_source": "Dutchie listing",
+   "miles": 176.1,
+   "minutes": 196
+  },
+  "d:grand-rapids-scribner-avenue-michigan": {
+   "name": "Ascend Dispensary - Grand Rapids - Scribner Ave.",
+   "city": "Grand Rapids",
+   "lat": 42.987904,
+   "lon": -85.67609929999999,
+   "coord_source": "Dutchie listing",
+   "miles": 175.2,
+   "minutes": 194
+  },
+  "d:cookies-ann-st": {
+   "name": "Cookies - Ann St",
+   "city": "Grand Rapids",
+   "lat": 42.99521170000001,
+   "lon": -85.67759799999999,
+   "coord_source": "Dutchie listing",
+   "miles": 175.7,
+   "minutes": 196
+  },
+  "d:noxx-plainfield-ave": {
+   "name": "NOXX - Plainfield Ave.",
+   "city": "Grand Rapids",
+   "lat": 42.98565929999999,
+   "lon": -85.66656449999999,
+   "coord_source": "Dutchie listing",
+   "miles": 174.4,
+   "minutes": 195
+  },
+  "d:lume-cannabis-co-grand-rapids-beltline": {
+   "name": "Lume Cannabis Co. (Grand Rapids Beltline)",
+   "city": "Grand Rapids",
+   "lat": 43.0039408,
+   "lon": -85.59345139999999,
+   "coord_source": "Dutchie listing",
+   "miles": 172.3,
+   "minutes": 191
+  },
+  "d:plushco-rec": {
+   "name": "PlushCo (Rec)",
+   "city": "Muskegon",
+   "lat": 43.2346245,
+   "lon": -86.06794239999999,
+   "coord_source": "Dutchie listing",
+   "miles": 208.4,
+   "minutes": 233
+  },
+  "d:lume-cannabis-co-cedar-springs": {
+   "name": "Lume Cannabis Co. (Cedar Springs)",
+   "city": "Cedar Springs",
+   "lat": 43.2239078,
+   "lon": -85.55093649999999,
+   "coord_source": "Dutchie listing",
+   "miles": 187.9,
+   "minutes": 213
+  },
+  "d:cedar-springs": {
+   "name": "Cloud Cannabis (Cedar Springs)",
+   "city": "Cedar Springs",
+   "lat": 43.2273365,
+   "lon": -85.55081589999999,
+   "coord_source": "Dutchie listing",
+   "miles": 188.1,
+   "minutes": 214
+  },
+  "d:hog-cannabis-co-provisioning": {
+   "name": "HOG Cannabis Co Provisioning",
+   "city": "Belding",
+   "lat": 43.0879599,
+   "lon": -85.2477067,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:ssn-ionia-llc-dba-blazed-cannabis": {
+   "name": "Blazed Cannabis - Ionia",
+   "city": "Ionia",
+   "lat": 42.9872547,
+   "lon": -85.07111739999999,
+   "coord_source": "Dutchie listing",
+   "miles": 147.4,
+   "minutes": 168
+  },
+  "d:arcanna": {
+   "name": "ARCANNA",
+   "city": "Ionia",
+   "lat": 42.9884426,
+   "lon": -85.0310392,
+   "coord_source": "Dutchie listing",
+   "miles": 146.5,
+   "minutes": 168
+  },
+  "d:lume-cannabis-co-owasso": {
+   "name": "Lume Cannabis Co. (Owosso)",
+   "city": "Owosso",
+   "lat": 42.9981712,
+   "lon": -84.1701998,
+   "coord_source": "Dutchie listing",
+   "miles": 110.9,
+   "minutes": 135
+  },
+  "d:house-of-fire": {
+   "name": "Homegrown - Owosso",
+   "city": "Owosso",
+   "lat": 42.9977796,
+   "lon": -84.1697568,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:jars-owosso": {
+   "name": "JARS Cannabis – Owosso",
+   "city": "Owosso",
+   "lat": 42.9972956,
+   "lon": -84.16898420000001,
+   "coord_source": "Dutchie listing",
+   "miles": 111.0,
+   "minutes": 136
+  },
+  "d:smilez-corunna": {
+   "name": "Corunna-Smilez",
+   "city": "Owosso",
+   "lat": 42.997416,
+   "lon": -84.1243738,
+   "coord_source": "Dutchie listing",
+   "miles": 113.6,
+   "minutes": 134
+  },
+  "d:corunna": {
+   "name": "Star Budz - Corunna",
+   "city": "Corunna",
+   "lat": 42.9971517,
+   "lon": -84.1168943,
+   "coord_source": "Dutchie listing",
+   "miles": 113.2,
+   "minutes": 134
+  },
+  "d:smooch-cannabis": {
+   "name": "Smooch Cannabis",
+   "city": "Oakley",
+   "lat": 43.1412442,
+   "lon": -84.1681473,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:moses-roses-chesaning-rec": {
+   "name": "Moses Roses - Chesaning REC",
+   "city": "Chesaning",
+   "lat": 43.1846021,
+   "lon": -84.1145679,
+   "coord_source": "Dutchie listing",
+   "miles": 124.6,
+   "minutes": 146
+  },
+  "d:lightn-up-flushing-rec": {
+   "name": "Light'N Up - Flushing (REC)",
+   "city": "Flushing",
+   "lat": 43.0598976,
+   "lon": -83.80789399999999,
+   "coord_source": "Dutchie listing",
+   "miles": 100.7,
+   "minutes": 115
+  },
+  "d:premier-cannabis-flushing-rec": {
+   "name": "Premier Cannabis - Flushing (REC)",
+   "city": "Flushing",
+   "lat": 43.05984850000001,
+   "lon": -83.794365,
+   "coord_source": "Dutchie listing",
+   "miles": 100.0,
+   "minutes": 114
+  },
+  "d:flower-gallery": {
+   "name": "Lindzys North- Pierson Rd",
+   "city": "Flint",
+   "lat": 43.0610659,
+   "lon": -83.7727314,
+   "coord_source": "Dutchie listing",
+   "miles": 98.9,
+   "minutes": 112
+  },
+  "d:jars-mt-morris": {
+   "name": "JARS Cannabis – Mt Morris",
+   "city": "Flint",
+   "lat": 43.0611763,
+   "lon": -83.7653246,
+   "coord_source": "Dutchie listing",
+   "miles": 98.6,
+   "minutes": 112
+  },
+  "d:flint-town-cannabis": {
+   "name": "Flint Town Cannabis.",
+   "city": "Flint",
+   "lat": 43.002221,
+   "lon": -83.73154,
+   "coord_source": "Weedmaps listing",
+   "miles": 94.1,
+   "minutes": 107
+  },
+  "d:urb-mt-morris": {
+   "name": "URB Cannabis Flint - Mt Morris",
+   "city": "Flint",
+   "lat": 43.06106279999999,
+   "lon": -83.75782559999999,
+   "coord_source": "Dutchie listing",
+   "miles": 98.4,
+   "minutes": 112
+  },
+  "d:Lindzys": {
+   "name": "Lindzys - Flint",
+   "city": "Flint",
+   "lat": 42.98132280000001,
+   "lon": -83.7125451,
+   "coord_source": "Dutchie listing",
+   "miles": 92.7,
+   "minutes": 106
+  },
+  "d:sfp-cannabis-flint-rec": {
+   "name": "SFP Cannabis - Flint REC",
+   "city": "Burton",
+   "lat": 42.9600121,
+   "lon": -83.6921374,
+   "coord_source": "Dutchie listing",
+   "miles": 92.3,
+   "minutes": 106
+  },
+  "d:cannabis-king": {
+   "name": "Cannabis King",
+   "city": "Burton",
+   "lat": 42.9806006,
+   "lon": -83.66754739999999,
+   "coord_source": "Dutchie listing",
+   "miles": 95.1,
+   "minutes": 111
+  },
+  "d:dort-hwy-dispo": {
+   "name": "Dort Hwy Dispo",
+   "city": "Burton",
+   "lat": 42.9743781,
+   "lon": -83.65358669999999,
+   "coord_source": "Dutchie listing",
+   "miles": 83.8,
+   "minutes": 110
+  },
+  "d:lightsky-farms-burton-rec": {
+   "name": "LightSky Farms - Burton REC",
+   "city": "Burton",
+   "lat": 42.97569360000001,
+   "lon": -83.6506556,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:the-chronic-flint": {
+   "name": "The Chronic - Flint",
+   "city": "Flint",
+   "lat": 43.0247339,
+   "lon": -83.6855961,
+   "coord_source": "Dutchie listing",
+   "miles": 97.1,
+   "minutes": 113
+  },
+  "d:dacut-flint": {
+   "name": "DACUT  - Flint",
+   "city": "Flint",
+   "lat": 43.00008529999999,
+   "lon": -83.6539018,
+   "coord_source": "Dutchie listing",
+   "miles": 97.6,
+   "minutes": 112
+  },
+  "d:smok-flint-michigan": {
+   "name": "Smok",
+   "city": "Flint",
+   "lat": 43.0034498,
+   "lon": -83.65330379999999,
+   "coord_source": "Dutchie listing",
+   "miles": 97.4,
+   "minutes": 112
+  },
+  "d:burton": {
+   "name": "Star Budz - Burton",
+   "city": "Burton",
+   "lat": 42.9755487,
+   "lon": -83.63470009999999,
+   "coord_source": "Dutchie listing",
+   "miles": 84.8,
+   "minutes": 111
+  },
+  "d:planet-420rec": {
+   "name": "Planet 420(REC)",
+   "city": "Flint",
+   "lat": 43.007244,
+   "lon": -83.65344759999999,
+   "coord_source": "Dutchie listing",
+   "miles": 97.1,
+   "minutes": 111
+  },
+  "d:star-budz-provisioning-center-flint": {
+   "name": "Star Budz - Flint",
+   "city": "Flint",
+   "lat": 43.0230565,
+   "lon": -83.655431,
+   "coord_source": "Dutchie listing",
+   "miles": 97.8,
+   "minutes": 112
+  },
+  "d:flint-flower-of-life": {
+   "name": "Flower of Life",
+   "city": "Flint",
+   "lat": 43.0552037,
+   "lon": -83.6758143,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:jars-flint": {
+   "name": "JARS Cannabis - Flint",
+   "city": "Flint",
+   "lat": 43.0193,
+   "lon": -83.635266,
+   "coord_source": "Weedmaps listing",
+   "miles": 98.4,
+   "minutes": 113
+  },
+  "d:bacco-farms-flint": {
+   "name": "Bacco Farms - Flint",
+   "city": "Flint",
+   "lat": 43.06881970000001,
+   "lon": -83.67377599999999,
+   "coord_source": "Dutchie listing",
+   "miles": 100.0,
+   "minutes": 116
+  },
+  "d:smilez-burton": {
+   "name": "Burton-Smilez",
+   "city": "Burton",
+   "lat": 43.0322036,
+   "lon": -83.6283998,
+   "coord_source": "Dutchie listing",
+   "miles": 99.8,
+   "minutes": 116
+  },
+  "d:star-budz-provisioning-center-mount-morris": {
+   "name": "Star Budz - Mt Morris",
+   "city": "Mt Morris",
+   "lat": 43.1154888,
+   "lon": -83.69462879999999,
+   "coord_source": "Dutchie listing",
+   "miles": 103.4,
+   "minutes": 119
+  },
+  "d:gramz-cannabis": {
+   "name": "Gramz Cannabis - Mount Morris",
+   "city": "Mt Morris",
+   "lat": 43.13495,
+   "lon": -83.68238,
+   "coord_source": "Weedmaps listing",
+   "miles": 104.6,
+   "minutes": 123
+  },
+  "d:elite-wellness-mt-morris": {
+   "name": "Elite Cannabis - Mt. Morris",
+   "city": "Mt Morris",
+   "lat": 43.1447773,
+   "lon": -83.6908462,
+   "coord_source": "Dutchie listing",
+   "miles": 105.4,
+   "minutes": 124
+  },
+  "d:high-society-wellness": {
+   "name": "High Society Wellness",
+   "city": "Davison",
+   "lat": 43.0333662,
+   "lon": -83.518302,
+   "coord_source": "Dutchie listing",
+   "miles": 84.3,
+   "minutes": 118
+  },
+  "d:high-society-birch-run": {
+   "name": "High Society (Birch Run)",
+   "city": "Birch Run",
+   "lat": 43.25964,
+   "lon": -83.74362,
+   "coord_source": "Weedmaps listing",
+   "miles": 114.7,
+   "minutes": 131
+  },
+  "d:shango-lapeer": {
+   "name": "Gramz - Lapeer",
+   "city": "Lapeer",
+   "lat": 43.0505741,
+   "lon": -83.3044821,
+   "coord_source": "Dutchie listing",
+   "miles": 95.7,
+   "minutes": 123
+  },
+  "d:house-of-dank-lapeer": {
+   "name": "House of Dank Recreational Cannabis - Lapeer",
+   "city": "Lapeer",
+   "lat": 43.0503541,
+   "lon": -83.30382499999999,
+   "coord_source": "Dutchie listing",
+   "miles": 95.7,
+   "minutes": 123
+  },
+  "d:jazz-club-2-lapeer": {
+   "name": "Jazz Club 2 - Lapeer",
+   "city": "Lapeer",
+   "lat": 43.0501646,
+   "lon": -83.292774,
+   "coord_source": "Dutchie listing",
+   "miles": 96.3,
+   "minutes": 124
+  },
+  "d:high-club-port-huron": {
+   "name": "High Club - Port Huron",
+   "city": "Port Huron",
+   "lat": 42.9765776,
+   "lon": -82.4334817,
+   "coord_source": "Dutchie listing",
+   "miles": 97.6,
+   "minutes": 118
+  },
+  "d:good-vibes-port-huron": {
+   "name": "Good Vibes Port Huron",
+   "city": "Port Huron",
+   "lat": 42.972732,
+   "lon": -82.425371,
+   "coord_source": "Dutchie listing",
+   "miles": 97.0,
+   "minutes": 117
+  },
+  "d:jars-port-huron": {
+   "name": "JARS Cannabis - Port Huron",
+   "city": "Port Huron",
+   "lat": 42.975823,
+   "lon": -82.42369,
+   "coord_source": "Weedmaps listing",
+   "miles": 97.2,
+   "minutes": 117
+  },
+  "d:moses-roses-port-huron-rec": {
+   "name": "Moses Roses - Port Huron REC",
+   "city": "Port Huron",
+   "lat": 42.9919214,
+   "lon": -82.4313063,
+   "coord_source": "Dutchie listing",
+   "miles": 99.4,
+   "minutes": 117
+  },
+  "d:cloud-cannabis-muskegon": {
+   "name": "Cloud Cannabis (Muskegon)",
+   "city": "Muskegon",
+   "lat": 43.2955841,
+   "lon": -86.2603788,
+   "coord_source": "Dutchie listing",
+   "miles": 218.1,
+   "minutes": 242
+  },
+  "d:pure-options-muskegon-township": {
+   "name": "Pure Options - Muskegon Township | 201",
+   "city": "Muskegon",
+   "lat": 43.2886828,
+   "lon": -86.2172195,
+   "coord_source": "Dutchie listing",
+   "miles": 216.4,
+   "minutes": 238
+  },
+  "d:mi-grant-hp": {
+   "name": "High Profile - Grant",
+   "city": "Grant",
+   "lat": 43.3317407,
+   "lon": -85.8101812,
+   "coord_source": "Dutchie listing",
+   "miles": 201.9,
+   "minutes": 230
+  },
+  "d:cho-stanton": {
+   "name": "CHO - Stanton",
+   "city": "Stanton",
+   "lat": 43.2923686,
+   "lon": -85.08133649999999,
+   "coord_source": "Dutchie listing",
+   "miles": 169.1,
+   "minutes": 199
+  },
+  "d:ssn-alma-llc-dba-blazed-cannabis": {
+   "name": "Blazed Cannabis - Alma",
+   "city": "Alma",
+   "lat": 43.3789694,
+   "lon": -84.66023539999999,
+   "coord_source": "Dutchie listing",
+   "miles": 155.0,
+   "minutes": 173
+  },
+  "d:greener-days": {
+   "name": "Greener Days",
+   "city": "Breckenridge",
+   "lat": 43.4076739,
+   "lon": -84.47747389999999,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:premier-cannabis-saginaw-west-rec": {
+   "name": "Premier Cannabis - Saginaw West (REC)",
+   "city": "Saginaw",
+   "lat": 43.4151964,
+   "lon": -83.97669979999999,
+   "coord_source": "Dutchie listing",
+   "miles": 129.8,
+   "minutes": 146
+  },
+  "d:exotics-cannabis-saginaw": {
+   "name": "Exotics Cannabis - Saginaw",
+   "city": "Saginaw",
+   "lat": 43.4219904,
+   "lon": -83.9708182,
+   "coord_source": "Dutchie listing",
+   "miles": 129.9,
+   "minutes": 147
+  },
+  "d:lume-saginaw": {
+   "name": "Lume Cannabis Co. (Saginaw)",
+   "city": "Saginaw",
+   "lat": 43.4369774,
+   "lon": -83.9897817,
+   "coord_source": "Dutchie listing",
+   "miles": 131.3,
+   "minutes": 149
+  },
+  "d:the-chronic-saginaw": {
+   "name": "The Chronic - Saginaw",
+   "city": "Saginaw",
+   "lat": 43.4435402,
+   "lon": -83.9760088,
+   "coord_source": "Dutchie listing",
+   "miles": 130.6,
+   "minutes": 149
+  },
+  "d:bloom-and-blaze-rec": {
+   "name": "Bloom & Blaze - REC",
+   "city": "Saginaw",
+   "lat": 43.4189292,
+   "lon": -83.9238479,
+   "coord_source": "Dutchie listing",
+   "miles": 126.8,
+   "minutes": 142
+  },
+  "d:jars-saginaw-rec": {
+   "name": "JARS Cannabis - Saginaw",
+   "city": "Saginaw",
+   "lat": 43.4383069,
+   "lon": -83.94967009999999,
+   "coord_source": "Dutchie listing",
+   "miles": 128.8,
+   "minutes": 146
+  },
+  "d:premier-cannabis-saginaw-rec": {
+   "name": "Premier Cannabis - Saginaw (REC)",
+   "city": "Saginaw",
+   "lat": 43.4286779,
+   "lon": -83.9304466,
+   "coord_source": "Dutchie listing",
+   "miles": 127.5,
+   "minutes": 143
+  },
+  "d:house-of-dank-saginaw": {
+   "name": "House of Dank Recreational Cannabis - Saginaw",
+   "city": "Saginaw",
+   "lat": 43.4144282,
+   "lon": -83.9041507,
+   "coord_source": "Dutchie listing",
+   "miles": 125.6,
+   "minutes": 141
+  },
+  "d:birch-run-rec": {
+   "name": "Lume Cannabis Co. (Birch Run)",
+   "city": "Birch Run",
+   "lat": 43.2498743,
+   "lon": -83.7661593,
+   "coord_source": "Dutchie listing",
+   "miles": 111.8,
+   "minutes": 126
+  },
+  "d:the-hub-saginaw": {
+   "name": "The Hub - Saginaw",
+   "city": "Saginaw",
+   "lat": 43.44485969999999,
+   "lon": -83.8840019,
+   "coord_source": "Dutchie listing",
+   "miles": 127.8,
+   "minutes": 144
+  },
+  "d:star-budz-millington": {
+   "name": "Canna Cabin",
+   "city": "Millington",
+   "lat": 43.3213734,
+   "lon": -83.55331489999999,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:premier-cannabis-vassar-rec": {
+   "name": "Premier Cannabis - Vassar (REC)",
+   "city": "Vassar",
+   "lat": 43.3582271,
+   "lon": -83.58067899999999,
+   "coord_source": "Dutchie listing",
+   "miles": 107.7,
+   "minutes": 151
+  },
+  "d:urb-cannabis": {
+   "name": "URB Cannabis - Vassar",
+   "city": "Vassar",
+   "lat": 43.3706324,
+   "lon": -83.5788259,
+   "coord_source": "Dutchie listing",
+   "miles": 108.6,
+   "minutes": 152
+  },
+  "d:premier-cannabis-caro-rec": {
+   "name": "Premier Cannabis - Caro (REC)",
+   "city": "Caro",
+   "lat": 43.49653840000001,
+   "lon": -83.3869098,
+   "coord_source": "Dutchie listing",
+   "miles": 128.4,
+   "minutes": 172
+  },
+  "d:supergood-pentwater": {
+   "name": "Supergood (Pentwater MI)",
+   "city": "Pentwater",
+   "lat": 43.7611492,
+   "lon": -86.38891009999999,
+   "coord_source": "Dutchie listing",
+   "miles": 252.3,
+   "minutes": 275
+  },
+  "d:timber-cannabis-big-rapids": {
+   "name": "Timber Cannabis Co. (Big Rapids)",
+   "city": "Big Rapids",
+   "lat": 43.6873393,
+   "lon": -85.4846448,
+   "coord_source": "Dutchie listing",
+   "miles": 227.0,
+   "minutes": 247
+  },
+  "d:premiere-provisions-big-rapids": {
+   "name": "Premiere Provisions - Big Rapids",
+   "city": "Big Rapids",
+   "lat": 43.6886515,
+   "lon": -85.48569169999999,
+   "coord_source": "Dutchie listing",
+   "miles": 227.1,
+   "minutes": 248
+  },
+  "d:lume-cannabis-co-big-rapids": {
+   "name": "Lume Cannabis Co. (Big Rapids)",
+   "city": "Big Rapids",
+   "lat": 43.6879565,
+   "lon": -85.48416979999999,
+   "coord_source": "Dutchie listing",
+   "miles": 227.1,
+   "minutes": 248
+  },
+  "d:high-society-big-rapids1": {
+   "name": "High Society (Big Rapids)",
+   "city": "Big Rapids",
+   "lat": 43.689331,
+   "lon": -85.4853897,
+   "coord_source": "Dutchie listing",
+   "miles": 227.2,
+   "minutes": 248
+  },
+  "d:igloo-cannabis-store": {
+   "name": "Igloo Cannabis Store",
+   "city": "Big Rapids",
+   "lat": 43.6975591,
+   "lon": -85.48222899999999,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:mt-pleasant-po": {
+   "name": "Pure Options - Mt. Pleasant | 104",
+   "city": "Mt Pleasant",
+   "lat": 43.5788984,
+   "lon": -84.7666642,
+   "coord_source": "Dutchie listing",
+   "miles": 170.4,
+   "minutes": 187
+  },
+  "d:happy-daze-mt-pleasant": {
+   "name": "Happy Daze - Mt Pleasant",
+   "city": "Mt Pleasant",
+   "lat": 43.6164208,
+   "lon": -84.78565789999999,
+   "coord_source": "Dutchie listing",
+   "miles": 174.6,
+   "minutes": 195
+  },
+  "d:lume-mount-pleasant-broomfield-rec": {
+   "name": "Lume Cannabis Co. (Mount Pleasant Broomfield)",
+   "city": "Mt Pleasant",
+   "lat": 43.5826127,
+   "lon": -84.7657006,
+   "coord_source": "Dutchie listing",
+   "miles": 170.7,
+   "minutes": 188
+  },
+  "d:timber-cannabis-co-mount-pleasant": {
+   "name": "Timber Cannabis Co. - Mount Pleasant",
+   "city": "Mt Pleasant",
+   "lat": 43.6116142,
+   "lon": -84.7780234,
+   "coord_source": "Dutchie listing",
+   "miles": 173.8,
+   "minutes": 192
+  },
+  "d:high-society-mount-pleasant": {
+   "name": "High Society (Mount Pleasant)",
+   "city": "Mt Pleasant",
+   "lat": 43.6069411,
+   "lon": -84.76815289999999,
+   "coord_source": "Dutchie listing",
+   "miles": 172.3,
+   "minutes": 191
+  },
+  "d:jars-mt-pleasant": {
+   "name": "JARS Cannabis – Mt Pleasant",
+   "city": "Mt Pleasant",
+   "lat": 43.6123094,
+   "lon": -84.7625631,
+   "coord_source": "Dutchie listing",
+   "miles": 173.1,
+   "minutes": 191
+  },
+  "d:urb-cannabis-mt-pleasant-rec": {
+   "name": "URB Cannabis - Mt Pleasant",
+   "city": "Mt Pleasant",
+   "lat": 43.61156219999999,
+   "lon": -84.7595872,
+   "coord_source": "Dutchie listing",
+   "miles": 172.9,
+   "minutes": 191
+  },
+  "d:emerald-fire-provisioning-center": {
+   "name": "Emerald Fire Provisioning Center",
+   "city": "Coleman",
+   "lat": 43.75589069999999,
+   "lon": -84.5960558,
+   "coord_source": "Dutchie listing",
+   "miles": 176.4,
+   "minutes": 195
+  },
+  "d:great-lakes-exotic-cannabis-company": {
+   "name": "Farwell AU-001597",
+   "city": "Farwell",
+   "lat": 43.8349748,
+   "lon": -84.8691959,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:lacannaville-rec": {
+   "name": "LaCannaville REC",
+   "city": "Sanford",
+   "lat": 43.6692197,
+   "lon": -84.3690008,
+   "coord_source": "Dutchie listing",
+   "miles": 163.4,
+   "minutes": 180
+  },
+  "d:green-pharm-bay-city-rec": {
+   "name": "Green Pharm Bay City REC",
+   "city": "Bay City",
+   "lat": 43.6010137,
+   "lon": -83.9156284,
+   "coord_source": "Dutchie listing",
+   "miles": 139.8,
+   "minutes": 156
+  },
+  "d:dispo-bay-city-south": {
+   "name": "Dispo Bay City South",
+   "city": "Bay City",
+   "lat": 43.6042425,
+   "lon": -83.91548999999999,
+   "coord_source": "Dutchie listing",
+   "miles": 140.0,
+   "minutes": 156
+  },
+  "d:consume-bay-city-rec": {
+   "name": "Consume - Bay City",
+   "city": "Bay City",
+   "lat": 43.5661261,
+   "lon": -83.893384,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:elite-wellness-bay-city": {
+   "name": "Elite Cannabis - Bay City",
+   "city": "Bay City",
+   "lat": 43.6416995,
+   "lon": -83.93064609999999,
+   "coord_source": "Dutchie listing",
+   "miles": 142.4,
+   "minutes": 158
+  },
+  "d:planted-provisioning-bay-city-rec": {
+   "name": "Planted Provisioning - Bay City",
+   "city": "Bay City",
+   "lat": 43.6247954,
+   "lon": -83.913769,
+   "coord_source": "Dutchie listing",
+   "miles": 141.6,
+   "minutes": 158
+  },
+  "d:dispo-bay-city-north": {
+   "name": "Dispo Bay City North",
+   "city": "Bay City",
+   "lat": 43.6282883,
+   "lon": -83.9136651,
+   "coord_source": "Dutchie listing",
+   "miles": 141.8,
+   "minutes": 159
+  },
+  "d:wojo-cannabis-co": {
+   "name": "Wojo Cannabis Co.",
+   "city": "Bay City",
+   "lat": 43.6004313,
+   "lon": -83.8832412,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:puff-bay-city-rec": {
+   "name": "PUFF Bay City",
+   "city": "Bay City",
+   "lat": 43.6176097,
+   "lon": -83.86771759999999,
+   "coord_source": "Dutchie listing",
+   "miles": 143.5,
+   "minutes": 164
+  },
+  "d:lume-cannabis-co": {
+   "name": "Lume Cannabis Co. (Evart)",
+   "city": "Evart",
+   "lat": 43.9007471,
+   "lon": -85.2660999,
+   "coord_source": "Dutchie listing",
+   "miles": 214.5,
+   "minutes": 237
+  },
+  "d:essence-provisioning-center": {
+   "name": "Essence Provisioning Center",
+   "city": "Pinconning",
+   "lat": 43.854271,
+   "lon": -84.0156476,
+   "coord_source": "Dutchie listing",
+   "miles": 157.4,
+   "minutes": 173
+  },
+  "d:high-way-61": {
+   "name": "Highway 61",
+   "city": "Standish",
+   "lat": 43.983763,
+   "lon": -84.020952,
+   "coord_source": "Dutchie listing",
+   "miles": 166.6,
+   "minutes": 183
+  },
+  "d:high-way-23": {
+   "name": "Highway 23",
+   "city": "Au Gres",
+   "lat": 44.0479455,
+   "lon": -83.70928769999999,
+   "coord_source": "Dutchie listing",
+   "miles": 182.8,
+   "minutes": 206
+  },
+  "d:dunegrass-co": {
+   "name": "Dunegrass Co. - Manistee",
+   "city": "Manistee",
+   "lat": 44.2565588,
+   "lon": -86.3183717,
+   "coord_source": "Dutchie listing",
+   "miles": 278.5,
+   "minutes": 318
+  },
+  "d:the-wellflower-manistee": {
+   "name": "The WellFlower (Manistee)",
+   "city": "Manistee",
+   "lat": 44.2580281,
+   "lon": -86.3185412,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:authentic-231": {
+   "name": "Authentic 231 (Manistee)",
+   "city": "Manistee",
+   "lat": 44.2582986,
+   "lon": -86.3183681,
+   "coord_source": "Dutchie listing",
+   "miles": 278.4,
+   "minutes": 318
+  },
+  "d:lume-cadillac": {
+   "name": "Lume Cannabis Co. (Cadillac)",
+   "city": "Cadillac",
+   "lat": 44.238589,
+   "lon": -85.39668019999999,
+   "coord_source": "Dutchie listing",
+   "miles": 232.6,
+   "minutes": 263
+  },
+  "d:dunegrass-co-cadillac": {
+   "name": "Dunegrass Co. - Cadillac",
+   "city": "Cadillac",
+   "lat": 44.25077659999999,
+   "lon": -85.4000094,
+   "coord_source": "Dutchie listing",
+   "miles": 233.5,
+   "minutes": 265
+  },
+  "d:pleasantrees-houghton-lake1": {
+   "name": "Pleasantrees (Houghton Lake)",
+   "city": "Prudenville",
+   "lat": 44.2983476,
+   "lon": -84.6817849,
+   "coord_source": "Dutchie listing",
+   "miles": 212.2,
+   "minutes": 232
+  },
+  "d:emerald-fire": {
+   "name": "Emerald Fire",
+   "city": "West Branch",
+   "lat": 44.2527719,
+   "lon": -84.2260005,
+   "coord_source": "Dutchie listing",
+   "miles": 188.0,
+   "minutes": 204
+  },
+  "d:herbology-cannabis-co-west-branch-rec": {
+   "name": "Herbology Cannabis Co. - West Branch",
+   "city": "West Branch",
+   "lat": 44.2757514,
+   "lon": -84.225375,
+   "coord_source": "Dutchie listing",
+   "miles": 189.9,
+   "minutes": 207
+  },
+  "d:great-lakes-exotics-cannabis-co": {
+   "name": "East Tawas AU-001589",
+   "city": "East Tawas",
+   "lat": 44.2794611,
+   "lon": -83.49025189999999,
+   "coord_source": "Dutchie listing",
+   "miles": 205.4,
+   "minutes": 240
+  },
+  "d:puff-oscoda-rec": {
+   "name": "PUFF Oscoda",
+   "city": "Oscoda",
+   "lat": 44.4149523,
+   "lon": -83.32888059999999,
+   "coord_source": "Dutchie listing",
+   "miles": 219.6,
+   "minutes": 261
+  },
+  "d:american-grown-oscoda": {
+   "name": "American Grown - Oscoda",
+   "city": "Oscoda Township",
+   "lat": 44.4256035,
+   "lon": -83.3302099,
+   "coord_source": "Dutchie listing",
+   "miles": 220.4,
+   "minutes": 262
+  },
+  "d:dunegrass-co-beulah": {
+   "name": "Dunegrass Co. - Beulah",
+   "city": "Beulah",
+   "lat": 44.6409439,
+   "lon": -86.08596969999999,
+   "coord_source": "Dutchie listing",
+   "miles": 279.1,
+   "minutes": 324
+  },
+  "d:lume-cannabis-co-honor": {
+   "name": "Lume Cannabis Co. (Honor)",
+   "city": "Beulah",
+   "lat": 44.6674551,
+   "lon": -86.0411491,
+   "coord_source": "Dutchie listing",
+   "miles": 282.6,
+   "minutes": 328
+  },
+  "d:dunegrass-tc-west": {
+   "name": "Dunegrass Co. - TC West",
+   "city": "Grawn",
+   "lat": 44.6653767,
+   "lon": -85.70090119999999,
+   "coord_source": "Dutchie listing",
+   "miles": 269.7,
+   "minutes": 317
+  },
+  "d:stash-house": {
+   "name": "Stash House",
+   "city": "Traverse City",
+   "lat": 44.7457103,
+   "lon": -85.6373046,
+   "coord_source": "Dutchie listing",
+   "miles": 276.8,
+   "minutes": 325
+  },
+  "d:puff-traverse-city-med": {
+   "name": "PUFF Traverse City",
+   "city": "Traverse City",
+   "lat": 44.7451593,
+   "lon": -85.5960296,
+   "coord_source": "Dutchie listing",
+   "miles": 277.6,
+   "minutes": 320
+  },
+  "d:green-pharm-kalkaska-rec": {
+   "name": "Green Pharm - Kalkaska REC",
+   "city": "Kalkaska",
+   "lat": 44.7223809,
+   "lon": -85.1870888,
+   "coord_source": "Dutchie listing",
+   "miles": 256.0,
+   "minutes": 284
+  },
+  "d:olswell-cannabis-co-kalkaska": {
+   "name": "Olswell Cannabis Co. (Kalkaska)",
+   "city": "Kalkaska",
+   "lat": 44.7436363,
+   "lon": -85.1763046,
+   "coord_source": "Dutchie listing",
+   "miles": 257.6,
+   "minutes": 287
+  },
+  "d:traverse-city-rec": {
+   "name": "Lume Cannabis Co. (Traverse City)",
+   "city": "Traverse City",
+   "lat": 44.76391419999999,
+   "lon": -85.6286721,
+   "coord_source": "Dutchie listing",
+   "miles": 282.4,
+   "minutes": 324
+  },
+  "d:green-pharm-traverse-city-med": {
+   "name": "Green Pharm - Traverse City MED",
+   "city": "Traverse City",
+   "lat": 44.7630567,
+   "lon": -85.62063169999999,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:olswell-cannabis-co-traverse-city": {
+   "name": "Olswell Cannabis Co. (Traverse City)",
+   "city": "Traverse City",
+   "lat": 44.7638281,
+   "lon": -85.6059196,
+   "coord_source": "Dutchie listing",
+   "miles": 281.2,
+   "minutes": 322
+  },
+  "d:lighthouse-traverse-city": {
+   "name": "Lighthouse",
+   "city": "Traverse City",
+   "lat": 44.7548434,
+   "lon": -85.59581349999999,
+   "coord_source": "Dutchie listing",
+   "miles": 280.8,
+   "minutes": 321
+  },
+  "d:boss-leaf-cannabis-co": {
+   "name": "Boss Leaf Cannabis Co",
+   "city": "Traverse City",
+   "lat": 44.7618224,
+   "lon": -85.58491289999999,
+   "coord_source": "Dutchie listing",
+   "miles": 280.2,
+   "minutes": 320
+  },
+  "d:cloud-cannabis-traverse-city": {
+   "name": "Cloud Cannabis (Traverse City)",
+   "city": "Traverse City",
+   "lat": 44.760965,
+   "lon": -85.5833382,
+   "coord_source": "Dutchie listing",
+   "miles": 280.1,
+   "minutes": 320
+  },
+  "d:house-of-dank-traverse-city-rec": {
+   "name": "House of Dank Recreational Cannabis - Traverse City",
+   "city": "Traverse City",
+   "lat": 44.7580724,
+   "lon": -85.5786237,
+   "coord_source": "Dutchie listing",
+   "miles": 279.7,
+   "minutes": 319
+  },
+  "d:green-pharm-traverse-city-rec": {
+   "name": "Green Pharm - Traverse City REC",
+   "city": "Traverse City",
+   "lat": 44.7504818,
+   "lon": -85.5753896,
+   "coord_source": "Dutchie listing",
+   "miles": 279.5,
+   "minutes": 319
+  },
+  "d:traverse-city-munson-rec": {
+   "name": "Lume Cannabis Co. (Traverse City Munson)",
+   "city": "Traverse City",
+   "lat": 44.7543231,
+   "lon": -85.5721822,
+   "coord_source": "Dutchie listing",
+   "miles": 279.3,
+   "minutes": 318
+  },
+  "d:green-pharm-mancelona-rec": {
+   "name": "Green Pharm - Mancelona REC",
+   "city": "Mancelona",
+   "lat": 44.9026411,
+   "lon": -85.0608512,
+   "coord_source": "Dutchie listing",
+   "miles": 262.0,
+   "minutes": 297
+  },
+  "d:cloud-cannabis-co-gaylord-rec": {
+   "name": "Cloud Cannabis (Gaylord)",
+   "city": "Gaylord",
+   "lat": 45.0229489,
+   "lon": -84.6925803,
+   "coord_source": "Dutchie listing",
+   "miles": 258.0,
+   "minutes": 276
+  },
+  "d:lume-gaylord-rec": {
+   "name": "Lume Cannabis Co. (Gaylord)",
+   "city": "Gaylord",
+   "lat": 45.022768,
+   "lon": -84.6872628,
+   "coord_source": "Dutchie listing",
+   "miles": 257.9,
+   "minutes": 275
+  },
+  "d:great-lakes-exotics-cannabis-co-gaylord-w-main": {
+   "name": "Gaylord North AU-001587",
+   "city": "Gaylord",
+   "lat": 45.0275126,
+   "lon": -84.6747523,
+   "coord_source": "Dutchie listing",
+   "miles": 257.9,
+   "minutes": 274
+  },
+  "d:great-lakes-exotics-cannabis-co-gaylord-otsego": {
+   "name": "Gaylord South AU-001588",
+   "city": "Gaylord",
+   "lat": 45.0275126,
+   "lon": -84.6747523,
+   "coord_source": "Dutchie listing",
+   "miles": 257.9,
+   "minutes": 274
+  },
+  "d:puff-menominee": {
+   "name": "PUFF Menominee",
+   "city": "Menominee",
+   "lat": 45.120094,
+   "lon": -87.614135,
+   "coord_source": "Weedmaps listing",
+   "miles": 513.8,
+   "minutes": 575
+  },
+  "d:higher-love-menominee": {
+   "name": "Higher Love Menominee",
+   "city": "Menominee",
+   "lat": 45.1069992,
+   "lon": -87.6196456,
+   "coord_source": "Dutchie listing",
+   "miles": 514.9,
+   "minutes": 578
+  },
+  "d:nu-group-menominee-rec": {
+   "name": "Nirvana Cannabis - Menominee",
+   "city": "Menominee",
+   "lat": 45.1067271,
+   "lon": -87.6179804,
+   "coord_source": "Dutchie listing",
+   "miles": 514.8,
+   "minutes": 577
+  },
+  "d:elevated-exotics-menominee": {
+   "name": "Elevated Exotics - Menominee",
+   "city": "Menominee",
+   "lat": 45.1170853,
+   "lon": -87.61513599999999,
+   "coord_source": "Dutchie listing",
+   "miles": 514.0,
+   "minutes": 575
+  },
+  "d:green-pharm-menominee-rec": {
+   "name": "Green Pharm - Menominee REC",
+   "city": "Menominee",
+   "lat": 45.1183762,
+   "lon": -87.6141773,
+   "coord_source": "Dutchie listing",
+   "miles": 513.9,
+   "minutes": 575
+  },
+  "d:lumemenominee-rec": {
+   "name": "Lume Cannabis Co. (Menominee)",
+   "city": "Menominee",
+   "lat": 45.1245374,
+   "lon": -87.612596,
+   "coord_source": "Dutchie listing",
+   "miles": 513.5,
+   "minutes": 574
+  },
+  "d:menominee": {
+   "name": "The Fire Station Cannabis Co. Menominee",
+   "city": "Menominee",
+   "lat": 45.1268999,
+   "lon": -87.6137193,
+   "coord_source": "Dutchie listing",
+   "miles": 513.3,
+   "minutes": 574
+  },
+  "d:oui-d-shop-menominee": {
+   "name": "OUI-D Shop Menominee",
+   "city": "Menominee",
+   "lat": 45.1276401,
+   "lon": -87.6132887,
+   "coord_source": "Dutchie listing",
+   "miles": 513.2,
+   "minutes": 574
+  },
+  "d:oleans": {
+   "name": "Oleans",
+   "city": "Northport",
+   "lat": 45.150748,
+   "lon": -85.60954439999999,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:parc-cannabis-alpena-rec": {
+   "name": "LaHaze - Parc Cannabis - Alpena",
+   "city": "Alpena",
+   "lat": 45.0722607,
+   "lon": -83.44495959999999,
+   "coord_source": "Dutchie listing",
+   "miles": 275.9,
+   "minutes": 316
+  },
+  "d:lume-bear-creak": {
+   "name": "Lume Cannabis Co. (Bear Creek)",
+   "city": "Petoskey",
+   "lat": 45.3551302,
+   "lon": -84.9689241,
+   "coord_source": "Dutchie listing",
+   "miles": 291.7,
+   "minutes": 321
+  },
+  "d:lume-cannabis-co-petoskey": {
+   "name": "Lume Cannabis Co. (Petoskey)",
+   "city": "Petoskey",
+   "lat": 45.3898818,
+   "lon": -84.9079531,
+   "coord_source": "Dutchie listing",
+   "miles": 296.2,
+   "minutes": 330
+  },
+  "d:lume-cannabis-co-iron-mountain": {
+   "name": "Lume Cannabis Co. (Iron Mountain)",
+   "city": "Iron Mountain",
+   "lat": 45.8218298,
+   "lon": -88.0645639,
+   "coord_source": "Dutchie listing",
+   "miles": 512.3,
+   "minutes": 570
+  },
+  "d:higher-love-xx": {
+   "name": "Higher Love Norway",
+   "city": "Norway",
+   "lat": 45.7919552,
+   "lon": -87.92109850000001,
+   "coord_source": "Dutchie listing",
+   "miles": 504.5,
+   "minutes": 561
+  },
+  "d:jars-norway": {
+   "name": "JARS Cannabis - Norway",
+   "city": "Norway",
+   "lat": 45.7874088,
+   "lon": -87.8890332,
+   "coord_source": "Dutchie listing",
+   "miles": 502.7,
+   "minutes": 559
+  },
+  "d:hannahville": {
+   "name": "The Fire Station Cannabis Co. Hannahville",
+   "city": "Harris",
+   "lat": 45.70297129999999,
+   "lon": -87.33735709999999,
+   "coord_source": "Dutchie listing",
+   "miles": 473.5,
+   "minutes": 525
+  },
+  "d:lume-cannabis-co-escanaba": {
+   "name": "Lume Cannabis Co. (Escanaba)",
+   "city": "Escanaba",
+   "lat": 45.7302525,
+   "lon": -87.09559209999999,
+   "coord_source": "Dutchie listing",
+   "miles": 462.4,
+   "minutes": 512
+  },
+  "d:nirvana-escanaba": {
+   "name": "Nirvana Cannabis - Escanaba",
+   "city": "Escanaba",
+   "lat": 45.74846369999999,
+   "lon": -87.0801661,
+   "coord_source": "Dutchie listing",
+   "miles": 460.4,
+   "minutes": 508
+  },
+  "d:elevated-exotics-escanaba": {
+   "name": "Elevated Exotics - Escanaba",
+   "city": "Escanaba",
+   "lat": 45.745463,
+   "lon": -87.061002,
+   "coord_source": "Weedmaps listing",
+   "miles": 461.1,
+   "minutes": 510
+  },
+  "d:lume-mackinaw-city": {
+   "name": "Lume Cannabis Co. (Mackinaw City)",
+   "city": "Mackinaw City",
+   "lat": 45.7692819,
+   "lon": -84.733277,
+   "coord_source": "Dutchie listing",
+   "miles": 313.5,
+   "minutes": 329
+  },
+  "d:jars-iron-river": {
+   "name": "JARS Cannabis - Iron River",
+   "city": "Caspian",
+   "lat": 46.065591,
+   "lon": -88.632301,
+   "coord_source": "Dutchie listing",
+   "miles": 549.4,
+   "minutes": 629
+  },
+  "d:iron-river": {
+   "name": "The Fire Station Cannabis Co. Iron River",
+   "city": "Iron River",
+   "lat": 46.09032089999999,
+   "lon": -88.6432129,
+   "coord_source": "Dutchie listing",
+   "miles": 547.3,
+   "minutes": 625
+  },
+  "d:green-pharm-iron-river-rec": {
+   "name": "Green Pharm - Iron River REC",
+   "city": "Iron River",
+   "lat": 46.095388,
+   "lon": -88.6312188,
+   "coord_source": "Dutchie listing",
+   "miles": 546.5,
+   "minutes": 624
+  },
+  "d:lume-manistique": {
+   "name": "Lume Cannabis Co. (Manistique)",
+   "city": "Manistique",
+   "lat": 45.9687518,
+   "lon": -86.1620567,
+   "coord_source": "Dutchie listing",
+   "miles": 402.2,
+   "minutes": 435
+  },
+  "d:farmhouse-provisioning-center": {
+   "name": "Farmhouse Provisioning Center",
+   "city": "Gould City",
+   "lat": 46.1011839,
+   "lon": -85.77057210000001,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:mi-ironwood-hp": {
+   "name": "High Profile - Ironwood",
+   "city": "Ironwood",
+   "lat": 46.4636242,
+   "lon": -90.17300689999999,
+   "coord_source": "Dutchie listing",
+   "miles": 625.6,
+   "minutes": 715
+  },
+  "d:levels-cannabis-ironwood": {
+   "name": "Levels – Ironwood",
+   "city": "Ironwood",
+   "lat": 46.4629844,
+   "lon": -90.1672775,
+   "coord_source": "Dutchie listing",
+   "miles": 625.3,
+   "minutes": 714
+  },
+  "d:ironwood": {
+   "name": "The Fire Station Cannabis Co. Ironwood",
+   "city": "Ironwood",
+   "lat": 46.4627084,
+   "lon": -90.1567954,
+   "coord_source": "Dutchie listing",
+   "miles": 624.9,
+   "minutes": 714
+  },
+  "d:higher-love-ironwood": {
+   "name": "Higher Love Ironwood",
+   "city": "Ironwood",
+   "lat": 46.4635186,
+   "lon": -90.1549333,
+   "coord_source": "Dutchie listing",
+   "miles": 624.7,
+   "minutes": 713
+  },
+  "d:elevated-exotics-republic": {
+   "name": "Elevated Exotics - Republic",
+   "city": "Republic",
+   "lat": 46.4487749,
+   "lon": -87.9546933,
+   "coord_source": "Dutchie listing",
+   "miles": 511.0,
+   "minutes": 575
+  },
+  "d:ishpeming": {
+   "name": "The Fire Station Cannabis Co. Ishpeming",
+   "city": "Ishpeming",
+   "lat": 46.4885469,
+   "lon": -87.6676358,
+   "coord_source": "Dutchie listing",
+   "miles": 493.8,
+   "minutes": 554
+  },
+  "d:lume-cannabis-co-neguanee": {
+   "name": "Lume Cannabis Co. (Negaunee)",
+   "city": "Negaunee",
+   "lat": 46.5087266,
+   "lon": -87.60920929999999,
+   "coord_source": "Dutchie listing",
+   "miles": 491.6,
+   "minutes": 549
+  },
+  "d:firelight": {
+   "name": "Firelight",
+   "city": "Marquette",
+   "lat": 46.4654742,
+   "lon": -87.42993849999999,
+   "coord_source": "Dutchie listing",
+   "miles": 481.5,
+   "minutes": 534
+  },
+  "d:negaunee": {
+   "name": "The Fire Station Cannabis Co. Negaunee",
+   "city": "Negaunee",
+   "lat": 46.5271404,
+   "lon": -87.5626456,
+   "coord_source": "Dutchie listing",
+   "miles": 489.0,
+   "minutes": 545
+  },
+  "d:outpost-marquette": {
+   "name": "Outpost (Marquette)",
+   "city": "Marquette",
+   "lat": 46.5487286,
+   "lon": -87.4677633,
+   "coord_source": "Dutchie listing",
+   "miles": 484.4,
+   "minutes": 539
+  },
+  "d:marquette": {
+   "name": "The Fire Station Cannabis Co. Marquette",
+   "city": "Marquette",
+   "lat": 46.5441063,
+   "lon": -87.3997492,
+   "coord_source": "Dutchie listing",
+   "miles": 481.1,
+   "minutes": 535
+  },
+  "d:higher-love-marquette": {
+   "name": "Higher Love Marquette",
+   "city": "Marquette",
+   "lat": 46.5444433,
+   "lon": -87.3993674,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:nirvana-center-marquette": {
+   "name": "Nirvana Cannabis - Marquette",
+   "city": "Marquette",
+   "lat": 46.5493081,
+   "lon": -87.4386501,
+   "coord_source": "Dutchie listing",
+   "miles": 483.3,
+   "minutes": 537
+  },
+  "d:munising": {
+   "name": "The Fire Station Cannabis Co. Munising",
+   "city": "Munising",
+   "lat": 46.4060847,
+   "lon": -86.6503288,
+   "coord_source": "Dutchie listing",
+   "miles": 437.7,
+   "minutes": 478
+  },
+  "d:nirvana-center-sault-ste-marie": {
+   "name": "Nirvana Cannabis - Sault Ste. Marie",
+   "city": "Sault Ste. Marie",
+   "lat": 46.46358,
+   "lon": -84.3765322,
+   "coord_source": "Dutchie listing",
+   "miles": 369.1,
+   "minutes": 391
+  },
+  "d:north-coast-provisions-soo": {
+   "name": "North Coast - Sault Ste Marie",
+   "city": "Sault Ste. Marie",
+   "lat": 46.4643174,
+   "lon": -84.3749333,
+   "coord_source": "Dutchie listing",
+   "miles": null,
+   "minutes": null
+  },
+  "d:lume-cannabis-co-sault-ste-marie": {
+   "name": "Lume Cannabis Co. (Sault Ste. Marie)",
+   "city": "Sault Ste. Marie",
+   "lat": 46.4632035,
+   "lon": -84.3610461,
+   "coord_source": "Dutchie listing",
+   "miles": 369.8,
+   "minutes": 392
+  },
+  "d:sault-ste-marie": {
+   "name": "The Fire Station Cannabis Co. Sault Ste. Marie",
+   "city": "Sault Ste. Marie",
+   "lat": 46.4779683,
+   "lon": -84.3545488,
+   "coord_source": "Dutchie listing",
+   "miles": 372.0,
+   "minutes": 393
+  },
+  "d:lume-cannabis-co-houghton": {
+   "name": "Lume Cannabis Co. (Houghton)",
+   "city": "Houghton",
+   "lat": 47.1094027,
+   "lon": -88.58640940000001,
+   "coord_source": "Dutchie listing",
+   "miles": 575.2,
+   "minutes": 663
+  },
+  "d:nu-group-houghton-rec": {
+   "name": "Nirvana Cannabis Houghton - Rec",
+   "city": "Houghton",
+   "lat": 47.1099519,
+   "lon": -88.5881498,
+   "coord_source": "Dutchie listing",
+   "miles": 575.3,
+   "minutes": 664
+  },
+  "d:houghton": {
+   "name": "The Fire Station Cannabis Co. Houghton",
+   "city": "Houghton",
+   "lat": 47.11068359999999,
+   "lon": -88.5863737,
+   "coord_source": "Dutchie listing",
+   "miles": 575.2,
+   "minutes": 663
+  },
+  "d:northern-specialty-health": {
+   "name": "Northern Specialty Health",
+   "city": "Houghton",
+   "lat": 47.11208449999999,
+   "lon": -88.5867499,
+   "coord_source": "Dutchie listing",
+   "miles": 575.1,
+   "minutes": 663
   }
  },
- "updated": "Dec 18, 2026, 4:39 AM ET"
+ "updated": "Dec 18, 2026, 5:22 AM ET"
 }

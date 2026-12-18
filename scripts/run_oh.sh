@@ -22,6 +22,8 @@ FALLBACK_FILES=(
   ohio-deals-data/raw/jane_rows.json
   ohio-deals-data/raw/jane_listings.json
   ohio-deals-data/raw/jc_rows.json
+  ohio-deals-data/raw/bloom_rows.json
+  ohio-deals-data/raw/bloom_listings.json
   ohio-deals-data/raw/jc_listings.json
 )
 
@@ -39,6 +41,10 @@ tail -n 3 raw/fetch_dutchie.log || true
 
 timeout 240 /workspace/ohio-deals-data/.venv-cffi/bin/python fetch_jane.py >| raw/fetch_jane.log 2>&1 || echo "fetch_jane.py failed (using last good Jane menus)"
 tail -n 3 raw/fetch_jane.log || true
+
+# Dec 18, 2026: Bloom Akron, West Columbus and Seven Mile from Bloom's own site (bloommarijuana.com menu API); last good Bloom menus kept on failure; 300 s cap.
+timeout 300 /workspace/ohio-deals-data/.venv-cffi/bin/python /workspace/bloom-oh/fetch_bloom.py >| /workspace/bloom-oh/fetch_bloom.log 2>&1 || echo "fetch_bloom.py failed (using last good Bloom menus)"
+python3 /workspace/bloom-oh/bloom_rows.py || echo "bloom_rows.py failed (using last good Bloom rows)"
 
 timeout 240 python3 fetch_jc.py >| raw/fetch_jc.log 2>&1 || echo "fetch_jc.py failed (using last good JointCommerce menus)"
 tail -n 3 raw/fetch_jc.log || true

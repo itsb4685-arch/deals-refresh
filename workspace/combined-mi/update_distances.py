@@ -76,7 +76,14 @@ def nominatim(q):
 located = {}
 for k in todo:
     p, slug = k[0], k[2:]
-    c = jc_coords(slug) if p == 'j' else live_coords(slug) if p == 'l' else wm_coords(slug)
+    if p == 'd':      # Dec 18: Dutchie store key -> coordinates from the Dutchie store list
+        try:
+            _g = ((json.load(open('/workspace/dutchie-mi/listings.json')).get(slug) or {}).get('location') or {}).get('geometry', {}).get('coordinates')
+            c = (_g[1], _g[0], 'Dutchie listing') if _g and _g[0] is not None else None
+        except Exception: c = None
+        if not c and (stores.get(k) or {}).get('lat') is not None: c = (stores[k]['lat'], stores[k]['lon'], stores[k].get('coord_source') or 'cached')
+    else:
+        c = jc_coords(slug) if p == 'j' else live_coords(slug) if p == 'l' else wm_coords(slug)
     if not c and slug in ADDR: c = nominatim(ADDR[slug])
     if not c and p == 'j':
         c = None

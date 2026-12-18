@@ -3,6 +3,8 @@ from collections import Counter,defaultdict
 rows=json.load(open('norm.json'))
 st=json.load(open('jcstores.json'))
 now=datetime.datetime.now(zoneinfo.ZoneInfo('America/New_York'))
+if not [r for r in rows if r['type']!='Batteries & hardware']:   # Dec 18, 2026: empty fetch -> keep last good final.json / data.ts instead of crashing on min()
+    raise SystemExit('no STIIIZY rows (empty fetch); last good final.json kept')
 def thc(m):
     x=re.search(r'(\d+(?:\.\d+)?)% THC',m); return x.group(1)+'%' if x else ''
 def szl(g,t=''):

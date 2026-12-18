@@ -17,6 +17,9 @@ tail -1 raw/fetch_jane.log
 # v1.3: JointCommerce via headless Chrome. v1.3.1 (Dec 13): JointCommerce is a fallback only. build_data.py uses a store's JointCommerce rows only
 # when no other source has that store (3 Bloom + Bear River) or Weedmaps/Dutchie/Jane show under 60% as many of our brands' rows (thin menus).
 # Last good raw/jc_rows.json kept on failure (used up to 36 h); hard 240 s cap so it can never hang the refresh.
+# Dec 18, 2026: Bloom Akron, West Columbus and Seven Mile from Bloom's own site (bloommarijuana.com menu API). Last good bloom menus kept on failure; 300 s cap.
+timeout 300 /workspace/ohio-deals-data/.venv-cffi/bin/python /workspace/bloom-oh/fetch_bloom.py >| /workspace/bloom-oh/fetch_bloom.log 2>&1 || echo "fetch_bloom.py failed (using last good Bloom menus)"
+python3 /workspace/bloom-oh/bloom_rows.py || echo "bloom_rows.py failed (using last good Bloom rows)"
 timeout 240 python3 fetch_jc.py >| raw/fetch_jc.log 2>&1 || echo "fetch_jc.py failed (using last good JointCommerce menus)"
 tail -1 raw/fetch_jc.log
 /workspace/ohio-deals-android/publish_menu.sh

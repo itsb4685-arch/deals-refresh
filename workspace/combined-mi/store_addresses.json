@@ -11251,5 +11251,4195 @@
 "name": "PUFF Menominee",
 "email": "puffcannabiscompany@gmail.com",
 "addr_id": "2305 10th 49858"
+},
+"w:d-s-nugs": {
+"street": "13042 Van Dyke",
+"zip": "48234",
+"city": "Detroit",
+"license": null,
+"name": "D's Nugs",
+"email": "",
+"addr_id": "13042 van dyke 48234"
+},
+"w:heads-cannabis-co": {
+"street": "913 South Main Street",
+"zip": "49221",
+"city": "Adrian",
+"license": null,
+"name": "Heads Cannabis Co",
+"email": "",
+"addr_id": "913 main 49221"
+},
+"d:blow": {
+"street": "19839 US-12",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "19839 us 12 49117",
+"name": "Blow Cannabis"
+},
+"d:jars-new-buffalo-rec": {
+"street": "19799 US-12",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "19799 us 12 49117",
+"name": "JARS Cannabis - New Buffalo US-12"
+},
+"d:bowdega-new-buffalo": {
+"street": "19701 US-12",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "19701 us 12 49117",
+"name": "Bowdega Cannabis Store - New Buffalo"
+},
+"d:timber-cannabis-co-new-buffalo": {
+"street": "19615 US-12",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "19615 us 12 49117",
+"name": "Timber Cannabis Co. - New Buffalo"
+},
+"d:vibe-new-buffalo": {
+"street": "19689 US-12",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "19689 us 12 49117",
+"name": "Vibe New Buffalo"
+},
+"d:trapperz-alley-new-buffalo": {
+"street": "19563 US-12",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "19563 us 12 49117",
+"name": "Trapperz Alley - New Buffalo"
+},
+"d:supergood-new-buffalo": {
+"street": "13992 Grand Ave",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "13992 grand 49117",
+"name": "Supergood New Buffalo"
+},
+"d:trap-stars-nb-checkout": {
+"street": "13964 Grand Ave",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "13964 grand 49117",
+"name": "Trap Stars"
+},
+"d:the-trap-cannabis-co-new-buffalo": {
+"street": "19511 US-12",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "19511 us 12 49117",
+"name": "The Trap Cannabis Co - New Buffalo"
+},
+"d:elevated-exotics-new-buffalo": {
+"street": "13899 Grand Ave",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "13899 grand 49117",
+"name": "Elevated Exotics - New Buffalo"
+},
+"d:lume-cannabis-co-new-buffalo": {
+"street": "19471 US-12",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "19471 us 12 49117",
+"name": "Lume Cannabis Co. (New Buffalo)"
+},
+"d:dispo-new-buffalo": {
+"street": "19325 US-12",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "19325 us 12 49117",
+"name": "Dispo New Buffalo"
+},
+"d:dacut-new-buffalo": {
+"street": "19317 US-12",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "19317 us 12 49117",
+"name": "DACUT - New Buffalo"
+},
+"d:refinery-new-buffalo": {
+"street": "19281 US-12",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "19281 us 12 49117",
+"name": "The Refinery (New Buffalo)"
+},
+"d:new-buffalo-dispensary-menu": {
+"street": "19267 US-12",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "19267 us 12 49117",
+"name": "Backpack Boyz - New Buffalo"
+},
+"d:kush-e-mart-new-buffalo": {
+"street": "19215 US-12",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "19215 us 12 49117",
+"name": "Kush E Mart - New Buffalo"
+},
+"d:high-society-new-buffalo": {
+"street": "19189 US-12",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "19189 us 12 49117",
+"name": "High Society - New Buffalo"
+},
+"d:the-plug-new-buffalo-mi": {
+"street": "19015 US-12",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "19015 us 12 49117",
+"name": "The Plug New Buffalo"
+},
+"d:new-buffalo": {
+"street": "19001 US-12",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "19001 us 12 49117",
+"name": "New Buffalo"
+},
+"d:mint-cannabis-new-buffalo": {
+"street": " ",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": null,
+"name": "The Mint - New Buffalo"
+},
+"d:supergood-new-buffalo-exit-1": {
+"street": " ",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": null,
+"name": "Supergood New Buffalo Exit 1"
+},
+"d:information-entropy-new-buffalo": {
+"street": " US-12",
+"zip": "",
+"city": "New Buffalo",
+"addr_id": null,
+"name": "Information Entropy - New Buffalo"
+},
+"d:urb-cannabis-new-buffalo": {
+"street": "11539 O'Brien Ct",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "11539 o brien 49117",
+"name": "URB Cannabis - New Buffalo"
+},
+"d:jars-new-buffalo-obrien": {
+"street": "11451 O'Brien Ct",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "11451 o brien 49117",
+"name": "JARS Cannabis - New Buffalo Exit 1"
+},
+"d:the-bloomery-new-buffalo": {
+"street": "11429 O'Brien Ct",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "11429 o brien 49117",
+"name": "The Bloomery \u2013 New Buffalo"
+},
+"d:border-buds1": {
+"street": "19382 M-239",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "19382 m 239 49117",
+"name": "Border Buds"
+},
+"d:king-of-budz-new-buffalo": {
+"street": "19253 Harbor Country Dr",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "19253 harbor country 49117",
+"name": "King of Budz - New Buffalo"
+},
+"d:house-of-dank-new-buffalo": {
+"street": "19333 M-239",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "19333 m 239 49117",
+"name": "House of Dank Recreational Cannabis - New Buffalo"
+},
+"d:gramz-new-buffalo": {
+"street": "11430 Holiday Dr",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "11430 holiday 49117",
+"name": "Gramz - New Buffalo"
+},
+"d:puff-new-buffalo": {
+"street": "11300 Holiday Dr",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "11300 holiday 49117",
+"name": "PUFF New Buffalo"
+},
+"d:rolling-embers-rec-menu": {
+"street": "19279 Kinst Rd",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "19279 kinst 49117",
+"name": "Rolling Embers - Rec Menu"
+},
+"d:rolling-embers": {
+"street": "19279 Kinst Rd",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "19279 kinst 49117",
+"name": "Rolling Embers"
+},
+"d:new-buffalo-cannabis-club": {
+"street": "19650 M-239",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "19650 m 239 49117",
+"name": "New Buffalo - Cannabis Club"
+},
+"d:uniq-cannabis-new-buffalo": {
+"street": "10309 US-12",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "10309 us 12 49117",
+"name": "Uniq Cannabis New Buffalo"
+},
+"d:pure-new-buffalo": {
+"street": "10271 US-12",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "10271 us 12 49117",
+"name": "Pure New Buffalo"
+},
+"d:mango-cannabis-michigan-2": {
+"street": "10227 US-12",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "10227 us 12 49117",
+"name": "Mango Cannabis New Buffalo"
+},
+"d:the-flower-bowl-new-buffalo": {
+"street": "10168 US-12",
+"zip": "49117",
+"city": "New Buffalo",
+"addr_id": "10168 us 12 49117",
+"name": "The Flower Bowl - New Buffalo"
+},
+"d:lifted-craft-cannabis-market": {
+"street": "303 Carrol St",
+"zip": "49107",
+"city": "Buchanan",
+"addr_id": "303 carrol 49107",
+"name": "Lifted Craft Cannabis Market"
+},
+"d:mint-cannabis-buchanan": {
+"street": "221 E Front St",
+"zip": "49107",
+"city": "Buchanan",
+"addr_id": "221 front 49107",
+"name": "Mint Cannabis \u2013 Buchanan"
+},
+"d:mi-buchanan-hp": {
+"street": "804 E Front St",
+"zip": "49107",
+"city": "Buchanan",
+"addr_id": "804 front 49107",
+"name": "High Profile - Buchanan"
+},
+"d:primitiv-niles-mi": {
+"street": "1286 S 11th St",
+"zip": "49120",
+"city": "Niles",
+"addr_id": "1286 11th 49120",
+"name": "Primitiv Group - Niles"
+},
+"d:green-stem-provisioning": {
+"street": "1140 S 11th St",
+"zip": "49120",
+"city": "Niles",
+"addr_id": "1140 11th 49120",
+"name": "Green Stem Provisioning"
+},
+"d:niles": {
+"street": "1245 S 11th St",
+"zip": "49120",
+"city": "Niles",
+"addr_id": "1245 11th 49120",
+"name": "Cookies Niles"
+},
+"d:levels-niles": {
+"street": "1221 S 11th St",
+"zip": "49120",
+"city": "Niles",
+"addr_id": "1221 11th 49120",
+"name": "Levels \u2013 Niles"
+},
+"d:joyology-niles": {
+"street": "919 Michigan St",
+"zip": "49120",
+"city": "Niles",
+"addr_id": "919 michigan 49120",
+"name": "Joyology Niles"
+},
+"d:releaf-center-niles-rec": {
+"street": "1840 Terminal Rd",
+"zip": "49120",
+"city": "Niles",
+"addr_id": "1840 terminal 49120",
+"name": "ReLeaf Center - Niles REC"
+},
+"d:nobo-edwardsburg": {
+"street": "69411 M-62",
+"zip": "49112",
+"city": "Edwardsburg",
+"addr_id": "69411 m 62 49112",
+"name": "NOBO - Edwardsburg"
+},
+"d:cheech-and-chongs-dispensoria-edwardsburg": {
+"street": "26324 US-12",
+"zip": "49112",
+"city": "Edwardsburg",
+"addr_id": "26324 us 12 49112",
+"name": "Cheech & Chong's Dispensoria Edwardsburg"
+},
+"d:twisted-bee-rec": {
+"street": "56271 M-51 S",
+"zip": "49047",
+"city": "Dowagiac",
+"addr_id": "56271 m 51 49047",
+"name": "Twisted Bee - REC"
+},
+"d:sunset-coast": {
+"street": "980 E State St",
+"zip": "49031",
+"city": "Cassopolis",
+"addr_id": "980 state 49031",
+"name": "Sunset Coast"
+},
+"d:highatus": {
+"street": "10269 US-12",
+"zip": "49099",
+"city": "White Pigeon",
+"addr_id": "10269 us 12 49099",
+"name": "Highatus"
+},
+"d:lrs-3-dispensary": {
+"street": "716 Sol Morris Ave",
+"zip": "49099",
+"city": "White Pigeon",
+"addr_id": "716 sol morris 49099",
+"name": "Space Station Cannabis Center"
+},
+"d:mi-constantine-hp": {
+"street": "140 S Washington St",
+"zip": "49042",
+"city": "Constantine",
+"addr_id": "140 washington 49042",
+"name": "High Profile - Constantine"
+},
+"d:harbor-farmz": {
+"street": "503 S US Hwy 131",
+"zip": "49093",
+"city": "Three Rivers",
+"addr_id": "503 us 49093",
+"name": "Harbor Farmz - Three Rivers"
+},
+"d:smilez-three-rivers": {
+"street": "1320 Millard Rd",
+"zip": "49093",
+"city": "Three Rivers",
+"addr_id": "1320 millard 49093",
+"name": "Three Rivers-Smilez"
+},
+"d:confluence-cannabis": {
+"street": "104 US-131",
+"zip": "49093",
+"city": "Three Rivers",
+"addr_id": "104 us 131 49093",
+"name": "Confluence Cannabis"
+},
+"d:gramz-cannabis-three-rivers": {
+"street": "223 US-131",
+"zip": "49093",
+"city": "Three Rivers",
+"addr_id": "223 us 131 49093",
+"name": "Gramz Cannabis - Three Rivers"
+},
+"d:puff-canna-co-sturgis-rec": {
+"street": "651 Wade Rd",
+"zip": "49091",
+"city": "Sturgis",
+"addr_id": "651 wade 49091",
+"name": "PUFF Sturgis"
+},
+"d:bloom-city-club-sturgis": {
+"street": "2773 S Centerville Rd",
+"zip": "49091",
+"city": "Sturgis",
+"addr_id": "2773 centerville 49091",
+"name": "Bloom City Club (Sturgis)"
+},
+"d:urb-cannabis-sturgis": {
+"street": "1640 S Centerville Rd",
+"zip": "49091",
+"city": "Sturgis",
+"addr_id": "1640 centerville 49091",
+"name": "URB Cannabis - Sturgis"
+},
+"d:smilez-sturgis": {
+"street": "1139 S Centerville Rd",
+"zip": "49091",
+"city": "Sturgis",
+"addr_id": "1139 centerville 49091",
+"name": "Sturgis-Smilez"
+},
+"d:true-leaf-sturgis": {
+"street": "811 Broadus St",
+"zip": "49091",
+"city": "Sturgis",
+"addr_id": "811 broadus 49091",
+"name": "True Leaf - Sturgis (CLOSED)"
+},
+"d:timber-cannabis-co-sturgis": {
+"street": "618 N Centerville St",
+"zip": "49091",
+"city": "Sturgis",
+"addr_id": "618 centerville 49091",
+"name": "Timber Cannabis Co. (Sturgis)"
+},
+"d:budder-brothers": {
+"street": "253 S 3rd St",
+"zip": "49030",
+"city": "Burr Oak",
+"addr_id": "253 3rd 49030",
+"name": "Budder Brothers"
+},
+"d:craft-leaf": {
+"street": "211 W Garfield Ave",
+"zip": "49036",
+"city": "Coldwater",
+"addr_id": "211 garfield 49036",
+"name": "Craft Leaf"
+},
+"d:lume-cannabis-co-coldwater": {
+"street": "351 S Willowbrook Rd",
+"zip": "49036",
+"city": "Coldwater",
+"addr_id": "351 willowbrook 49036",
+"name": "Lume Cannabis Co. (Coldwater)"
+},
+"d:nirvana-center-coldwater1": {
+"street": "710 E Chicago St",
+"zip": "49036",
+"city": "Coldwater",
+"addr_id": "710 chicago 49036",
+"name": "Nirvana Cannabis - Coldwater"
+},
+"d:northeast-alternatives-coldwater": {
+"street": "355 S Willowbrook Rd",
+"zip": "49036",
+"city": "Coldwater",
+"addr_id": "355 willowbrook 49036",
+"name": "Sapura - Coldwater - Adult Use"
+},
+"d:exclusive-cold-water": {
+"street": "599 E Chicago St",
+"zip": "49036",
+"city": "Coldwater",
+"addr_id": "599 chicago 49036",
+"name": "Exclusive ColdWater"
+},
+"d:herbology-cannabis-co-coldwater-rec": {
+"street": "880 E Chicago St",
+"zip": "49036",
+"city": "Coldwater",
+"addr_id": "880 chicago 49036",
+"name": "Herbology Cannabis Co. - Coldwater"
+},
+"d:mint-cannabis-coldwater": {
+"street": "365 N Willowbrook Rd",
+"zip": "49036",
+"city": "Coldwater",
+"addr_id": "365 willowbrook 49036",
+"name": "The Mint - Coldwater"
+},
+"d:first-class-camden": {
+"street": "107 N Main St",
+"zip": "49232",
+"city": "Camden",
+"addr_id": "107 main 49232",
+"name": "First Class - Camden"
+},
+"d:green-pharm-camden": {
+"street": "331 E Bell St",
+"zip": "49232",
+"city": "Camden",
+"addr_id": "331 bell 49232",
+"name": "Green Pharm - Camden"
+},
+"d:vibe-the-ultimate-experience-quincy": {
+"street": "133 W Chicago St",
+"zip": "49082",
+"city": "Quincy",
+"addr_id": "133 chicago 49082",
+"name": "Vibe  - Quincy"
+},
+"d:ssn-quincy-llc-dba-blazed-cannabis": {
+"street": "131 W Chicago St",
+"zip": "49082",
+"city": "Quincy",
+"addr_id": "131 chicago 49082",
+"name": "Blazed Cannabis - Quincy"
+},
+"d:smilez-of-quincy": {
+"street": "104 W Chicago St",
+"zip": "49082",
+"city": "Quincy",
+"addr_id": "104 chicago 49082",
+"name": "Quincy-Smilez"
+},
+"d:smilez-reading": {
+"street": "112 S Main St",
+"zip": "49274",
+"city": "Reading",
+"addr_id": "112 main 49274",
+"name": "Reading-Smilez"
+},
+"d:lume-cannabis-co-morenci": {
+"street": "850 E Main St",
+"zip": "49256",
+"city": "Morenci",
+"addr_id": "850 main 49256",
+"name": "Lume Cannabis Co (Morenci)"
+},
+"d:remedii-stateline": {
+"street": "989 E Main St",
+"zip": "49256",
+"city": "Morenci",
+"addr_id": "989 main 49256",
+"name": "Trap Kingz Cannabis"
+},
+"d:morenci-michigan": {
+"street": "1096 E Main St",
+"zip": "49256",
+"city": "Morenci",
+"addr_id": "1096 main 49256",
+"name": "Ascend Dispensary - Morenci"
+},
+"d:better-buds": {
+"street": "202 S Steer St",
+"zip": "49220",
+"city": "Addison",
+"addr_id": "202 steer 49220",
+"name": "Butch's Better Buds"
+},
+"d:levels-adrian": {
+"street": "1032 S Main St",
+"zip": "49221",
+"city": "Adrian",
+"addr_id": "1032 main 49221",
+"name": "Levels \u2013 Adrian"
+},
+"d:heads-cannabis-co": {
+"street": "913 S Main St",
+"zip": "49221",
+"city": "Adrian",
+"addr_id": "913 main 49221",
+"name": "Heads Cannabis Co."
+},
+"d:olswell-cannabis-co-adrian": {
+"street": " W Beecher",
+"zip": "49221",
+"city": "Adrian",
+"addr_id": null,
+"name": "Olswell Cannabis Co. (Adrian)"
+},
+"d:lume-cannabis-co-adrian": {
+"street": "738 S Main St",
+"zip": "49221",
+"city": "Adrian",
+"addr_id": "738 main 49221",
+"name": "Lume Cannabis Co. (Adrian)"
+},
+"d:exotics-cannabis-adrian": {
+"street": "1579 W Maumee St",
+"zip": "49221",
+"city": "Adrian",
+"addr_id": "1579 maumee 49221",
+"name": "Exotics Cannabis - Adrian"
+},
+"d:royal-highness-adrian": {
+"street": "1561 W Maumee St",
+"zip": "49221",
+"city": "Adrian",
+"addr_id": "1561 maumee 49221",
+"name": "Herbology Cannabis Co. - Adrian"
+},
+"d:north-coast-provisions-adrian": {
+"street": "922 E Beecher St",
+"zip": "49221",
+"city": "Adrian",
+"addr_id": "922 beecher 49221",
+"name": "North Coast - Adrian"
+},
+"d:eden-east": {
+"street": "2601 E Maumee St",
+"zip": "49221",
+"city": "Adrian",
+"addr_id": "2601 maumee 49221",
+"name": "Eden East"
+},
+"d:lume-cannabis-co-petersburg": {
+"street": "15205 Tandem Court",
+"zip": "49270",
+"city": "Petersburg",
+"addr_id": "15205 tandem 49270",
+"name": "Lume Cannabis Co. (Petersburg)"
+},
+"d:mi-luna-pier-hp": {
+"street": "10552 Evans Dr",
+"zip": "48157",
+"city": "Luna Pier",
+"addr_id": "10552 evans 48157",
+"name": "High Profile - Luna Pier"
+},
+"d:bowz-luna-pier": {
+"street": "10501 Evans Dr",
+"zip": "48157",
+"city": "Luna Pier",
+"addr_id": "10501 evans 48157",
+"name": "Bowz Luna Pier"
+},
+"d:green-labs-provisions": {
+"street": "10701 Madison St",
+"zip": "48157",
+"city": "Luna Pier",
+"addr_id": "10701 madison 48157",
+"name": "Green Labs Provisions"
+},
+"d:glass-jar": {
+"street": "14733 S Telegraph Rd",
+"zip": "48161",
+"city": "Monroe",
+"addr_id": "14733 telegraph 48161",
+"name": "NAR Monroe"
+},
+"d:uniq-cannabis-monroe": {
+"street": "14394 Laplaisance Rd",
+"zip": "48161",
+"city": "Monroe",
+"addr_id": "14394 laplaisance 48161",
+"name": "Uniq Cannabis"
+},
+"d:pure-dixie-monroe-rec": {
+"street": "15311 S Dixie Hwy",
+"zip": "48161",
+"city": "Monroe",
+"addr_id": "15311 dixie 48161",
+"name": "Pure - Monroe"
+},
+"d:monroe-dispensary-menu": {
+"street": "14501 Laplaisance Rd",
+"zip": "48161",
+"city": "Monroe",
+"addr_id": "14501 laplaisance 48161",
+"name": "Backpack Boyz - Monroe REC"
+},
+"d:urb-cannabis-monroe": {
+"street": "14515 Laplaisance Rd",
+"zip": "48161",
+"city": "Monroe",
+"addr_id": "14515 laplaisance 48161",
+"name": "URB Cannabis Monroe"
+},
+"d:happy-daze-monroe": {
+"street": "14498 Laplaisance Rd",
+"zip": "48161",
+"city": "Monroe",
+"addr_id": "14498 laplaisance 48161",
+"name": "Happy Daze - Monroe"
+},
+"d:monroe-mi": {
+"street": "14500 Laplaisance Rd",
+"zip": "48161",
+"city": "Monroe",
+"addr_id": "14500 laplaisance 48161",
+"name": "King of Budz - Monroe"
+},
+"d:jars-monroe": {
+"street": "15519 S Telegraph Rd",
+"zip": "48161",
+"city": "Monroe",
+"addr_id": "15519 telegraph 48161",
+"name": "JARS Cannabis \u2013 Monroe"
+},
+"d:dacut-monroe": {
+"street": "14921 Laplaisance Rd",
+"zip": "48161",
+"city": "Monroe",
+"addr_id": "14921 laplaisance 48161",
+"name": "DACUT - Monroe"
+},
+"d:trap-stars-monroe": {
+"street": "14930 Laplaisance Rd",
+"zip": "48161",
+"city": "Monroe",
+"addr_id": "14930 laplaisance 48161",
+"name": "Trap Stars Monroe"
+},
+"d:puff-monroe-rec": {
+"street": "14750 Laplaisance Rd",
+"zip": "48161",
+"city": "Monroe",
+"addr_id": "14750 laplaisance 48161",
+"name": "PUFF Monroe"
+},
+"d:house-of-dank-monroe-laplaisance": {
+"street": "14750 Laplaisance Rd",
+"zip": "48161",
+"city": "Monroe",
+"addr_id": "14750 laplaisance 48161",
+"name": "House of Dank Recreational Cannabis - Monroe"
+},
+"d:heads-monroe": {
+"street": "14750 Laplaisance Rd",
+"zip": "48161",
+"city": "Monroe",
+"addr_id": "14750 laplaisance 48161",
+"name": "Exclusive Monroe"
+},
+"d:lume-monroe": {
+"street": "15391 S Dixie Hwy",
+"zip": "48161",
+"city": "Monroe",
+"addr_id": "15391 dixie 48161",
+"name": "Lume Cannabis Co. (Monroe)"
+},
+"d:quality-roots-monroe": {
+"street": "1121 S Monroe St",
+"zip": "48161",
+"city": "Monroe",
+"addr_id": "1121 monroe 48161",
+"name": "Quality Roots - Monroe"
+},
+"d:firefarm-monroe": {
+"street": "1100 S Monroe St",
+"zip": "48161",
+"city": "Monroe",
+"addr_id": "1100 monroe 48161",
+"name": "Crave Cannabis (Monroe)"
+},
+"d:the-mint": {
+"street": "760 S Telegraph Rd",
+"zip": "48161",
+"city": "Monroe",
+"addr_id": "760 telegraph 48161",
+"name": "The Mint - Monroe"
+},
+"d:nobo-benton-harbor": {
+"street": "129 E Main St",
+"zip": "49022",
+"city": "Benton Harbor",
+"addr_id": "129 main 49022",
+"name": "NOBO - Benton Harbor"
+},
+"d:bloc-michigan-benton-harbor": {
+"street": "200 E Main St",
+"zip": "49022",
+"city": "Benton Harbor",
+"addr_id": "200 main 49022",
+"name": "BLOC Dispensary - Benton Harbor"
+},
+"d:rave-cannabis-benton-harbor": {
+"street": "241 E Main St",
+"zip": "49022",
+"city": "Benton Harbor",
+"addr_id": "241 main 49022",
+"name": "Rave Cannabis"
+},
+"d:releaf-center-benton-harbor-rec": {
+"street": "326 E Main St",
+"zip": "49022",
+"city": "Benton Harbor",
+"addr_id": "326 main 49022",
+"name": "Best Budz Outlet"
+},
+"d:krewe-cannabis-co": {
+"street": "2390 Pipestone Rd",
+"zip": "49022",
+"city": "Benton Harbor",
+"addr_id": "2390 pipestone 49022",
+"name": "Krewe Cannabis Company"
+},
+"d:doja-watervliet": {
+"street": "8277 Arnt Blvd",
+"zip": "49098",
+"city": "Watervliet",
+"addr_id": "8277 arnt 49098",
+"name": "Doja - Watervliet"
+},
+"d:med-leaf": {
+"street": "301 W Main St",
+"zip": "49057",
+"city": "Hartford",
+"addr_id": "301 main 49057",
+"name": "Med + Leaf | Hartford"
+},
+"d:trueleaf": {
+"street": " Crandall Pkwy",
+"zip": "49064",
+"city": "Lawrence",
+"addr_id": null,
+"name": "True Leaf - Lawrence"
+},
+"d:royal-weed-cannabis-co": {
+"street": "42800 W Red Arrow Hwy",
+"zip": "49079",
+"city": "Paw Paw",
+"addr_id": "42800 red arrow 49079",
+"name": "Royal Weed Cannabis Co."
+},
+"d:purple-planet": {
+"street": "39530 W Red Arrow Hwy",
+"zip": "49079",
+"city": "Paw Paw",
+"addr_id": "39530 red arrow 49079",
+"name": "Planet Purple"
+},
+"d:bloom-city-club-paw-paw": {
+"street": "37445 W Red Arrow Hwy",
+"zip": "49079",
+"city": "Paw Paw",
+"addr_id": "37445 red arrow 49079",
+"name": "Bloom City Club (Paw Paw)"
+},
+"d:canna43": {
+"street": "33760 Co Rd 653",
+"zip": "49055",
+"city": "Gobles",
+"addr_id": "33760 co 49055",
+"name": "Canna43"
+},
+"d:hog-cannabis-co-provisioning-portage": {
+"street": "7812 Portage Rd",
+"zip": "49002",
+"city": "Portage",
+"addr_id": "7812 portage 49002",
+"name": "HOG Cannabis Co Provisioning - Portage"
+},
+"d:doja": {
+"street": "4203 E Centre Ave",
+"zip": "49002",
+"city": "Portage",
+"addr_id": "4203 centre 49002",
+"name": "Doja - Portage"
+},
+"d:the-mint-portage": {
+"street": "5747 S Westnedge Ave",
+"zip": "49002",
+"city": "Portage",
+"addr_id": "5747 westnedge 49002",
+"name": "The Mint - Portage"
+},
+"d:lake-effect-kalamazoo-rec": {
+"street": "5216 S Westnedge Ave",
+"zip": "49002",
+"city": "Portage",
+"addr_id": "5216 westnedge 49002",
+"name": "Lake Effect - Kalamazoo"
+},
+"d:jars-kalamazoo": {
+"street": "5303 Portage Rd",
+"zip": "49002",
+"city": "Portage",
+"addr_id": "5303 portage 49002",
+"name": "JARS Cannabis \u2013 Kalamazoo"
+},
+"d:puff-kalamazoo-rec": {
+"street": "4305 Portage Street",
+"zip": "49001",
+"city": "Kalamazoo",
+"addr_id": "4305 portage 49001",
+"name": "PUFF Kalamazoo"
+},
+"d:lume-portage": {
+"street": "5324 Meredith St",
+"zip": "49002",
+"city": "Portage",
+"addr_id": "5324 meredith 49002",
+"name": "Lume Cannabis Co. (Portage)"
+},
+"d:bloom-city-club-kalamazoo": {
+"street": "4120 Stadium Dr",
+"zip": "49008",
+"city": "Kalamazoo",
+"addr_id": "4120 stadium 49008",
+"name": "Bloom City Club - Kalamazoo"
+},
+"d:mint-cannabis-": {
+"street": "730 East Cork Street",
+"zip": "49001",
+"city": "Kalamazoo",
+"addr_id": "730 cork 49001",
+"name": "The Mint - Kalamazoo"
+},
+"d:lume-cannabis-co-kalamazoo": {
+"street": "3406 Stadium Dr",
+"zip": "49008",
+"city": "Kalamazoo",
+"addr_id": "3406 stadium 49008",
+"name": "Lume Cannabis Co. (Kalamazoo)"
+},
+"d:levels-cannabis-kalamazoo-rec": {
+"street": "4500 W Kl Ave",
+"zip": "49006",
+"city": "Kalamazoo",
+"addr_id": "4500 kl 49006",
+"name": "Levels \u2013 Kalamazoo"
+},
+"d:herbana-kalamazoo": {
+"street": "2705 W Michigan Ave",
+"zip": "49006",
+"city": "Kalamazoo",
+"addr_id": "2705 michigan 49006",
+"name": "Herbana (Kalamazoo)"
+},
+"d:the-refinery": {
+"street": "3650 Alvan Rd",
+"zip": "49001",
+"city": "Kalamazoo",
+"addr_id": "3650 alvan 49001",
+"name": "The Refinery (Kalamazoo)"
+},
+"d:house-of-dank-kalamazoo-rec": {
+"street": "1986 S Sprinkle Rd",
+"zip": "49048",
+"city": "Kalamazoo",
+"addr_id": "1986 sprinkle 49048",
+"name": "House of Dank Recreational Cannabis - Kalamazoo"
+},
+"d:nirvana-center-kalamazoo": {
+"street": "401 N Sage St",
+"zip": "49006",
+"city": "Kalamazoo",
+"addr_id": "401 sage 49006",
+"name": "Nirvana Cannabis - Kalamazoo"
+},
+"d:mi-kalamazoo-hp": {
+"street": "823 W Michigan Ave",
+"zip": "49007",
+"city": "Kalamazoo",
+"addr_id": "823 michigan 49007",
+"name": "High Profile - Kalamazoo"
+},
+"d:exclusive-kalamazoo": {
+"street": "937 Foster Ave",
+"zip": "49048",
+"city": "Kalamazoo",
+"addr_id": "937 foster 49048",
+"name": "Exclusive Kalamazoo"
+},
+"d:skunkies": {
+"street": "2233 N Burdick St",
+"zip": "49007",
+"city": "Kalamazoo",
+"addr_id": "2233 burdick 49007",
+"name": "Skunkies"
+},
+"d:cloud-cannabis-kalamazoo": {
+"street": "521 E Mosel Ave",
+"zip": "49004",
+"city": "Kalamazoo",
+"addr_id": "521 mosel 49004",
+"name": "Cloud Cannabis (Kalamazoo)"
+},
+"d:potters-cannabis-boutique-rec": {
+"street": "2825 Capital Ave SW",
+"zip": "49015",
+"city": "Battle Creek",
+"addr_id": "2825 capital 49015",
+"name": "Evergreen Dispensary"
+},
+"d:battle-creek-michigan": {
+"street": "6010 B Dr N",
+"zip": "49014",
+"city": "Battle Creek",
+"addr_id": "6010 b 49014",
+"name": "Ascend Dispensary - Battle Creek"
+},
+"d:herbology-cannabis-co-tekonsha-rec": {
+"street": "15776 M-60",
+"zip": "49092",
+"city": "Tekonsha",
+"addr_id": "15776 m 60 49092",
+"name": "Herbology Cannabis Co. - Tekonsha"
+},
+"d:capital-dank-battle-creek": {
+"street": "160 E Columbia Ave",
+"zip": "49015",
+"city": "Battle Creek",
+"addr_id": "160 columbia 49015",
+"name": "Capital Dank - Battle Creek"
+},
+"d:natures-medicines-emmett-township": {
+"street": "703 E Columbia Ave",
+"zip": "49014",
+"city": "Battle Creek",
+"addr_id": "703 columbia 49014",
+"name": "Nature's Medicines - Emmett Township"
+},
+"d:jars-battle-creek": {
+"street": "709 E Columbia Ave",
+"zip": "49014",
+"city": "Battle Creek",
+"addr_id": "709 columbia 49014",
+"name": "JARS Cannabis \u2013 Battle Creek"
+},
+"d:dispo-fire-creek": {
+"street": "846 E Columbia Ave",
+"zip": "49014",
+"city": "Battle Creek",
+"addr_id": "846 columbia 49014",
+"name": "Fire Creek Battle Creek"
+},
+"d:canna-vibes-emporium": {
+"street": "1135 W Dickman Rd",
+"zip": "49037",
+"city": "Battle Creek",
+"addr_id": "1135 dickman 49037",
+"name": "Canna Vibes Emporium"
+},
+"d:gatsby-cannabis-battle-creek": {
+"street": "15530 11 Mile Rd",
+"zip": "49033",
+"city": "Ceresco",
+"addr_id": "15530 11 mile 49033",
+"name": "Gatsby Cannabis - Battle Creek"
+},
+"d:trap-house-company": {
+"street": "449 Capital Ave NE",
+"zip": "49017",
+"city": "Battle Creek",
+"addr_id": "449 capital 49017",
+"name": "Trap House Company"
+},
+"d:sams-exotics": {
+"street": "875 North Ave",
+"zip": "49017",
+"city": "Battle Creek",
+"addr_id": null,
+"name": "Sam's Exotics"
+},
+"d:five-point-farms": {
+"street": "744 E South St",
+"zip": "49203",
+"city": "Jackson",
+"addr_id": null,
+"name": "Five Point Farms"
+},
+"d:mood-jackson": {
+"street": "3141 Page Ave",
+"zip": "49203",
+"city": "Jackson",
+"addr_id": "3141 page 49203",
+"name": "Mood (Jackson)"
+},
+"d:jars-jackson": {
+"street": "810 W Argyle St",
+"zip": "49202",
+"city": "Jackson",
+"addr_id": "810 argyle 49202",
+"name": "JARS Cannabis - Jackson"
+},
+"d:lume-cannabis-co-jackson": {
+"street": "1512 N W Ave",
+"zip": "49202",
+"city": "Jackson",
+"addr_id": null,
+"name": "Lume Cannabis Co. (Jackson)"
+},
+"d:king-of-budz-jackson": {
+"street": "3245 E Michigan Ave",
+"zip": "49202",
+"city": "Jackson",
+"addr_id": "3245 michigan 49202",
+"name": "King of Budz - Jackson"
+},
+"d:first-class-jackson": {
+"street": "6007 Ann Arbor Rd",
+"zip": "49201",
+"city": "Jackson",
+"addr_id": "6007 ann arbor 49201",
+"name": "420 Dank"
+},
+"d:rush-saline": {
+"street": "751 W Michigan Ave",
+"zip": "48176",
+"city": "Saline",
+"addr_id": "751 michigan 48176",
+"name": "Rush Cannabis - Saline"
+},
+"d:high-society-saline": {
+"street": "465 E Michigan Ave",
+"zip": "48176",
+"city": "Saline",
+"addr_id": "465 michigan 48176",
+"name": "High Society (Saline)"
+},
+"d:jars-milan": {
+"street": "1132 Dexter St",
+"zip": "48160",
+"city": "Milan",
+"addr_id": "1132 dexter 48160",
+"name": "JARS Cannabis - Milan"
+},
+"d:exclusive-ann-arbor": {
+"street": "3820 Varsity Dr",
+"zip": "48108",
+"city": "Ann Arbor",
+"addr_id": "3820 varsity 48108",
+"name": "Exclusive Ann Arbor"
+},
+"d:first-class-ann-arbor": {
+"street": "2381 E Ellsworth Rd",
+"zip": "48108",
+"city": "Ann Arbor",
+"addr_id": "2381 ellsworth 48108",
+"name": "First Class Ann Arbor"
+},
+"d:green-acres-pittsfield": {
+"street": "3438 E Ellsworth Rd",
+"zip": "48108",
+"city": "Ann Arbor",
+"addr_id": "3438 ellsworth 48108",
+"name": "District Green - Ellsworth"
+},
+"d:ch-ann-arbor": {
+"street": "2115 S State St",
+"zip": "48104",
+"city": "Ann Arbor",
+"addr_id": "2115 state 48104",
+"name": "The Cake House - Ann Arbor"
+},
+"d:ann-arbor-michigan": {
+"street": "2019 W Stadium Blvd",
+"zip": "48103",
+"city": "Ann Arbor",
+"addr_id": "2019 stadium 48103",
+"name": "Ascend Dispensary - Ann Arbor"
+},
+"d:jars-ann-arbor-packard": {
+"street": "3005 Packard St",
+"zip": "48197",
+"city": "Ypsilanti",
+"addr_id": "3005 packard 48197",
+"name": "JARS Cannabis \u2013 Ann Arbor"
+},
+"d:lume-ann-arbor-rec": {
+"street": "2247 W Liberty St",
+"zip": "48103",
+"city": "Ann Arbor",
+"addr_id": "2247 liberty 48103",
+"name": "Lume Cannabis Co. (Ann Arbor)"
+},
+"d:arborside": {
+"street": "1818 Packard St",
+"zip": "48104",
+"city": "Ann Arbor",
+"addr_id": "1818 packard 48104",
+"name": "ArborSide"
+},
+"d:winewood-organics": {
+"street": "2394 Winewood Ave",
+"zip": "48103",
+"city": "Ann Arbor",
+"addr_id": "2394 winewood 48103",
+"name": "Winewood Organics"
+},
+"d:herbana": {
+"street": "702 S Main St",
+"zip": "48104",
+"city": "Ann Arbor",
+"addr_id": "702 main 48104",
+"name": "Herbana (Ann Arbor)"
+},
+"d:house-of-dank-ann-arbor-rec": {
+"street": "2730 Jackson Ave",
+"zip": "48103",
+"city": "Ann Arbor",
+"addr_id": "2730 jackson 48103",
+"name": "House of Dank Recreational Cannabis - Ann Arbor"
+},
+"d:green-acres-washtenaw-ave": {
+"street": "3430 Washtenaw Ave",
+"zip": "48104",
+"city": "Ann Arbor",
+"addr_id": "3430 washtenaw 48104",
+"name": "Green Acres - Ann Arbor Washtenaw Ave"
+},
+"d:vibe-ann-arbor": {
+"street": "603 E William St",
+"zip": "48104",
+"city": "Ann Arbor",
+"addr_id": "603 william 48104",
+"name": "Vibe Ann Arbor"
+},
+"d:blue-sky-ann-arbor": {
+"street": "321 E Liberty St",
+"zip": "48104",
+"city": "Ann Arbor",
+"addr_id": "321 liberty 48104",
+"name": "Blue Sky Ann Arbor"
+},
+"d:bloom-city-club-ann-arbor": {
+"street": "423 Miller Ave",
+"zip": "48103",
+"city": "Ann Arbor",
+"addr_id": "423 miller 48103",
+"name": "Bloom City Club (Ann Arbor)"
+},
+"d:the-wellflower-ypsilanti": {
+"street": "1820 Washtenaw Ave",
+"zip": "48197",
+"city": "Ypsilanti",
+"addr_id": "1820 washtenaw 48197",
+"name": "Exotics Cannabis"
+},
+"d:informatiomn-entropy": {
+"street": "1115 Broadway St",
+"zip": "48105",
+"city": "Ann Arbor",
+"addr_id": "1115 broadway 48105",
+"name": "Information Entropy (Broadway)"
+},
+"d:oz-cannabis": {
+"street": "19 N Hamilton St",
+"zip": "48197",
+"city": "Ypsilanti",
+"addr_id": "19 hamilton 48197",
+"name": "Muha Meds - Ypsilanti"
+},
+"d:the-clinic-ypsilanti": {
+"street": "705 1/2 W Cross St",
+"zip": "48197",
+"city": "Ypsilanti",
+"addr_id": "705 1 2 48197",
+"name": "The Clinic Ypsilanti"
+},
+"d:herbal-solutions": {
+"street": "124 W Michigan Ave",
+"zip": "48197",
+"city": "Ypsilanti",
+"addr_id": "124 michigan 48197",
+"name": "Herbal Solutions"
+},
+"d:bloom": {
+"street": "121 E Michigan Ave",
+"zip": "48198",
+"city": "Ypsilanti",
+"addr_id": "121 michigan 48198",
+"name": "Bloom City Club - Ypsilanti"
+},
+"d:cloud-cannabis-ann-arbor": {
+"street": "1760 Plymouth Rd",
+"zip": "48105",
+"city": "Ann Arbor",
+"addr_id": "1760 plymouth 48105",
+"name": "Cloud Cannabis (Ann Arbor)"
+},
+"d:planet-jane": {
+"street": "815 N Huron St",
+"zip": "48197",
+"city": "Ypsilanti",
+"addr_id": "815 huron 48197",
+"name": "Planet Jane"
+},
+"d:house-of-dank-ypsilanti": {
+"street": "80 Ecorse Rd",
+"zip": "48198",
+"city": "Ypsilanti",
+"addr_id": "80 ecorse 48198",
+"name": "House of Dank Recreational Cannabis - Ypsilanti"
+},
+"d:blue-sky-cannabis-co": {
+"street": "420 Savage Rd",
+"zip": "48111",
+"city": "Belleville",
+"addr_id": "420 savage 48111",
+"name": "Blue Sky Cannabis Co."
+},
+"d:michigans-finest": {
+"street": "39112 Van Born Rd",
+"zip": "48184",
+"city": "Wayne",
+"addr_id": "39112 van born 48184",
+"name": "Michigan's Finest"
+},
+"d:natures-medicines-wayne-adult-use": {
+"street": "5405 Cogswell Rd",
+"zip": "48184",
+"city": "Wayne",
+"addr_id": "5405 cogswell 48184",
+"name": "Nature's Medicines - Wayne"
+},
+"d:smilez-by-holistic-health-wayne": {
+"street": "38110 Michigan Ave",
+"zip": "48184",
+"city": "Wayne",
+"addr_id": "38110 michigan 48184",
+"name": "Wayne-Smilez"
+},
+"d:wayne-releaf": {
+"street": "36900 Michigan Ave",
+"zip": "48184",
+"city": "Wayne",
+"addr_id": "36900 michigan 48184",
+"name": "Wayne Releaf"
+},
+"d:bowz-cannabis": {
+"street": "15600 King Rd",
+"zip": "48193",
+"city": "Riverview",
+"addr_id": "15600 king 48193",
+"name": "Bowz Riverview"
+},
+"d:king-of-budz-taylor": {
+"street": "20720 Eureka Rd",
+"zip": "48180",
+"city": "Taylor",
+"addr_id": "20720 eureka 48180",
+"name": "King of Budz - Taylor"
+},
+"d:green-acres-riverview": {
+"street": "20990 Fort St",
+"zip": "48193",
+"city": "Riverview",
+"addr_id": "20990 fort 48193",
+"name": "Green Acres - Riverview"
+},
+"d:glass-jar-inkster": {
+"street": "29899 Michigan Ave",
+"zip": "48141",
+"city": "Inkster",
+"addr_id": "29899 michigan 48141",
+"name": "NAR Inkster"
+},
+"d:jars-riverview-rec": {
+"street": "18580 Fort St",
+"zip": "48193",
+"city": "Riverview",
+"addr_id": "18580 fort 48193",
+"name": "JARS Cannabis - Riverview"
+},
+"d:the-clinic-riverview": {
+"street": "18480 Fort St",
+"zip": "48193",
+"city": "Riverview",
+"addr_id": "18480 fort 48193",
+"name": "The Clinic Riverview"
+},
+"d:king-of-budz-inkster": {
+"street": "29245 Michigan Ave",
+"zip": "48141",
+"city": "Inkster",
+"addr_id": "29245 michigan 48141",
+"name": "King of Budz - Inkster"
+},
+"d:the-flower-bowl": {
+"street": "28661 Michigan Ave",
+"zip": "48141",
+"city": "Inkster",
+"addr_id": "28661 michigan 48141",
+"name": "The Flower Bowl"
+},
+"d:green-acres-ecorse-rec": {
+"street": "337 Southfield Rd",
+"zip": "48229",
+"city": "Ecorse",
+"addr_id": "337 southfield 48229",
+"name": "Green Acres - Ecorse REC"
+},
+"d:good-vibes-cannabis-co": {
+"street": "323 Southfield Rd",
+"zip": "48229",
+"city": "Ecorse",
+"addr_id": "323 southfield 48229",
+"name": "Good Vibes Cannabis Co."
+},
+"d:the-flower-bowl-ecorse": {
+"street": "148 Southfield Rd",
+"zip": "48229",
+"city": "Ecorse",
+"addr_id": "148 southfield 48229",
+"name": "The Flower Bowl - Ecorse"
+},
+"d:pleasantrees-lincoln-park": {
+"street": "1504 John A Papalas Dr",
+"zip": "48146",
+"city": "Lincoln Park",
+"addr_id": "1504 john a 48146",
+"name": "Pleasantrees - Lincoln Park"
+},
+"d:moses-roses-lincoln-park-rec": {
+"street": "1005 John A Papalas Dr",
+"zip": "48146",
+"city": "Lincoln Park",
+"addr_id": "1005 john a 48146",
+"name": "Moses Roses - Lincoln Park"
+},
+"d:house-of-dank-recreational-cannabis-fort-st": {
+"street": "3394 S Fort St",
+"zip": "48217",
+"city": "Detroit",
+"addr_id": "3394 fort 48217",
+"name": "House of Dank Recreational Cannabis - Fort St"
+},
+"d:puff-river-rouge": {
+"street": "11397 W Jefferson Ave",
+"zip": "48229",
+"city": "River Rouge",
+"addr_id": "11397 jefferson 48229",
+"name": "PUFF River Rouge"
+},
+"d:herbology-jefferson-ave-rec": {
+"street": "11392 W Jefferson Ave",
+"zip": "48218",
+"city": "River Rouge",
+"addr_id": "11392 jefferson 48218",
+"name": "Herbology Cannabis Co. - River Rouge"
+},
+"d:jars-river-rouge": {
+"street": "11347 W Jefferson Ave",
+"zip": "48218",
+"city": "River Rouge",
+"addr_id": "11347 jefferson 48218",
+"name": "JARS Cannabis \u2013 River Rouge"
+},
+"d:jazz-club-2-inkster": {
+"street": "27332 Michigan Ave",
+"zip": "48141",
+"city": "Inkster",
+"addr_id": "27332 michigan 48141",
+"name": "Jazz Club 2 - Inkster"
+},
+"d:greencare-provisioning-center": {
+"street": "10880 W Jefferson Ave",
+"zip": "48218",
+"city": "River Rouge",
+"addr_id": "10880 jefferson 48218",
+"name": "Greencare Provisioning Center"
+},
+"d:green-acres-michigan-ave": {
+"street": "26201 Michigan Ave",
+"zip": "48141",
+"city": "Inkster",
+"addr_id": "26201 michigan 48141",
+"name": "Green Acres - Michigan Ave"
+},
+"d:green-pharm-detroit": {
+"street": "2619 Schaefer Hwy",
+"zip": "48217",
+"city": "Detroit",
+"addr_id": "2619 schaefer 48217",
+"name": "Green Pharm - Detroit"
+},
+"d:green-acres": {
+"street": "1444 Inkster Rd",
+"zip": "48141",
+"city": "Inkster",
+"addr_id": "1444 inkster 48141",
+"name": "Green Acres - Inkster"
+},
+"d:the-flower-bowl-river-rouge": {
+"street": "10196 W Jefferson Ave",
+"zip": "48218",
+"city": "River Rouge",
+"addr_id": "10196 jefferson 48218",
+"name": "The Flower Bowl - River Rouge"
+},
+"d:the-flower-bowl-inkster-rd-rec": {
+"street": "315 Inkster Rd",
+"zip": "48141",
+"city": "Inkster",
+"addr_id": "315 inkster 48141",
+"name": "The Flower Bowl - Cherry Hill"
+},
+"d:vibe": {
+"street": "29385 Cherry Hill Rd",
+"zip": "48141",
+"city": "Inkster",
+"addr_id": "29385 cherry hill 48141",
+"name": "Vibe - Inkster"
+},
+"d:house-of-dank-garden-city": {
+"street": "32330 Ford Rd",
+"zip": "48135",
+"city": "Garden City",
+"addr_id": "32330 ford 48135",
+"name": "House of Dank Recreational Cannabis - Garden City"
+},
+"d:dearborn-heights-rec": {
+"street": "20046 W Warren Ave",
+"zip": "48228",
+"city": "Detroit",
+"addr_id": "20046 warren 48228",
+"name": "Green Genie Dearborn Heights"
+},
+"d:the-flower-bowl-west-warren-rec": {
+"street": "19533 W Warren Ave",
+"zip": "48228",
+"city": "Detroit",
+"addr_id": "19533 warren 48228",
+"name": "The Flower Bowl - West Warren"
+},
+"d:pure-options-or-store-106-au": {
+"street": "2710 Livernois",
+"zip": "48209",
+"city": "Detroit",
+"addr_id": "2710 livernois 48209",
+"name": "Pure Options - Detroit | 106"
+},
+"d:green-acres-westland": {
+"street": "8455 Inkster Rd",
+"zip": "48185",
+"city": "Westland",
+"addr_id": "8455 inkster 48185",
+"name": "Green Acres - Westland"
+},
+"d:muha-meds-michigan-ave": {
+"street": "7940 Michigan Ave",
+"zip": "48210",
+"city": "Detroit",
+"addr_id": "7940 michigan 48210",
+"name": "Muha Meds - Michigan Ave"
+},
+"d:green-acres-detroit-greenfield": {
+"street": "15514 W Warren Ave",
+"zip": "48228",
+"city": "Detroit",
+"addr_id": "15514 warren 48228",
+"name": "Green Acres - Detroit Greenfield"
+},
+"d:green-door-exclusive-rec": {
+"street": "7304 Michigan Ave",
+"zip": "48210",
+"city": "Detroit",
+"addr_id": "7304 michigan 48210",
+"name": "URB Cannabis - Detroit"
+},
+"d:420-factory": {
+"street": "7555 Greenfield Rd",
+"zip": "48228",
+"city": "Detroit",
+"addr_id": "7555 greenfield 48228",
+"name": "420 Factory"
+},
+"d:fly-shifter-rec-cannabis-westdetroit": {
+"street": "8287 Southfield Rd",
+"zip": "48228",
+"city": "Detroit",
+"addr_id": "8287 southfield 48228",
+"name": "Fly Shifter Recreational Cannabis - West Detroit"
+},
+"d:the-flower-bowl-detroit": {
+"street": "2101 W Lafayette Blvd",
+"zip": "48216",
+"city": "Detroit",
+"addr_id": "2101 lafayette 48216",
+"name": "The Flower Bowl - Corktown"
+},
+"d:green-acres-detroit-8-mile": {
+"street": " ",
+"zip": "",
+"city": "Detroit",
+"addr_id": null,
+"name": "Green Acres - Detroit 8 Mile"
+},
+"d:cloud-cannabis-detroit": {
+"street": " ",
+"zip": "",
+"city": "Detroit",
+"addr_id": null,
+"name": "Cloud Cannabis (Detroit)"
+},
+"d:luxury-loud": {
+"street": "2520 22nd St",
+"zip": "48216",
+"city": "Detroit",
+"addr_id": "2520 22nd 48216",
+"name": "Luxury Loud"
+},
+"d:utopia-gardens": {
+"street": "6541 E Lafayette St",
+"zip": "48207",
+"city": "Detroit",
+"addr_id": "6541 lafayette 48207",
+"name": "Utopia Gardens"
+},
+"d:light-em-up-detroit-med": {
+"street": "6191 W Warren Ave",
+"zip": "48210",
+"city": "Detroit",
+"addr_id": "6191 warren 48210",
+"name": "Light Em Up - Detroit"
+},
+"d:nobo-south-haven": {
+"street": "11637 M-140",
+"zip": "49090",
+"city": "South Haven",
+"addr_id": "11637 m 140 49090",
+"name": "NOBO South Haven"
+},
+"d:jars-saugatuck": {
+"street": "6790 Just Barns Dr",
+"zip": "49408",
+"city": "Fennville",
+"addr_id": "6790 just barns 49408",
+"name": "JARS Cannabis \u2013 Saugatuck"
+},
+"d:timber-cannabis-allegan": {
+"street": "133 Marshall St",
+"zip": "49010",
+"city": "Allegan",
+"addr_id": "133 marshall 49010",
+"name": "Timber Cannabis Co. (Allegan)"
+},
+"d:trikhoma-llc-allegan-rec": {
+"street": "633 Hooker Rd",
+"zip": "49010",
+"city": "Allegan",
+"addr_id": "633 hooker 49010",
+"name": "Trikhoma LLC Allegan Rec"
+},
+"d:smilez-allegan": {
+"street": "400 Water St",
+"zip": "49010",
+"city": "Allegan",
+"addr_id": "400 water 49010",
+"name": "Allegan-Smilez"
+},
+"d:heritage-provisioning-battle-creek": {
+"street": "3769 W Michigan Ave",
+"zip": "49037",
+"city": "Battle Creek",
+"addr_id": "3769 michigan 49037",
+"name": "Heritage Provisioning (Bedford Charter)"
+},
+"d:lumberjacks": {
+"street": "8975 S M 37 Hwy",
+"zip": "49050",
+"city": "Dowling",
+"addr_id": "8975 m 37 49050",
+"name": "Lumberjacks - Dowling"
+},
+"d:harbor-farms-pc-charlotte": {
+"street": "122 Lansing St",
+"zip": "48813",
+"city": "Charlotte",
+"addr_id": "122 lansing 48813",
+"name": "Harbor Farmz - Charlotte"
+},
+"d:checkout-charlotte": {
+"street": "515 Lansing Rd",
+"zip": "48813",
+"city": "Charlotte",
+"addr_id": "515 lansing 48813",
+"name": "High Society - Charlotte"
+},
+"d:depot-dispo": {
+"street": "107 Covert St",
+"zip": "49251",
+"city": "Leslie",
+"addr_id": "107 covert 49251",
+"name": "Depot Dispo"
+},
+"d:mi-pinckney-hp": {
+"street": "1066 M-36",
+"zip": "48169",
+"city": "Pinckney",
+"addr_id": "1066 m 36 48169",
+"name": "High Profile - Pinckney"
+},
+"d:dispo-whitmore-lake": {
+"street": "50 E North Territorial Rd",
+"zip": "48189",
+"city": "Whitmore Lake",
+"addr_id": "50 territorial 48189",
+"name": "Dispo Whitmore Lake"
+},
+"d:quest-cannabis": {
+"street": "8475 Main St",
+"zip": "48189",
+"city": "Whitmore Lake",
+"addr_id": "8475 main 48189",
+"name": "Quest Cannabis (REC)"
+},
+"d:planted-provisioning": {
+"street": "9545 Main St",
+"zip": "48189",
+"city": "Whitmore Lake",
+"addr_id": "9545 main 48189",
+"name": "Planted Provisioning"
+},
+"d:mi-webberville-hp": {
+"street": "831 Highview Dr",
+"zip": "48892",
+"city": "Webberville",
+"addr_id": "831 highview 48892",
+"name": "High Profile - Webberville"
+},
+"d:levels-redford": {
+"street": "24525 Plymouth Rd",
+"zip": "48239",
+"city": "Redford Township",
+"addr_id": "24525 plymouth 48239",
+"name": "Levels - Redford"
+},
+"d:the-greenhouse-of-walled-lake-rec": {
+"street": "103 E Walled Lake Dr",
+"zip": "48390",
+"city": "Walled Lake",
+"addr_id": "103 walled lake 48390",
+"name": "The Greenhouse of Walled Lake - Rec"
+},
+"d:the-green-house-of-walled-lake": {
+"street": "103 E Walled Lake Dr",
+"zip": "48390",
+"city": "Walled Lake",
+"addr_id": "103 walled lake 48390",
+"name": "The Greenhouse of Walled Lake"
+},
+"d:green-acres-redford": {
+"street": "9300 Telegraph Rd",
+"zip": "48239",
+"city": "Redford Township",
+"addr_id": "9300 telegraph 48239",
+"name": "Green Acres Redford"
+},
+"d:lume-cannabis-co-walled-lake": {
+"street": "861 N Pontiac Trail",
+"zip": "48390",
+"city": "Walled Lake",
+"addr_id": "861 pontiac 48390",
+"name": "Lume Cannabis Co. (Walled Lake)"
+},
+"d:zazen-dispensary-redford": {
+"street": "25813 7 Mile",
+"zip": "48240",
+"city": "Redford Township",
+"addr_id": "25813 7 mile 48240",
+"name": "Zazen Dispensary - Redford"
+},
+"d:bazonzoes-walled-lake-rec": {
+"street": "1760 E West Maple Rd",
+"zip": "48390",
+"city": "Walled Lake",
+"addr_id": "1760 maple 48390",
+"name": "Bazonzoes - Walled Lake (Rec)"
+},
+"d:jazz-club-2-detroit": {
+"street": "16890 Telegraph Rd",
+"zip": "48219",
+"city": "Detroit",
+"addr_id": "16890 telegraph 48219",
+"name": "Jazz Club 2 - Detroit"
+},
+"d:detroit-michigan": {
+"street": "24363 Grand River Ave",
+"zip": "48219",
+"city": "Detroit",
+"addr_id": "24363 grand river 48219",
+"name": "Ascend Dispensary - Detroit"
+},
+"d:hytek-detroit": {
+"street": "12641 Stout St",
+"zip": "48223",
+"city": "Detroit",
+"addr_id": "12641 stout 48223",
+"name": "Hytek Detroit"
+},
+"d:the-refinery-detroit": {
+"street": "12641 Stout St",
+"zip": "48223",
+"city": "Detroit",
+"addr_id": "12641 stout 48223",
+"name": "The Refinery (Detroit)"
+},
+"d:ZAZA-detroit": {
+"street": "12934 Evergreen Rd",
+"zip": "48223",
+"city": "Detroit",
+"addr_id": "12934 evergreen 48223",
+"name": "ZAZA - Detroit"
+},
+"d:love-cannabis-co": {
+"street": "19705 W Seven Mile Rd",
+"zip": "48219",
+"city": "Detroit",
+"addr_id": "19705 seven mile 48219",
+"name": "LUV Cannabis Co."
+},
+"d:plan-b-wellness-detroit-rec": {
+"street": "20101 Eight Mile W",
+"zip": "48219",
+"city": "Detroit",
+"addr_id": "20101 eight mile 48219",
+"name": "Plan B Wellness (Detroit) REC"
+},
+"d:dreams-canna": {
+"street": "28930 Telegraph Rd",
+"zip": "48034",
+"city": "Southfield",
+"addr_id": "28930 telegraph 48034",
+"name": "Dreams Canna"
+},
+"d:lume-southfield-med": {
+"street": "26760 Lahser Rd",
+"zip": "48033",
+"city": "Southfield",
+"addr_id": "26760 lahser 48033",
+"name": "Lume Cannabis Co. (Southfield)"
+},
+"d:the-house-of-mary-jane": {
+"street": "19154 James Couzens Fwy",
+"zip": "48235",
+"city": "Detroit",
+"addr_id": "19154 james couzens 48235",
+"name": "The House of Mary Jane"
+},
+"d:green-blaze": {
+"street": "14239 Eight Mile W",
+"zip": "48235",
+"city": "Detroit",
+"addr_id": "14239 eight mile 48235",
+"name": "Green Blaze"
+},
+"d:detroit-herbal-center1": {
+"street": "14325 Wyoming Ave",
+"zip": "48238",
+"city": "Detroit",
+"addr_id": "14325 wyoming 48238",
+"name": "High Club Cannabis Detroit"
+},
+"d:casino-cannabis-retail": {
+"street": "10101 Fenkell Ave",
+"zip": "48238",
+"city": "Detroit",
+"addr_id": "10101 fenkell 48238",
+"name": "High Roller Cannabis"
+},
+"d:the-clinic-detroit": {
+"street": "13815 M-102",
+"zip": "48235",
+"city": "Detroit",
+"addr_id": "13815 m 102 48235",
+"name": "The Clinic Detroit"
+},
+"d:dank-garden-detroit": {
+"street": "7741 Lyndon St",
+"zip": "48238",
+"city": "Detroit",
+"addr_id": "7741 lyndon 48238",
+"name": "Dank Garden"
+},
+"d:leaf-and-bud-livernois-rec": {
+"street": " Livernois",
+"zip": "48238",
+"city": "Detroit",
+"addr_id": null,
+"name": "Leaf and Bud - Livernois"
+},
+"d:eleven-cannabis-company": {
+"street": "3120 W Eleven Mile Rd",
+"zip": "48072",
+"city": "Berkley",
+"addr_id": "3120 eleven mile 48072",
+"name": "Eleven Cannabis Company"
+},
+"d:simply-loud": {
+"street": "216 E Milwaukee Ave",
+"zip": "48202",
+"city": "Detroit",
+"addr_id": "216 milwaukee 48202",
+"name": "Simply Loud"
+},
+"d:jars-detroit-west": {
+"street": "7461 M-102",
+"zip": "48221",
+"city": "Detroit",
+"addr_id": "7461 m 102 48221",
+"name": "JARS Cannabis \u2013 West Detroit"
+},
+"d:pleasantrees-detroit": {
+"street": "2238 Holbrook Ave",
+"zip": "48212",
+"city": "Hamtramck",
+"addr_id": "2238 holbrook 48212",
+"name": "Pleasantrees (Hamtramck)"
+},
+"d:puff-canna-co-hamtramck-rec": {
+"street": "11941 Joseph Campau Ave",
+"zip": "48212",
+"city": "Hamtramck",
+"addr_id": "11941 joseph campau 48212",
+"name": "Exclusive Hamtramck"
+},
+"d:weed-mart-new-buffalo": {
+"street": "11815 Joseph Campau Ave",
+"zip": "48212",
+"city": "Hamtramck",
+"addr_id": "11815 joseph campau 48212",
+"name": "Weed Mart - Hamtramck"
+},
+"d:noxx-woodward": {
+"street": "23622 Woodward Ave",
+"zip": "48069",
+"city": "Pleasant Ridge",
+"addr_id": "23622 woodward 48069",
+"name": "NOXX - Woodward"
+},
+"d:green-buddha-ferndale-rec": {
+"street": "1921 Hilton Rd",
+"zip": "48220",
+"city": "Ferndale",
+"addr_id": "1921 hilton 48220",
+"name": "Green Buddha - Ferndale (REC)"
+},
+"d:ferndale-mi": {
+"street": "1300 E 9 Mile Rd",
+"zip": "48220",
+"city": "Ferndale",
+"addr_id": "1300 9 mile 48220",
+"name": "King of Budz - Ferndale"
+},
+"d:natures-remedy-ferndale": {
+"street": "925 E Drayton St",
+"zip": "48220",
+"city": "Ferndale",
+"addr_id": "925 drayton 48220",
+"name": "Nature's Remedy - Ferndale"
+},
+"d:the-hive-at-bdt": {
+"street": "21630 John R Rd",
+"zip": "48030",
+"city": "Hazel Park",
+"addr_id": "21630 john r 48030",
+"name": "The Hive at BDT"
+},
+"d:dispo-hazel-park": {
+"street": "634 W 9 Mile Rd",
+"zip": "48030",
+"city": "Hazel Park",
+"addr_id": "634 9 mile 48030",
+"name": "Dispo Hazel Park"
+},
+"d:ch-pleasant-ridge": {
+"street": "420 E 10 Mile Rd",
+"zip": "48069",
+"city": "Pleasant Ridge",
+"addr_id": "420 10 mile 48069",
+"name": "The Cake House - Pleasant Ridge"
+},
+"d:shango-hazel-park": {
+"street": "22821 S Chrysler Dr",
+"zip": "48030",
+"city": "Hazel Park",
+"addr_id": "22821 chrysler 48030",
+"name": "Gramz - Hazel Park"
+},
+"d:wraps-detroit-rec": {
+"street": "1601 E Grand Blvd",
+"zip": "48211",
+"city": "Detroit",
+"addr_id": "1601 grand 48211",
+"name": "Vive Cannabis Co. REC"
+},
+"d:high-club-royal-oak": {
+"street": "420 E Harrison Ave",
+"zip": "48067",
+"city": "Royal Oak",
+"addr_id": "420 harrison 48067",
+"name": "Royal Treatment"
+},
+"d:jars-hazel-park": {
+"street": "20731 Dequindre Rd",
+"zip": "48030",
+"city": "Hazel Park",
+"addr_id": "20731 dequindre 48030",
+"name": "JARS Cannabis - Hazel Park"
+},
+"d:green-pharm-hazel-park-rec": {
+"street": "812 E 9 Mile Rd",
+"zip": "48030",
+"city": "Hazel Park",
+"addr_id": "812 9 mile 48030",
+"name": "Green Pharm - Hazel Park REC"
+},
+"d:house-of-dank-woodward": {
+"street": "28557 Woodward Ave",
+"zip": "48072",
+"city": "Berkley",
+"addr_id": "28557 woodward 48072",
+"name": "House of Dank Recreational Cannabis - Woodward"
+},
+"d:berkeley-rec": {
+"street": "1949 Twelve Mile Rd",
+"zip": "48072",
+"city": "Berkley",
+"addr_id": "1949 twelve mile 48072",
+"name": "Lume Cannabis Co. (Berkley)"
+},
+"d:house-of-dank-recreational-cannabis-8-mile": {
+"street": "3340 M-102",
+"zip": "48234",
+"city": "Detroit",
+"addr_id": "3340 m 102 48234",
+"name": "House of Dank Recreational Cannabis - 8 Mile"
+},
+"d:clarity": {
+"street": "24517 John R Rd",
+"zip": "48030",
+"city": "Hazel Park",
+"addr_id": "24517 john r 48030",
+"name": "Clarity"
+},
+"d:rush-cannabis": {
+"street": "24733 John R Rd",
+"zip": "48030",
+"city": "Hazel Park",
+"addr_id": "24733 john r 48030",
+"name": "Rush Cannabis - Hazel Park"
+},
+"d:ds-nugs": {
+"street": " Van Dyke St",
+"zip": "",
+"city": "Detroit",
+"addr_id": null,
+"name": "D's Nugs"
+},
+"d:pure-warren-rec": {
+"street": "25018 Dequindre Rd",
+"zip": "48091",
+"city": "Warren",
+"addr_id": "25018 dequindre 48091",
+"name": "Pure - Warren REC"
+},
+"d:fly-shifter-rec-cannabis-detroit": {
+"street": "6220 8 Mile Rd",
+"zip": "48234",
+"city": "Detroit",
+"addr_id": "6220 8 mile 48234",
+"name": "Fly Shifter Recreational Cannabis - East Detroit"
+},
+"d:detroit-dispensary-menu": {
+"street": "6240 E Eight Mile Rd",
+"zip": "48234",
+"city": "Detroit",
+"addr_id": "6240 eight mile 48234",
+"name": "Backpack Boyz - Detroit"
+},
+"d:detroit-mi": {
+"street": "10457 Gratiot Ave",
+"zip": "48213",
+"city": "Detroit",
+"addr_id": "10457 gratiot 48213",
+"name": "King of Budz - Detroit"
+},
+"d:jars-madison-heights": {
+"street": "1035 12 Mile Rd",
+"zip": "48071",
+"city": "Madison Heights",
+"addr_id": "1035 12 mile 48071",
+"name": "JARS Cannabis - Madison Heights"
+},
+"d:gramz-cannabis-detroit": {
+"street": "6650 E Eight Mile Rd",
+"zip": "48234",
+"city": "Detroit",
+"addr_id": "6650 eight mile 48234",
+"name": "Gramz Cannabis - Detroit"
+},
+"d:cd-ventures-2-llc": {
+"street": "26548 Dequindre Rd",
+"zip": "48091",
+"city": "Warren",
+"addr_id": "26548 dequindre 48091",
+"name": "Zippy Cannabis"
+},
+"d:liberty-madison-heights": {
+"street": "29600 Stephenson Hwy",
+"zip": "48071",
+"city": "Madison Heights",
+"addr_id": "29600 stephenson 48071",
+"name": "Liberty (Madison Heights REC)"
+},
+"d:hyde-cannabis-co": {
+"street": "8052 E 8 Mile Rd",
+"zip": "48234",
+"city": "Detroit",
+"addr_id": "8052 8 mile 48234",
+"name": "Hyde Cannabis Co."
+},
+"d:house-of-dank-gratiot": {
+"street": "11999 Gratiot Ave",
+"zip": "48213",
+"city": "Detroit",
+"addr_id": "11999 gratiot 48213",
+"name": "House of Dank Recreational Cannabis - Gratiot"
+},
+"d:gatsby-cannabis-royal-oak": {
+"street": "5130 Meijer Dr",
+"zip": "48073",
+"city": "Royal Oak",
+"addr_id": "5130 meijer 48073",
+"name": "Gatsby Cannabis - Royal Oak"
+},
+"d:puff-cannabis-co-madison-heights-rec": {
+"street": "2 Ajax Dr",
+"zip": "48071",
+"city": "Madison Heights",
+"addr_id": "2 ajax 48071",
+"name": "PUFF Madison Heights"
+},
+"d:burn-cannabis-warren": {
+"street": "24649 Mound Rd",
+"zip": "48091",
+"city": "Warren",
+"addr_id": "24649 mound 48091",
+"name": "Burn Cannabis Warren"
+},
+"d:dacut-detroit": {
+"street": "12668 Gratiot Ave",
+"zip": "48205",
+"city": "Detroit",
+"addr_id": "12668 gratiot 48205",
+"name": "DACUT - Detroit"
+},
+"d:nirvana-center-center-line": {
+"street": "24280 Sherwood Ave",
+"zip": "48015",
+"city": "Center Line",
+"addr_id": "24280 sherwood 48015",
+"name": "Nirvana Cannabis - Center Line"
+},
+"d:mood": {
+"street": "24320 Sherwood Ave",
+"zip": "48015",
+"city": "Center Line",
+"addr_id": "24320 sherwood 48015",
+"name": "Mood (Center Line)"
+},
+"d:center-line-sherwood": {
+"street": "24837 Sherwood Ave",
+"zip": "48015",
+"city": "Center Line",
+"addr_id": "24837 sherwood 48015",
+"name": "Joyology - Center Line - Sherwood"
+},
+"d:district-3-detroit": {
+"street": "11400 E 8 Mile Rd",
+"zip": "48205",
+"city": "Detroit",
+"addr_id": "11400 8 mile 48205",
+"name": "JARS Cannabis \u2013 East Detroit"
+},
+"d:test-dispo-engineering": {
+"street": "984 Abbey St",
+"zip": "48009",
+"city": "Birmingham",
+"addr_id": "984 abbey 48009",
+"name": "Engineering Sandbox - Ostrowski's Oasis"
+},
+"d:house-of-zen": {
+"street": "14501 Mack Ave",
+"zip": "48215",
+"city": "Detroit",
+"addr_id": "14501 mack 48215",
+"name": "House Of Zen"
+},
+"d:puff-centerline": {
+"street": "26530 Liberal St",
+"zip": "48015",
+"city": "Center Line",
+"addr_id": "26530 liberal 48015",
+"name": "PUFF Center Line"
+},
+"d:the-grove-center-line": {
+"street": "26352 Lawrence Ave",
+"zip": "48015",
+"city": "Center Line",
+"addr_id": "26352 lawrence 48015",
+"name": "The Grove (Center Line)"
+},
+"d:jars-centerline1": {
+"street": "26700 Liberal St",
+"zip": "48015",
+"city": "Center Line",
+"addr_id": "26700 liberal 48015",
+"name": "JARS Cannabis \u2013 Center Line"
+},
+"d:house-of-dank-centerline": {
+"street": "26829 Lawrence Ave",
+"zip": "48015",
+"city": "Center Line",
+"addr_id": "26829 lawrence 48015",
+"name": "House of Dank Recreational Cannabis - Center Line"
+},
+"d:the-chronic-warren": {
+"street": "23751 Hoover Rd",
+"zip": "48089",
+"city": "Warren",
+"addr_id": "23751 hoover 48089",
+"name": "The Chronic - Warren"
+},
+"d:420-Dank-Detroit": {
+"street": "13510 M-102",
+"zip": "48205",
+"city": "Detroit",
+"addr_id": "13510 m 102 48205",
+"name": "420 Dank Detroit"
+},
+"d:muha-meds-harper-ave": {
+"street": "16829 Harper Ave",
+"zip": "48224",
+"city": "Detroit",
+"addr_id": "16829 harper 48224",
+"name": "Muha Meds - Harper Ave"
+},
+"d:essense-kelly-rd": {
+"street": "19616 Kelly Rd",
+"zip": "48225",
+"city": "Harper Woods",
+"addr_id": "19616 kelly 48225",
+"name": "Essence HW - Retail"
+},
+"d:moses-roses-east-pointe": {
+"street": "17375 E Eight Mile Rd",
+"zip": "48021",
+"city": "Eastpointe",
+"addr_id": "17375 eight mile 48021",
+"name": "Moses Roses - East Pointe"
+},
+"d:GazzzCannabis": {
+"street": "27935 Groesbeck Hwy",
+"zip": "48066",
+"city": "Roseville",
+"addr_id": "27935 groesbeck 48066",
+"name": "Gazzz Cannabis Co."
+},
+"d:the-chronic-harper-woods": {
+"street": "20760 Harper Ave",
+"zip": "48225",
+"city": "Harper Woods",
+"addr_id": "20760 harper 48225",
+"name": "The Chronic - Harper Woods"
+},
+"d:mint-cannabis-roseville": {
+"street": "28970 Hayes Rd",
+"zip": "48066",
+"city": "Roseville",
+"addr_id": "28970 hayes 48066",
+"name": "The Mint - Roseville"
+},
+"d:king-of-budz-roseville": {
+"street": "29999 Groesbeck Hwy",
+"zip": "48066",
+"city": "Roseville",
+"addr_id": "29999 groesbeck 48066",
+"name": "King of Budz - Roseville"
+},
+"d:burn-cannabis-roseville": {
+"street": "30200 Groesbeck Hwy",
+"zip": "48066",
+"city": "Roseville",
+"addr_id": "30200 groesbeck 48066",
+"name": "Burn Cannabis Roseville"
+},
+"d:liv-pontiac-rec": {
+"street": " ",
+"zip": "",
+"city": "Pontiac",
+"addr_id": null,
+"name": "LIV Pontiac REC"
+},
+"d:kulture-81": {
+"street": "81 N Saginaw St",
+"zip": "48342",
+"city": "Pontiac",
+"addr_id": "81 saginaw 48342",
+"name": "Kulture 81"
+},
+"d:exotics-of-pontiac": {
+"street": "772 Cesar E Chavez Ave",
+"zip": "48340",
+"city": "Pontiac",
+"addr_id": "772 cesar chavez 48340",
+"name": "Exotics of Pontiac"
+},
+"d:mt-clemens": {
+"street": "195 Malow St",
+"zip": "48043",
+"city": "Mt Clemens",
+"addr_id": "195 malow 48043",
+"name": "Mt. Clemens (Malow Street)"
+},
+"d:jars-mount-clemens": {
+"street": "101 N Groesbeck Hwy",
+"zip": "48043",
+"city": "Mt Clemens",
+"addr_id": "101 groesbeck 48043",
+"name": "JARS Cannabis \u2013 Mt Clemens"
+},
+"d:bank-of-buds": {
+"street": "24703 N River Rd",
+"zip": "48043",
+"city": "Mt Clemens",
+"addr_id": "24703 river 48043",
+"name": "Bank of Buds"
+},
+"d:joyology-of-mt-clemens": {
+"street": "85 Mary St",
+"zip": "48043",
+"city": "Mt Clemens",
+"addr_id": "85 mary 48043",
+"name": "Xhale Cannabis Co."
+},
+"d:the-bloomery-mtclemens": {
+"street": "142 Northbound Gratiot Ave",
+"zip": "48043",
+"city": "Mt Clemens",
+"addr_id": "142 northbound gratiot 48043",
+"name": "The Bloomery \u2013 Mt.Clemens"
+},
+"d:cloud-cannabis-utica": {
+"street": "44115 Van Dyke Ave",
+"zip": "48317",
+"city": "Utica",
+"addr_id": "44115 van dyke 48317",
+"name": "Cloud Cannabis (Utica)"
+},
+"d:puff-cannabis-utica": {
+"street": "44825 Van Dyke Ave",
+"zip": "48317",
+"city": "Utica",
+"addr_id": "44825 van dyke 48317",
+"name": "Puff Canna Co. (Utica)"
+},
+"d:jars-utica": {
+"street": "45221 Utica Park Blvd",
+"zip": "48315",
+"city": "Utica",
+"addr_id": "45221 utica park 48315",
+"name": "JARS Cannabis - Utica"
+},
+"d:bowdega-cannabis-store": {
+"street": "45411 Park Ave",
+"zip": "48315",
+"city": "Utica",
+"addr_id": "45411 park 48315",
+"name": "Bowdega Cannabis Store - Utica"
+},
+"d:jars-wayland-rec": {
+"street": "142 S Main St",
+"zip": "49348",
+"city": "Wayland",
+"addr_id": "142 main 49348",
+"name": "JARS Cannabis - Wayland"
+},
+"d:the-botanical-co-middleville-rec": {
+"street": "640 Arlington Ct",
+"zip": "49333",
+"city": "Middleville",
+"addr_id": "640 arlington 49333",
+"name": "The Botanical Co. - Middleville - REC"
+},
+"d:lume-grand-rapids": {
+"street": "4162 Eastern Ave SE",
+"zip": "49508",
+"city": "Grand Rapids",
+"addr_id": "4162 eastern 49508",
+"name": "Lume Cannabis Co. (Grand Rapids)"
+},
+"d:mi-grand-rapids-44th-st-hp": {
+"street": "2321 44th St SE",
+"zip": "49508",
+"city": "Grand Rapids",
+"addr_id": "2321 44th 49508",
+"name": "High Profile - Grand Rapids - 44th St"
+},
+"d:jars-grand-rapids-alpine": {
+"street": "925 40th St SE",
+"zip": "49508",
+"city": "Grand Rapids",
+"addr_id": "925 40th 49508",
+"name": "JARS Cannabis - Grand Rapids 40th St"
+},
+"d:grand-rapids": {
+"street": "928 28th St SE",
+"zip": "49508",
+"city": "Grand Rapids",
+"addr_id": "928 28th 49508",
+"name": "Cloud Cannabis - (GR 28th St.)"
+},
+"d:exclusive-grand-rapids": {
+"street": "2350 29th St SE",
+"zip": "49508",
+"city": "Wyoming",
+"addr_id": "2350 29th 49508",
+"name": "Exclusive Grand Rapids"
+},
+"d:olswell-cannabis-co-grand-rapids": {
+"street": "1940 28th St SE",
+"zip": "49508",
+"city": "Grand Rapids",
+"addr_id": "1940 28th 49508",
+"name": "Olswell Cannabis Co. (Grand Rapids)"
+},
+"d:noxx-28th-st": {
+"street": "2440 28th St SE",
+"zip": "49512",
+"city": "Grand Rapids",
+"addr_id": "2440 28th 49512",
+"name": "NOXX - 28th St."
+},
+"d:grand-rapids-28th-street-michigan": {
+"street": "2741 28th St SE",
+"zip": "49546",
+"city": "Grand Rapids",
+"addr_id": "2741 28th 49546",
+"name": "Ascend Dispensary - Grand Rapids - 28th Street"
+},
+"d:house-of-dank-grand-rapids": {
+"street": "3510 E Mall Dr SE",
+"zip": "49546",
+"city": "Grand Rapids",
+"addr_id": "3510 mall 49546",
+"name": "House of Dank Recreational Cannabis - Grand Rapids"
+},
+"d:levels-cannabis-grand-rapids": {
+"street": "1628 Division Ave S",
+"zip": "49507",
+"city": "Grand Rapids",
+"addr_id": "1628 division 49507",
+"name": "SKUNKZ Cannabis"
+},
+"d:grand-rapids-century-avenue-michigan": {
+"street": "503 Century Ave SW",
+"zip": "49503",
+"city": "Grand Rapids",
+"addr_id": "503 century 49503",
+"name": "Ascend Dispensary - Grand Rapids - Century Ave."
+},
+"d:exclusive-lowell": {
+"street": "2384 W Main St",
+"zip": "49331",
+"city": "Lowell",
+"addr_id": "2384 main 49331",
+"name": "Exclusive Lowell"
+},
+"d:nirvana-center-lowell": {
+"street": "1250 W Main St",
+"zip": "49331",
+"city": "Lowell",
+"addr_id": "1250 main 49331",
+"name": "Nirvana Cannabis - Lowell"
+},
+"d:premier-botanics": {
+"street": "1450 W Main St",
+"zip": "49331",
+"city": "Lowell",
+"addr_id": "1450 main 49331",
+"name": "Premier Botanics"
+},
+"d:lume-cannabis-co-lowell": {
+"street": "1425 W Main St",
+"zip": "49331",
+"city": "Lowell",
+"addr_id": "1425 main 49331",
+"name": "Lume Cannabis Co. (Lowell)"
+},
+"d:fortuo-lansing": {
+"street": "4924 S Martin Luther King Jr Blvd",
+"zip": "48910",
+"city": "Lansing",
+"addr_id": "4924 martin luther 48910",
+"name": "Fortuo - Lansing"
+},
+"d:mango-cannabis-lansing-mi": {
+"street": "5620 S Cedar St",
+"zip": "48911",
+"city": "Lansing",
+"addr_id": "5620 cedar 48911",
+"name": "Mango Cannabis Lansing"
+},
+"d:jars-lansing": {
+"street": "6450 S Cedar St",
+"zip": "48911",
+"city": "Lansing",
+"addr_id": "6450 cedar 48911",
+"name": "JARS Cannabis \u2013 Lansing"
+},
+"d:bazonzoes-south-lansing": {
+"street": "920 American Rd",
+"zip": "48911",
+"city": "Lansing",
+"addr_id": "920 american 48911",
+"name": "Bazonzoes - South Lansing"
+},
+"d:ch-lansing": {
+"street": "5031 S Cedar St",
+"zip": "48910",
+"city": "Lansing",
+"addr_id": "5031 cedar 48910",
+"name": "The Cake House - Lansing"
+},
+"d:pure-options-lansing-south": {
+"street": "5815 S Pennsylvania Ave",
+"zip": "48911",
+"city": "Lansing",
+"addr_id": "5815 pennsylvania 48911",
+"name": "Pure Options - Lansing South | 101"
+},
+"d:homegrown-cannabis-company": {
+"street": "5025 S Pennsylvania Ave",
+"zip": "48910",
+"city": "Lansing",
+"addr_id": "5025 pennsylvania 48910",
+"name": "Homegrown - Lansing"
+},
+"d:herbana-lansing": {
+"street": "2001 W Saginaw St",
+"zip": "48915",
+"city": "Lansing",
+"addr_id": "2001 saginaw 48915",
+"name": "Herbana (Lansing)"
+},
+"d:bazonzoes-provisioning-center": {
+"street": "2101 W Willow St",
+"zip": "48917",
+"city": "Lansing",
+"addr_id": "2101 willow 48917",
+"name": "Bazonzoes Provisioning Center"
+},
+"d:the-botanical-co-lansing-rec": {
+"street": "3535 Capital City Blvd",
+"zip": "48906",
+"city": "Lansing",
+"addr_id": "3535 capital city 48906",
+"name": "The Botanical Co. - Lansing - REC"
+},
+"d:pure-options-express-lansing-south": {
+"street": "3010 Dunckel Rd",
+"zip": "48910",
+"city": "Lansing",
+"addr_id": "3010 dunckel 48910",
+"name": "Pure Options Express \u2013 Dunckel | 107"
+},
+"d:first-class-lansing": {
+"street": "2515 N Grand River Ave",
+"zip": "48906",
+"city": "Lansing",
+"addr_id": "2515 grand river 48906",
+"name": "First Class - Lansing"
+},
+"d:Pure-Options-Lansing-Midtown": {
+"street": "500 E Oakland Ave",
+"zip": "48906",
+"city": "Lansing",
+"addr_id": "500 oakland 48906",
+"name": "Pure Options - Lansing Midtown | 103"
+},
+"d:house-of-dank-lansing": {
+"street": "2905 N East St",
+"zip": "48906",
+"city": "Lansing",
+"addr_id": null,
+"name": "House of Dank Recreational Cannabis - Lansing"
+},
+"d:cannaisseur-rec": {
+"street": "3200 N East St",
+"zip": "48906",
+"city": "Lansing",
+"addr_id": null,
+"name": "Cannaisseur REC"
+},
+"d:pure-options-frandor": {
+"street": "125 N Clippert St",
+"zip": "48912",
+"city": "Lansing",
+"addr_id": "125 clippert 48912",
+"name": "Pure Options - East Lansing | 100"
+},
+"d:jars-okemo": {
+"street": "3520 Okemos Rd",
+"zip": "48864",
+"city": "Meridian Charter Township",
+"addr_id": "3520 okemos 48864",
+"name": "JARS Cannabis - Okemos"
+},
+"d:pleasantrees": {
+"street": "1950 Merritt Rd",
+"zip": "48823",
+"city": "East Lansing",
+"addr_id": "1950 merritt 48823",
+"name": "Pleasantrees (East Lansing)"
+},
+"d:high-society-llc-east-lansing": {
+"street": "2040 Merritt Rd",
+"zip": "48823",
+"city": "East Lansing",
+"addr_id": "2040 merritt 48823",
+"name": "High Society (East Lansing)"
+},
+"d:herbana-haslett": {
+"street": "2119 Haslett Rd",
+"zip": "48840",
+"city": "Meridian Charter Township",
+"addr_id": "2119 haslett 48840",
+"name": "Herbana (Haslett)"
+},
+"d:flora1": {
+"street": "7733 E Saginaw St",
+"zip": "48823",
+"city": "East Lansing",
+"addr_id": "7733 saginaw 48823",
+"name": "Flora Cannabis"
+},
+"d:local-roots-cannabis": {
+"street": "120 W Grand River Rd",
+"zip": "48848",
+"city": "Laingsburg",
+"addr_id": "120 grand river 48848",
+"name": "Local Roots Cannabis - Laingsburg"
+},
+"d:local-roots-perry": {
+"street": "685 N Main St",
+"zip": "48872",
+"city": "Perry",
+"addr_id": "685 main 48872",
+"name": "Local Roots Cannabis - Perry"
+},
+"d:timber-cannabis-co-holly": {
+"street": "502 N Saginaw St",
+"zip": "48442",
+"city": "Holly",
+"addr_id": "502 saginaw 48442",
+"name": "Timber Cannabis Co. - Holly"
+},
+"d:holly-rec": {
+"street": "3518 Grange Hall Rd",
+"zip": "48442",
+"city": "Holly",
+"addr_id": "3518 grange hall 48442",
+"name": "Lume Cannabis Co. (Holly)"
+},
+"d:planet-59-waterford-mi": {
+"street": "4641 Highland Rd",
+"zip": "48328",
+"city": "Waterford Twp",
+"addr_id": "4641 highland 48328",
+"name": "Planet 59 - Waterford MI"
+},
+"d:moses-roses-waterford-med": {
+"street": "5806 Dixie Hwy",
+"zip": "48329",
+"city": "Waterford Twp",
+"addr_id": "5806 dixie 48329",
+"name": "Moses Roses - Waterford"
+},
+"d:levels-cannabis-waterford-rec": {
+"street": "2060 Dixie Hwy",
+"zip": "48328",
+"city": "Waterford Twp",
+"addr_id": "2060 dixie 48328",
+"name": "Levels \u2013 Waterford"
+},
+"d:grams-club-rec": {
+"street": "4898 Bald Mountain Rd",
+"zip": "48326",
+"city": "Auburn Hills",
+"addr_id": "4898 bald mountain 48326",
+"name": "Joyology Orion"
+},
+"d:jars-oxford-rec": {
+"street": "1225 S Lapeer Rd",
+"zip": "48371",
+"city": "Oxford",
+"addr_id": "1225 lapeer 48371",
+"name": "JARS Cannabis \u2013 Oxford"
+},
+"d:lume-cannabis-co-oxford": {
+"street": "595 S Glaspie St",
+"zip": "48371",
+"city": "Oxford",
+"addr_id": "595 glaspie 48371",
+"name": "Lume Cannabis Co. (Oxford)"
+},
+"d:rush-oxford": {
+"street": "20 Church St",
+"zip": "48371",
+"city": "Oxford",
+"addr_id": "20 church 48371",
+"name": "Rush Cannabis - Oxford"
+},
+"d:pure-oxford-rec": {
+"street": "650 S Glaspie St",
+"zip": "48371",
+"city": "Oxford",
+"addr_id": "650 glaspie 48371",
+"name": "Pure - Oxford REC"
+},
+"d:the-gardenz": {
+"street": "592 E Lakeville Rd",
+"zip": "48371",
+"city": "Oxford",
+"addr_id": "592 lakeville 48371",
+"name": "The Gardenz"
+},
+"d:dispo-romeo": {
+"street": "100 Shafer Dr",
+"zip": "48065",
+"city": "Romeo",
+"addr_id": "100 shafer 48065",
+"name": "Dispo Romeo"
+},
+"d:michigan-aspire-iv-llc-dba-gramz-cannabis-romeo": {
+"street": "100 McLean",
+"zip": "48065",
+"city": "Romeo",
+"addr_id": "100 mclean 48065",
+"name": "Gramz Cannabis - Romeo"
+},
+"d:zips-dispo": {
+"street": "49755 Leona Dr",
+"zip": "48051",
+"city": "New Baltimore",
+"addr_id": "49755 leona 48051",
+"name": "High Q Cannabis"
+},
+"d:jars-chesterfield": {
+"street": "51679 Gratiot Ave",
+"zip": "48051",
+"city": "New Baltimore",
+"addr_id": "51679 gratiot 48051",
+"name": "JARS Cannabis - Chesterfield/New Baltimore"
+},
+"d:pure-chesterfield-new-baltimore-rec": {
+"street": "51543 Industrial Dr",
+"zip": "48047",
+"city": "New Baltimore",
+"addr_id": "51543 industrial 48047",
+"name": "Pure - Chesterfield/New Baltimore"
+},
+"d:mindright": {
+"street": "51525 Industrial Dr",
+"zip": "48047",
+"city": "New Baltimore",
+"addr_id": "51525 industrial 48047",
+"name": "Mindright"
+},
+"d:cloud-cannabis-new-baltimore": {
+"street": "35269 Cricklewood Blvd",
+"zip": "48047",
+"city": "New Baltimore",
+"addr_id": "35269 cricklewood 48047",
+"name": "Cloud Cannabis (New Baltimore)"
+},
+"d:high-society-llc-lenox": {
+"street": "60695 Gratiot Ave",
+"zip": "48048",
+"city": "New Haven",
+"addr_id": "60695 gratiot 48048",
+"name": "High Society (Lenox)"
+},
+"d:mystic-cannabis-memphis": {
+"street": "35005 Bordman Rd",
+"zip": "48041",
+"city": "Memphis",
+"addr_id": "35005 bordman 48041",
+"name": "Mystic Cannabis - Memphis"
+},
+"d:31-cannabis-grand-haven": {
+"street": "1125 S Beacon Blvd",
+"zip": "49417",
+"city": "Grand Haven",
+"addr_id": "1125 beacon 49417",
+"name": "31 Cannabis - Grand Haven"
+},
+"d:supergood-grand-haven": {
+"street": " ",
+"zip": "",
+"city": "Grand Haven",
+"addr_id": null,
+"name": "Supergood Grand Haven"
+},
+"d:levels-cannabis-grand-haven": {
+"street": "1021 Jackson St",
+"zip": "49417",
+"city": "Grand Haven",
+"addr_id": "1021 jackson 49417",
+"name": "Levels \u2013 Grand Haven"
+},
+"d:the-reef-powered-by-highway-dispo-muskegon": {
+"street": "525 W Norton Ave",
+"zip": "49444",
+"city": "Muskegon Heights",
+"addr_id": "525 norton 49444",
+"name": "The Reef Powered By Highway Dispo - Muskegon"
+},
+"d:the-grassy-knoll": {
+"street": "2125 Lemuel St",
+"zip": "49444",
+"city": "Muskegon Heights",
+"addr_id": "2125 lemuel 49444",
+"name": "The Grassy Knoll"
+},
+"d:the-chronic-muskegon": {
+"street": "580 W Hackley Ave",
+"zip": "49444",
+"city": "Muskegon",
+"addr_id": "580 hackley 49444",
+"name": "The Chronic - Muskegon"
+},
+"d:park-place-provisionary": {
+"street": "1922 Park St",
+"zip": "49441",
+"city": "Muskegon",
+"addr_id": "1922 park 49441",
+"name": "New Standard (Park Place)"
+},
+"d:31-cannabis-muskegon": {
+"street": "1922 Park St",
+"zip": "49441",
+"city": "Muskegon",
+"addr_id": "1922 park 49441",
+"name": "31 Cannabis - Park Place"
+},
+"d:timber-cannabis-co": {
+"street": "313 W Laketon Ave",
+"zip": "49441",
+"city": "Muskegon",
+"addr_id": "313 laketon 49441",
+"name": "Timber Cannabis Co."
+},
+"d:the-trap-cannabis-co": {
+"street": "1817 Commerce St",
+"zip": "49441",
+"city": "Muskegon",
+"addr_id": "1817 commerce 49441",
+"name": "The Trap Cannabis Co."
+},
+"d:jars-muskegon1": {
+"street": "1801 Peck St",
+"zip": "49441",
+"city": "Muskegon",
+"addr_id": "1801 peck 49441",
+"name": "JARS Cannabis \u2013 Muskegon"
+},
+"d:mi-muskegon-hp": {
+"street": "1265 E Laketon Ave",
+"zip": "49442",
+"city": "Muskegon",
+"addr_id": "1265 laketon 49442",
+"name": "High Profile - Muskegon"
+},
+"d:nobo-muskegon": {
+"street": "1401 E Apple Ave",
+"zip": "49442",
+"city": "Muskegon",
+"addr_id": "1401 apple 49442",
+"name": "NOBO - Muskegon"
+},
+"d:seed2soul-muskegon": {
+"street": "3737 E Apple Ave",
+"zip": "49442",
+"city": "Muskegon Charter Township",
+"addr_id": "3737 apple 49442",
+"name": "Envy Canna Co. Muskegon"
+},
+"d:fields": {
+"street": "420 Harvey St",
+"zip": "49442",
+"city": "Muskegon",
+"addr_id": "420 harvey 49442",
+"name": "Fields Dispensary"
+},
+"d:exclusive-muskegon": {
+"street": "4515 E Apple Ave",
+"zip": "49442",
+"city": "Muskegon",
+"addr_id": "4515 apple 49442",
+"name": "Exclusive Muskegon"
+},
+"d:mi-grand-rapids-leonard-st-hp": {
+"street": "1148 Leonard St NW",
+"zip": "49504",
+"city": "Grand Rapids",
+"addr_id": "1148 leonard 49504",
+"name": "High Profile - Grand Rapids - Leonard St"
+},
+"d:cloud-cannabis-co-grand-rapids-fulton": {
+"street": "621 Fulton St W",
+"zip": "49504",
+"city": "Grand Rapids",
+"addr_id": "621 fulton 49504",
+"name": "Cloud Cannabis - (GR Fulton St.)"
+},
+"d:jars-grand-rapids": {
+"street": "1815 Alpine Ave NW",
+"zip": "49504",
+"city": "Grand Rapids",
+"addr_id": "1815 alpine 49504",
+"name": "JARS Cannabis \u2013 Grand Rapids Alpine"
+},
+"d:timber-cannabis-co-grand-rapids-ann-st": {
+"street": "655 Ann St NW",
+"zip": "49504",
+"city": "Grand Rapids",
+"addr_id": "655 ann 49504",
+"name": "Timber Cannabis Co. - Grand Rapids Ann St"
+},
+"d:grand-rapids-scribner-avenue-michigan": {
+"street": "1336 Scribner Ave NW",
+"zip": "49504",
+"city": "Grand Rapids",
+"addr_id": "1336 scribner 49504",
+"name": "Ascend Dispensary - Grand Rapids - Scribner Ave."
+},
+"d:cookies-ann-st": {
+"street": "330 Ann St NW",
+"zip": "49504",
+"city": "Grand Rapids",
+"addr_id": "330 ann 49504",
+"name": "Cookies - Ann St"
+},
+"d:noxx-plainfield-ave": {
+"street": "1234 Plainfield Ave NE",
+"zip": "49505",
+"city": "Grand Rapids",
+"addr_id": "1234 plainfield 49505",
+"name": "NOXX - Plainfield Ave."
+},
+"d:lume-cannabis-co-grand-rapids-beltline": {
+"street": "3075 Peregrine Dr NE",
+"zip": "49505",
+"city": "Grand Rapids",
+"addr_id": "3075 peregrine 49505",
+"name": "Lume Cannabis Co. (Grand Rapids Beltline)"
+},
+"d:plushco-rec": {
+"street": "1005 S Maple Island Rd",
+"zip": "49442",
+"city": "Muskegon",
+"addr_id": "1005 maple island 49442",
+"name": "PlushCo (Rec)"
+},
+"d:lume-cannabis-co-cedar-springs": {
+"street": "16 N Main St NE",
+"zip": "49319",
+"city": "Cedar Springs",
+"addr_id": "16 main 49319",
+"name": "Lume Cannabis Co. (Cedar Springs)"
+},
+"d:cedar-springs": {
+"street": "206 N Main St NE",
+"zip": "49319",
+"city": "Cedar Springs",
+"addr_id": "206 main 49319",
+"name": "Cloud Cannabis (Cedar Springs)"
+},
+"d:hog-cannabis-co-provisioning": {
+"street": "1331 W State St",
+"zip": "48809",
+"city": "Belding",
+"addr_id": "1331 state 48809",
+"name": "HOG Cannabis Co Provisioning"
+},
+"d:ssn-ionia-llc-dba-blazed-cannabis": {
+"street": " ",
+"zip": "48846",
+"city": "Ionia",
+"addr_id": null,
+"name": "Blazed Cannabis - Ionia"
+},
+"d:arcanna": {
+"street": "29 Beardsley Rd",
+"zip": "48846",
+"city": "Ionia",
+"addr_id": "29 beardsley 48846",
+"name": "ARCANNA"
+},
+"d:lume-cannabis-co-owasso": {
+"street": "116 N Washington St",
+"zip": "48867",
+"city": "Owosso",
+"addr_id": "116 washington 48867",
+"name": "Lume Cannabis Co. (Owosso)"
+},
+"d:house-of-fire": {
+"street": "117 E Main St",
+"zip": "48867",
+"city": "Owosso",
+"addr_id": "117 main 48867",
+"name": "Homegrown - Owosso"
+},
+"d:jars-owosso": {
+"street": "200 E Main St",
+"zip": "48867",
+"city": "Owosso",
+"addr_id": "200 main 48867",
+"name": "JARS Cannabis \u2013 Owosso"
+},
+"d:smilez-corunna": {
+"street": "2150 E Main St",
+"zip": "48867",
+"city": "Owosso",
+"addr_id": "2150 main 48867",
+"name": "Corunna-Smilez"
+},
+"d:corunna": {
+"street": "2550 E M 21",
+"zip": "48817",
+"city": "Corunna",
+"addr_id": "2550 m 21 48817",
+"name": "Star Budz - Corunna"
+},
+"d:smooch-cannabis": {
+"street": "221 S Main St",
+"zip": "48649",
+"city": "Oakley",
+"addr_id": "221 main 48649",
+"name": "Smooch Cannabis"
+},
+"d:moses-roses-chesaning-rec": {
+"street": "101 N Front St",
+"zip": "48616",
+"city": "Chesaning",
+"addr_id": "101 front 48616",
+"name": "Moses Roses - Chesaning REC"
+},
+"d:lightn-up-flushing-rec": {
+"street": "6403 Pierson Rd",
+"zip": "48433",
+"city": "Flushing",
+"addr_id": "6403 pierson 48433",
+"name": "Light'N Up - Flushing (REC)"
+},
+"d:premier-cannabis-flushing-rec": {
+"street": "6045 Pierson Rd",
+"zip": "48433",
+"city": "Flushing",
+"addr_id": "6045 pierson 48433",
+"name": "Premier Cannabis - Flushing (REC)"
+},
+"d:flower-gallery": {
+"street": "4510 W Pierson Rd",
+"zip": "48504",
+"city": "Flint",
+"addr_id": "4510 pierson 48504",
+"name": "Lindzys North- Pierson Rd"
+},
+"d:jars-mt-morris": {
+"street": "4326 W Pierson Rd",
+"zip": "48504",
+"city": "Flint",
+"addr_id": "4326 pierson 48504",
+"name": "JARS Cannabis \u2013 Mt Morris"
+},
+"d:flint-town-cannabis": {
+"street": "3401 Corunna Rd",
+"zip": "48503",
+"city": "Flint",
+"addr_id": "3401 corunna 48503",
+"name": "Flint Town Cannabis."
+},
+"d:urb-mt-morris": {
+"street": "4128 Pierson Rd",
+"zip": "48504",
+"city": "Flint",
+"addr_id": "4128 pierson 48504",
+"name": "URB Cannabis Flint - Mt Morris"
+},
+"d:Lindzys": {
+"street": "1960 W Hemphill Rd",
+"zip": "48507",
+"city": "Flint",
+"addr_id": "1960 hemphill 48507",
+"name": "Lindzys - Flint"
+},
+"d:sfp-cannabis-flint-rec": {
+"street": "4841 Fenton Rd",
+"zip": "48529",
+"city": "Burton",
+"addr_id": "4841 fenton 48529",
+"name": "SFP Cannabis - Flint REC"
+},
+"d:cannabis-king": {
+"street": "3309 Associates Dr",
+"zip": "48529",
+"city": "Burton",
+"addr_id": "3309 associates 48529",
+"name": "Cannabis King"
+},
+"d:dort-hwy-dispo": {
+"street": "2512 E Bristol Rd",
+"zip": "48529",
+"city": "Burton",
+"addr_id": "2512 bristol 48529",
+"name": "Dort Hwy Dispo"
+},
+"d:lightsky-farms-burton-rec": {
+"street": "3055 E Bristol Rd",
+"zip": "48529",
+"city": "Burton",
+"addr_id": "3055 bristol 48529",
+"name": "LightSky Farms - Burton REC"
+},
+"d:the-chronic-flint": {
+"street": "1101 Robert T Longway Blvd",
+"zip": "48503",
+"city": "Flint",
+"addr_id": "1101 robert t 48503",
+"name": "The Chronic - Flint"
+},
+"d:dacut-flint": {
+"street": "2478 S Dort Hwy",
+"zip": "48507",
+"city": "Flint",
+"addr_id": "2478 dort 48507",
+"name": "DACUT  - Flint"
+},
+"d:smok-flint-michigan": {
+"street": "2101 S Dort Hwy",
+"zip": "48507",
+"city": "Flint",
+"addr_id": "2101 dort 48507",
+"name": "Smok"
+},
+"d:burton": {
+"street": "3491 E Bristol Rd",
+"zip": "48529",
+"city": "Burton",
+"addr_id": "3491 bristol 48529",
+"name": "Star Budz - Burton"
+},
+"d:planet-420rec": {
+"street": "1901 S Dort Hwy",
+"zip": "48503",
+"city": "Flint",
+"addr_id": "1901 dort 48503",
+"name": "Planet 420(REC)"
+},
+"d:star-budz-provisioning-center-flint": {
+"street": "400 S Dort Hwy",
+"zip": "48503",
+"city": "Flint",
+"addr_id": "400 dort 48503",
+"name": "Star Budz - Flint"
+},
+"d:flint-flower-of-life": {
+"street": "1401 E Stewart Ave",
+"zip": "48505",
+"city": "Flint",
+"addr_id": "1401 stewart 48505",
+"name": "Flower of Life"
+},
+"d:jars-flint": {
+"street": "808 S Center Rd",
+"zip": "48506",
+"city": "Flint",
+"addr_id": null,
+"name": "JARS Cannabis - Flint"
+},
+"d:bacco-farms-flint": {
+"street": "6200 N Dort Hwy",
+"zip": "48505",
+"city": "Flint",
+"addr_id": "6200 dort 48505",
+"name": "Bacco Farms - Flint"
+},
+"d:smilez-burton": {
+"street": "4186 Davison Rd",
+"zip": "48509",
+"city": "Burton",
+"addr_id": "4186 davison 48509",
+"name": "Burton-Smilez"
+},
+"d:star-budz-provisioning-center-mount-morris": {
+"street": "11401 Saginaw St",
+"zip": "48458",
+"city": "Mt Morris",
+"addr_id": "11401 saginaw 48458",
+"name": "Star Budz - Mt Morris"
+},
+"d:gramz-cannabis": {
+"street": "1327 E Frances Rd",
+"zip": "48458",
+"city": "Mt Morris",
+"addr_id": "1327 frances 48458",
+"name": "Gramz Cannabis - Mount Morris"
+},
+"d:elite-wellness-mt-morris": {
+"street": "9423 N Dort Hwy",
+"zip": "48458",
+"city": "Mt Morris",
+"addr_id": "9423 dort 48458",
+"name": "Elite Cannabis - Mt. Morris"
+},
+"d:high-society-wellness": {
+"street": "415 N State Rd",
+"zip": "48423",
+"city": "Davison",
+"addr_id": "415 state 48423",
+"name": "High Society Wellness"
+},
+"d:high-society-birch-run": {
+"street": "9242 Tiffany Blvd",
+"zip": "48415",
+"city": "Birch Run",
+"addr_id": "9242 tiffany 48415",
+"name": "High Society (Birch Run)"
+},
+"d:shango-lapeer": {
+"street": "10 E Genesee St",
+"zip": "48446",
+"city": "Lapeer",
+"addr_id": "10 genesee 48446",
+"name": "Gramz - Lapeer"
+},
+"d:house-of-dank-lapeer": {
+"street": "200 E Genesee St",
+"zip": "48446",
+"city": "Lapeer",
+"addr_id": "200 genesee 48446",
+"name": "House of Dank Recreational Cannabis - Lapeer"
+},
+"d:jazz-club-2-lapeer": {
+"street": "1333 Imlay City Rd",
+"zip": "48446",
+"city": "Lapeer",
+"addr_id": "1333 imlay city 48446",
+"name": "Jazz Club 2 - Lapeer"
+},
+"d:high-club-port-huron": {
+"street": "1007 Lapeer Ave",
+"zip": "48060",
+"city": "Port Huron",
+"addr_id": "1007 lapeer 48060",
+"name": "High Club - Port Huron"
+},
+"d:good-vibes-port-huron": {
+"street": "515 Wall St",
+"zip": "48060",
+"city": "Port Huron",
+"addr_id": "515 wall 48060",
+"name": "Good Vibes Port Huron"
+},
+"d:jars-port-huron": {
+"street": "404 Quay St",
+"zip": "48060",
+"city": "Port Huron",
+"addr_id": "404 quay 48060",
+"name": "JARS Cannabis - Port Huron"
+},
+"d:moses-roses-port-huron-rec": {
+"street": "1600 Pine Grove Ave",
+"zip": "48060",
+"city": "Port Huron",
+"addr_id": "1600 pine grove 48060",
+"name": "Moses Roses - Port Huron REC"
+},
+"d:cloud-cannabis-muskegon": {
+"street": "2190 Whitehall Rd",
+"zip": "49445",
+"city": "Muskegon",
+"addr_id": "2190 whitehall 49445",
+"name": "Cloud Cannabis (Muskegon)"
+},
+"d:pure-options-muskegon-township": {
+"street": "1965 Holton Rd",
+"zip": "49445",
+"city": "Muskegon",
+"addr_id": "1965 holton 49445",
+"name": "Pure Options - Muskegon Township | 201"
+},
+"d:mi-grant-hp": {
+"street": "262 S Maple St",
+"zip": "49327",
+"city": "Grant",
+"addr_id": "262 maple 49327",
+"name": "High Profile - Grant"
+},
+"d:cho-stanton": {
+"street": "100 E Main St",
+"zip": "48888",
+"city": "Stanton",
+"addr_id": "100 main 48888",
+"name": "CHO - Stanton"
+},
+"d:ssn-alma-llc-dba-blazed-cannabis": {
+"street": " ",
+"zip": "48801",
+"city": "Alma",
+"addr_id": null,
+"name": "Blazed Cannabis - Alma"
+},
+"d:greener-days": {
+"street": "204 E Saginaw St",
+"zip": "48615",
+"city": "Breckenridge",
+"addr_id": "204 saginaw 48615",
+"name": "Greener Days"
+},
+"d:premier-cannabis-saginaw-west-rec": {
+"street": "1030 Gratiot Ave",
+"zip": "48602",
+"city": "Saginaw",
+"addr_id": "1030 gratiot 48602",
+"name": "Premier Cannabis - Saginaw West (REC)"
+},
+"d:exotics-cannabis-saginaw": {
+"street": "1215 Court St",
+"zip": "48602",
+"city": "Saginaw",
+"addr_id": null,
+"name": "Exotics Cannabis - Saginaw"
+},
+"d:lume-saginaw": {
+"street": "3446 State St",
+"zip": "48602",
+"city": "Saginaw",
+"addr_id": "3446 state 48602",
+"name": "Lume Cannabis Co. (Saginaw)"
+},
+"d:the-chronic-saginaw": {
+"street": "2617 Bay St",
+"zip": "48602",
+"city": "Saginaw",
+"addr_id": "2617 bay 48602",
+"name": "The Chronic - Saginaw"
+},
+"d:bloom-and-blaze-rec": {
+"street": "1724 E Genesee Ave",
+"zip": "48601",
+"city": "Saginaw",
+"addr_id": "1724 genesee 48601",
+"name": "Bloom & Blaze - REC"
+},
+"d:jars-saginaw-rec": {
+"street": "2301 N Michigan Ave",
+"zip": "48602",
+"city": "Saginaw",
+"addr_id": "2301 michigan 48602",
+"name": "JARS Cannabis - Saginaw"
+},
+"d:premier-cannabis-saginaw-rec": {
+"street": "910 E Genesee Ave",
+"zip": "48607",
+"city": "Saginaw",
+"addr_id": "910 genesee 48607",
+"name": "Premier Cannabis - Saginaw (REC)"
+},
+"d:house-of-dank-saginaw": {
+"street": "3054 E Holland Rd",
+"zip": "48601",
+"city": "Saginaw",
+"addr_id": "3054 holland 48601",
+"name": "House of Dank Recreational Cannabis - Saginaw"
+},
+"d:birch-run-rec": {
+"street": "9426 Birch Run Rd",
+"zip": "48415",
+"city": "Birch Run",
+"addr_id": "9426 birch run 48415",
+"name": "Lume Cannabis Co. (Birch Run)"
+},
+"d:the-hub-saginaw": {
+"street": "2611 Nodular Dr",
+"zip": "48601",
+"city": "Saginaw",
+"addr_id": "2611 nodular 48601",
+"name": "The Hub - Saginaw"
+},
+"d:star-budz-millington": {
+"street": "7035 State Rd",
+"zip": "48746",
+"city": "Millington",
+"addr_id": "7035 state 48746",
+"name": "Canna Cabin"
+},
+"d:premier-cannabis-vassar-rec": {
+"street": "664 State Rd",
+"zip": "48768",
+"city": "Vassar",
+"addr_id": "664 state 48768",
+"name": "Premier Cannabis - Vassar (REC)"
+},
+"d:urb-cannabis": {
+"street": "124 N Water St",
+"zip": "48768",
+"city": "Vassar",
+"addr_id": "124 water 48768",
+"name": "URB Cannabis - Vassar"
+},
+"d:premier-cannabis-caro-rec": {
+"street": "1023 E Caro Rd",
+"zip": "48723",
+"city": "Caro",
+"addr_id": "1023 caro 48723",
+"name": "Premier Cannabis - Caro (REC)"
+},
+"d:supergood-pentwater": {
+"street": "4431 Monroe Rd",
+"zip": "49449",
+"city": "Pentwater",
+"addr_id": "4431 monroe 49449",
+"name": "Supergood (Pentwater MI)"
+},
+"d:timber-cannabis-big-rapids": {
+"street": "105 Perry Ave",
+"zip": "49307",
+"city": "Big Rapids",
+"addr_id": "105 perry 49307",
+"name": "Timber Cannabis Co. (Big Rapids)"
+},
+"d:premiere-provisions-big-rapids": {
+"street": "840 Clark St",
+"zip": "49307",
+"city": "Big Rapids",
+"addr_id": "840 clark 49307",
+"name": "Premiere Provisions - Big Rapids"
+},
+"d:lume-cannabis-co-big-rapids": {
+"street": "910 S State St",
+"zip": "49307",
+"city": "Big Rapids",
+"addr_id": "910 state 49307",
+"name": "Lume Cannabis Co. (Big Rapids)"
+},
+"d:high-society-big-rapids1": {
+"street": "804 Clark St",
+"zip": "49307",
+"city": "Big Rapids",
+"addr_id": "804 clark 49307",
+"name": "High Society (Big Rapids)"
+},
+"d:igloo-cannabis-store": {
+"street": "120 S Michigan Ave",
+"zip": "49307",
+"city": "Big Rapids",
+"addr_id": "120 michigan 49307",
+"name": "Igloo Cannabis Store"
+},
+"d:mt-pleasant-po": {
+"street": "2157 S Mission St",
+"zip": "48858",
+"city": "Mt Pleasant",
+"addr_id": "2157 mission 48858",
+"name": "Pure Options - Mt. Pleasant | 104"
+},
+"d:happy-daze-mt-pleasant": {
+"street": "914 E Pickard St",
+"zip": "48858",
+"city": "Mt Pleasant",
+"addr_id": "914 pickard 48858",
+"name": "Happy Daze - Mt Pleasant"
+},
+"d:lume-mount-pleasant-broomfield-rec": {
+"street": "907 E Broomfield St",
+"zip": "48858",
+"city": "Mt Pleasant",
+"addr_id": "907 broomfield 48858",
+"name": "Lume Cannabis Co. (Mount Pleasant Broomfield)"
+},
+"d:timber-cannabis-co-mount-pleasant": {
+"street": "212 W Pickard St",
+"zip": "48858",
+"city": "Mt Pleasant",
+"addr_id": "212 pickard 48858",
+"name": "Timber Cannabis Co. - Mount Pleasant"
+},
+"d:high-society-mount-pleasant": {
+"street": "317 N Mission St",
+"zip": "48858",
+"city": "Mt Pleasant",
+"addr_id": "317 mission 48858",
+"name": "High Society (Mount Pleasant)"
+},
+"d:jars-mt-pleasant": {
+"street": "1207 E Pickard St",
+"zip": "48858",
+"city": "Mt Pleasant",
+"addr_id": "1207 pickard 48858",
+"name": "JARS Cannabis \u2013 Mt Pleasant"
+},
+"d:urb-cannabis-mt-pleasant-rec": {
+"street": "1322 E Pickard St",
+"zip": "48858",
+"city": "Mt Pleasant",
+"addr_id": "1322 pickard 48858",
+"name": "URB Cannabis - Mt Pleasant"
+},
+"d:emerald-fire-provisioning-center": {
+"street": "4980 N Dickenson Rd",
+"zip": "48618",
+"city": "Coleman",
+"addr_id": "4980 dickenson 48618",
+"name": "Emerald Fire Provisioning Center"
+},
+"d:great-lakes-exotic-cannabis-company": {
+"street": "259 W Main St",
+"zip": "48622",
+"city": "Farwell",
+"addr_id": "259 main 48622",
+"name": "Farwell AU-001597"
+},
+"d:lacannaville-rec": {
+"street": "2023 N Meridian Rd",
+"zip": "48657",
+"city": "Sanford",
+"addr_id": "2023 meridian 48657",
+"name": "LaCannaville REC"
+},
+"d:green-pharm-bay-city-rec": {
+"street": "200 S Euclid Ave",
+"zip": "48706",
+"city": "Bay City",
+"addr_id": "200 euclid 48706",
+"name": "Green Pharm Bay City REC"
+},
+"d:dispo-bay-city-south": {
+"street": "305 N Euclid Ave",
+"zip": "48706",
+"city": "Bay City",
+"addr_id": "305 euclid 48706",
+"name": "Dispo Bay City South"
+},
+"d:consume-bay-city-rec": {
+"street": "901 Cass Ave",
+"zip": "48708",
+"city": "Bay City",
+"addr_id": "901 cass 48708",
+"name": "Consume - Bay City"
+},
+"d:elite-wellness-bay-city": {
+"street": "3389 S Huron Rd",
+"zip": "48706",
+"city": "Bay City",
+"addr_id": "3389 huron 48706",
+"name": "Elite Cannabis - Bay City"
+},
+"d:planted-provisioning-bay-city-rec": {
+"street": "3967 N Euclid Ave",
+"zip": "48706",
+"city": "Bay City",
+"addr_id": "3967 euclid 48706",
+"name": "Planted Provisioning - Bay City"
+},
+"d:dispo-bay-city-north": {
+"street": "3843 N Euclid Ave",
+"zip": "48706",
+"city": "Bay City",
+"addr_id": "3843 euclid 48706",
+"name": "Dispo Bay City North"
+},
+"d:wojo-cannabis-co": {
+"street": "606 3rd St",
+"zip": "48708",
+"city": "Bay City",
+"addr_id": "606 3rd 48708",
+"name": "Wojo Cannabis Co."
+},
+"d:puff-bay-city-rec": {
+"street": "1680 Marquette Ave",
+"zip": "48706",
+"city": "Bay City",
+"addr_id": "1680 marquette 48706",
+"name": "PUFF Bay City"
+},
+"d:lume-cannabis-co": {
+"street": "600 W 7th St",
+"zip": "49631",
+"city": "Evart",
+"addr_id": "600 7th 49631",
+"name": "Lume Cannabis Co. (Evart)"
+},
+"d:essence-provisioning-center": {
+"street": "759 E Pinconning Rd",
+"zip": "48650",
+"city": "Pinconning",
+"addr_id": "759 pinconning 48650",
+"name": "Essence Provisioning Center"
+},
+"d:high-way-61": {
+"street": "5366 M-61",
+"zip": "48658",
+"city": "Standish",
+"addr_id": "5366 m 61 48658",
+"name": "Highway 61"
+},
+"d:high-way-23": {
+"street": "2426 E Huron Rd",
+"zip": "48703",
+"city": "Au Gres",
+"addr_id": "2426 huron 48703",
+"name": "Highway 23"
+},
+"d:dunegrass-co": {
+"street": "28 Arthur St",
+"zip": "49660",
+"city": "Manistee",
+"addr_id": "28 arthur 49660",
+"name": "Dunegrass Co. - Manistee"
+},
+"d:the-wellflower-manistee": {
+"street": "50 Arthur St",
+"zip": "49660",
+"city": "Manistee",
+"addr_id": "50 arthur 49660",
+"name": "The WellFlower (Manistee)"
+},
+"d:authentic-231": {
+"street": "74 Arthur St",
+"zip": "49660",
+"city": "Manistee",
+"addr_id": "74 arthur 49660",
+"name": "Authentic 231 (Manistee)"
+},
+"d:lume-cadillac": {
+"street": "1250 S Mitchell St",
+"zip": "49601",
+"city": "Cadillac",
+"addr_id": "1250 mitchell 49601",
+"name": "Lume Cannabis Co. (Cadillac)"
+},
+"d:dunegrass-co-cadillac": {
+"street": "115 N Mitchell St",
+"zip": "49601",
+"city": "Cadillac",
+"addr_id": "115 mitchell 49601",
+"name": "Dunegrass Co. - Cadillac"
+},
+"d:pleasantrees-houghton-lake1": {
+"street": "2161 W Houghton Lake Dr",
+"zip": "48651",
+"city": "Prudenville",
+"addr_id": "2161 houghton lake 48651",
+"name": "Pleasantrees (Houghton Lake)"
+},
+"d:emerald-fire": {
+"street": "2814 Cook Rd",
+"zip": "48661",
+"city": "West Branch",
+"addr_id": "2814 cook 48661",
+"name": "Emerald Fire"
+},
+"d:herbology-cannabis-co-west-branch-rec": {
+"street": "518 E Houghton Ave",
+"zip": "48661",
+"city": "West Branch",
+"addr_id": "518 houghton 48661",
+"name": "Herbology Cannabis Co. - West Branch"
+},
+"d:great-lakes-exotics-cannabis-co": {
+"street": " ",
+"zip": "48730",
+"city": "East Tawas",
+"addr_id": null,
+"name": "East Tawas AU-001589"
+},
+"d:puff-oscoda-rec": {
+"street": "635 S State St",
+"zip": "48750",
+"city": "Oscoda",
+"addr_id": "635 state 48750",
+"name": "PUFF Oscoda"
+},
+"d:american-grown-oscoda": {
+"street": " US-23",
+"zip": "48750",
+"city": "Oscoda Township",
+"addr_id": null,
+"name": "American Grown - Oscoda"
+},
+"d:dunegrass-co-beulah": {
+"street": "7803 Crystal Dr",
+"zip": "49617",
+"city": "Beulah",
+"addr_id": "7803 crystal 49617",
+"name": "Dunegrass Co. - Beulah"
+},
+"d:lume-cannabis-co-honor": {
+"street": "9899 Honor Hwy",
+"zip": "49617",
+"city": "Beulah",
+"addr_id": "9899 honor 49617",
+"name": "Lume Cannabis Co. (Honor)"
+},
+"d:dunegrass-tc-west": {
+"street": "1488 McGregor Way",
+"zip": "49637",
+"city": "Grawn",
+"addr_id": "1488 mcgregor 49637",
+"name": "Dunegrass Co. - TC West"
+},
+"d:stash-house": {
+"street": "1525 S Division St",
+"zip": "49684",
+"city": "Traverse City",
+"addr_id": "1525 division 49684",
+"name": "Stash House"
+},
+"d:puff-traverse-city-med": {
+"street": "1226 S Garfield Ave",
+"zip": "49686",
+"city": "Traverse City",
+"addr_id": "1226 garfield 49686",
+"name": "PUFF Traverse City"
+},
+"d:green-pharm-kalkaska-rec": {
+"street": "764 S Cedar St",
+"zip": "49646",
+"city": "Kalkaska",
+"addr_id": "764 cedar 49646",
+"name": "Green Pharm - Kalkaska REC"
+},
+"d:olswell-cannabis-co-kalkaska": {
+"street": "2101 US-131",
+"zip": "49646",
+"city": "Kalkaska",
+"addr_id": "2101 us 131 49646",
+"name": "Olswell Cannabis Co. (Kalkaska)"
+},
+"d:traverse-city-rec": {
+"street": "401 W Front St",
+"zip": "49684",
+"city": "Traverse City",
+"addr_id": "401 front 49684",
+"name": "Lume Cannabis Co. (Traverse City)"
+},
+"d:green-pharm-traverse-city-med": {
+"street": " ",
+"zip": "",
+"city": "Traverse City",
+"addr_id": null,
+"name": "Green Pharm - Traverse City MED"
+},
+"d:olswell-cannabis-co-traverse-city": {
+"street": "728 E Front St",
+"zip": "49686",
+"city": "Traverse City",
+"addr_id": "728 front 49686",
+"name": "Olswell Cannabis Co. (Traverse City)"
+},
+"d:lighthouse-traverse-city": {
+"street": "704 S Garfield Ave",
+"zip": "49686",
+"city": "Traverse City",
+"addr_id": "704 garfield 49686",
+"name": "Lighthouse"
+},
+"d:boss-leaf-cannabis-co": {
+"street": "314 Munson Ave",
+"zip": "49686",
+"city": "Traverse City",
+"addr_id": "314 munson 49686",
+"name": "Boss Leaf Cannabis Co"
+},
+"d:cloud-cannabis-traverse-city": {
+"street": "356 Munson Ave",
+"zip": "49686",
+"city": "Traverse City",
+"addr_id": "356 munson 49686",
+"name": "Cloud Cannabis (Traverse City)"
+},
+"d:house-of-dank-traverse-city-rec": {
+"street": "514 Munson Ave",
+"zip": "49686",
+"city": "Traverse City",
+"addr_id": "514 munson 49686",
+"name": "House of Dank Recreational Cannabis - Traverse City"
+},
+"d:green-pharm-traverse-city-rec": {
+"street": "719 Parsons Rd",
+"zip": "49686",
+"city": "Traverse City",
+"addr_id": "719 parsons 49686",
+"name": "Green Pharm - Traverse City REC"
+},
+"d:traverse-city-munson-rec": {
+"street": "752 Munson Ave",
+"zip": "49686",
+"city": "Traverse City",
+"addr_id": "752 munson 49686",
+"name": "Lume Cannabis Co. (Traverse City Munson)"
+},
+"d:green-pharm-mancelona-rec": {
+"street": "107 E State St",
+"zip": "49659",
+"city": "Mancelona",
+"addr_id": "107 state 49659",
+"name": "Green Pharm - Mancelona REC"
+},
+"d:cloud-cannabis-co-gaylord-rec": {
+"street": "710 Edelweiss Village Pkwy",
+"zip": "49735",
+"city": "Gaylord",
+"addr_id": "710 edelweiss village 49735",
+"name": "Cloud Cannabis (Gaylord)"
+},
+"d:lume-gaylord-rec": {
+"street": "499 Dickerson Rd",
+"zip": "49735",
+"city": "Gaylord",
+"addr_id": "499 dickerson 49735",
+"name": "Lume Cannabis Co. (Gaylord)"
+},
+"d:great-lakes-exotics-cannabis-co-gaylord-w-main": {
+"street": " ",
+"zip": "49735",
+"city": "Gaylord",
+"addr_id": null,
+"name": "Gaylord North AU-001587"
+},
+"d:great-lakes-exotics-cannabis-co-gaylord-otsego": {
+"street": " ",
+"zip": "49735",
+"city": "Gaylord",
+"addr_id": null,
+"name": "Gaylord South AU-001588"
+},
+"d:puff-menominee": {
+"street": "2035 10th Ave",
+"zip": "49858",
+"city": "Menominee",
+"addr_id": "2035 10th 49858",
+"name": "PUFF Menominee"
+},
+"d:higher-love-menominee": {
+"street": "1400 8th Ave",
+"zip": "49858",
+"city": "Menominee",
+"addr_id": "1400 8th 49858",
+"name": "Higher Love Menominee"
+},
+"d:nu-group-menominee-rec": {
+"street": "1231 9th Ave",
+"zip": "49858",
+"city": "Menominee",
+"addr_id": "1231 9th 49858",
+"name": "Nirvana Cannabis - Menominee"
+},
+"d:elevated-exotics-menominee": {
+"street": "1012 20th Ave",
+"zip": "49858",
+"city": "Menominee",
+"addr_id": "1012 20th 49858",
+"name": "Elevated Exotics - Menominee"
+},
+"d:green-pharm-menominee-rec": {
+"street": "2121 10th St",
+"zip": "49858",
+"city": "Menominee",
+"addr_id": "2121 10th 49858",
+"name": "Green Pharm - Menominee REC"
+},
+"d:lumemenominee-rec": {
+"street": "2812 10th St",
+"zip": "49858",
+"city": "Menominee",
+"addr_id": "2812 10th 49858",
+"name": "Lume Cannabis Co. (Menominee)"
+},
+"d:menominee": {
+"street": "3101 10th St",
+"zip": "49858",
+"city": "Menominee",
+"addr_id": "3101 10th 49858",
+"name": "The Fire Station Cannabis Co. Menominee"
+},
+"d:oui-d-shop-menominee": {
+"street": "3113 10th St",
+"zip": "49858",
+"city": "Menominee",
+"addr_id": "3113 10th 49858",
+"name": "OUI-D Shop Menominee"
+},
+"d:oleans": {
+"street": "776 N Mill St",
+"zip": "49670",
+"city": "Northport",
+"addr_id": "776 mill 49670",
+"name": "Oleans"
+},
+"d:parc-cannabis-alpena-rec": {
+"street": "1105 W Chisholm St",
+"zip": "49707",
+"city": "Alpena",
+"addr_id": "1105 chisholm 49707",
+"name": "LaHaze - Parc Cannabis - Alpena"
+},
+"d:lume-bear-creak": {
+"street": "1520 US-131",
+"zip": "49770",
+"city": "Petoskey",
+"addr_id": "1520 us 131 49770",
+"name": "Lume Cannabis Co. (Bear Creek)"
+},
+"d:lume-cannabis-co-petoskey": {
+"street": "1345 US-31",
+"zip": "49770",
+"city": "Petoskey",
+"addr_id": "1345 us 31 49770",
+"name": "Lume Cannabis Co. (Petoskey)"
+},
+"d:lume-cannabis-co-iron-mountain": {
+"street": "119 S Stephenson Ave",
+"zip": "49801",
+"city": "Iron Mountain",
+"addr_id": "119 stephenson 49801",
+"name": "Lume Cannabis Co. (Iron Mountain)"
+},
+"d:higher-love-xx": {
+"street": "650 U.S. Rte 2",
+"zip": "49870",
+"city": "Norway",
+"addr_id": "650 u rte 49870",
+"name": "Higher Love Norway"
+},
+"d:jars-norway": {
+"street": "1825 US-2",
+"zip": "49870",
+"city": "Norway",
+"addr_id": "1825 us 2 49870",
+"name": "JARS Cannabis - Norway"
+},
+"d:hannahville": {
+"street": "W365 US-2",
+"zip": "49845",
+"city": "Harris",
+"addr_id": null,
+"name": "The Fire Station Cannabis Co. Hannahville"
+},
+"d:lume-cannabis-co-escanaba": {
+"street": "3405 Spruce St",
+"zip": "49829",
+"city": "Escanaba",
+"addr_id": "3405 spruce 49829",
+"name": "Lume Cannabis Co. (Escanaba)"
+},
+"d:nirvana-escanaba": {
+"street": "317 N Lincoln Rd",
+"zip": "49829",
+"city": "Escanaba",
+"addr_id": "317 lincoln 49829",
+"name": "Nirvana Cannabis - Escanaba"
+},
+"d:elevated-exotics-escanaba": {
+"street": "923 Ludington St",
+"zip": "49829",
+"city": "Escanaba",
+"addr_id": "923 ludington 49829",
+"name": "Elevated Exotics - Escanaba"
+},
+"d:lume-mackinaw-city": {
+"street": "1020 S Nicolet St",
+"zip": "49701",
+"city": "Mackinaw City",
+"addr_id": "1020 nicolet 49701",
+"name": "Lume Cannabis Co. (Mackinaw City)"
+},
+"d:jars-iron-river": {
+"street": "420 W Railroad St",
+"zip": "49915",
+"city": "Caspian",
+"addr_id": "420 railroad 49915",
+"name": "JARS Cannabis - Iron River"
+},
+"d:iron-river": {
+"street": "231 N 4th Ave",
+"zip": "49935",
+"city": "Iron River",
+"addr_id": "231 4th 49935",
+"name": "The Fire Station Cannabis Co. Iron River"
+},
+"d:green-pharm-iron-river-rec": {
+"street": "727 Riverside Ave",
+"zip": "49935",
+"city": "Iron River",
+"addr_id": "727 riverside 49935",
+"name": "Green Pharm - Iron River REC"
+},
+"d:lume-manistique": {
+"street": "5666 U.S. Rte 2",
+"zip": "49854",
+"city": "Manistique",
+"addr_id": "5666 u rte 49854",
+"name": "Lume Cannabis Co. (Manistique)"
+},
+"d:farmhouse-provisioning-center": {
+"street": "9100 U.S. Rte 2",
+"zip": "49838",
+"city": "Gould City",
+"addr_id": "9100 u rte 49838",
+"name": "Farmhouse Provisioning Center"
+},
+"d:mi-ironwood-hp": {
+"street": "100 W Cloverland Dr",
+"zip": "49938",
+"city": "Ironwood",
+"addr_id": "100 cloverland 49938",
+"name": "High Profile - Ironwood"
+},
+"d:levels-cannabis-ironwood": {
+"street": "255 E Cloverland Dr",
+"zip": "49938",
+"city": "Ironwood",
+"addr_id": "255 cloverland 49938",
+"name": "Levels \u2013 Ironwood"
+},
+"d:ironwood": {
+"street": "507 N Lake St",
+"zip": "49938",
+"city": "Ironwood",
+"addr_id": "507 lake 49938",
+"name": "The Fire Station Cannabis Co. Ironwood"
+},
+"d:higher-love-ironwood": {
+"street": "824 E Cloverland Dr",
+"zip": "49938",
+"city": "Ironwood",
+"addr_id": "824 cloverland 49938",
+"name": "Higher Love Ironwood"
+},
+"d:elevated-exotics-republic": {
+"street": "9570 M-95",
+"zip": "49879",
+"city": "Republic",
+"addr_id": "9570 m 95 49879",
+"name": "Elevated Exotics - Republic"
+},
+"d:ishpeming": {
+"street": " ",
+"zip": "49849",
+"city": "Ishpeming",
+"addr_id": null,
+"name": "The Fire Station Cannabis Co. Ishpeming"
+},
+"d:lume-cannabis-co-neguanee": {
+"street": "250 US-41",
+"zip": "49866",
+"city": "Negaunee",
+"addr_id": "250 us 41 49866",
+"name": "Lume Cannabis Co. (Negaunee)"
+},
+"d:firelight": {
+"street": "918 Co Rd 480",
+"zip": "49855",
+"city": "Marquette",
+"addr_id": "918 co 49855",
+"name": "Firelight"
+},
+"d:negaunee": {
+"street": "162 Heritage Dr",
+"zip": "49866",
+"city": "Negaunee",
+"addr_id": "162 heritage 49866",
+"name": "The Fire Station Cannabis Co. Negaunee"
+},
+"d:outpost-marquette": {
+"street": "3475 US-41",
+"zip": "49855",
+"city": "Marquette",
+"addr_id": "3475 us 41 49855",
+"name": "Outpost (Marquette)"
+},
+"d:marquette": {
+"street": "351 W Washington St",
+"zip": "49855",
+"city": "Marquette",
+"addr_id": "351 washington 49855",
+"name": "The Fire Station Cannabis Co. Marquette"
+},
+"d:higher-love-marquette": {
+"street": "344 W Washington St",
+"zip": "49855",
+"city": "Marquette",
+"addr_id": "344 washington 49855",
+"name": "Higher Love Marquette"
+},
+"d:nirvana-center-marquette": {
+"street": "2373 US Hwy 41",
+"zip": "49855",
+"city": "Marquette",
+"addr_id": "2373 us 49855",
+"name": "Nirvana Cannabis - Marquette"
+},
+"d:munising": {
+"street": "404 M-28",
+"zip": "49862",
+"city": "Munising",
+"addr_id": "404 m 28 49862",
+"name": "The Fire Station Cannabis Co. Munising"
+},
+"d:nirvana-center-sault-ste-marie": {
+"street": "4312 Interstate 75 Business Spur",
+"zip": "49783",
+"city": "Sault Ste. Marie",
+"addr_id": "4312 interstate 75 49783",
+"name": "Nirvana Cannabis - Sault Ste. Marie"
+},
+"d:north-coast-provisions-soo": {
+"street": "2972 W 8th St",
+"zip": "49783",
+"city": "Sault Ste. Marie",
+"addr_id": "2972 8th 49783",
+"name": "North Coast - Sault Ste Marie"
+},
+"d:lume-cannabis-co-sault-ste-marie": {
+"street": "246 3 Mile Rd",
+"zip": "49783",
+"city": "Sault Ste. Marie",
+"addr_id": "246 3 mile 49783",
+"name": "Lume Cannabis Co. (Sault Ste. Marie)"
+},
+"d:sault-ste-marie": {
+"street": "2500 Ashmun St",
+"zip": "49783",
+"city": "Sault Ste. Marie",
+"addr_id": "2500 ashmun 49783",
+"name": "The Fire Station Cannabis Co. Sault Ste. Marie"
+},
+"d:lume-cannabis-co-houghton": {
+"street": "910 Razorback Dr",
+"zip": "49931",
+"city": "Houghton",
+"addr_id": "910 razorback 49931",
+"name": "Lume Cannabis Co. (Houghton)"
+},
+"d:nu-group-houghton-rec": {
+"street": "1301 Ridge Rd",
+"zip": "49931",
+"city": "Houghton",
+"addr_id": "1301 ridge 49931",
+"name": "Nirvana Cannabis Houghton - Rec"
+},
+"d:houghton": {
+"street": "906 Razorback Dr",
+"zip": "49931",
+"city": "Houghton",
+"addr_id": "906 razorback 49931",
+"name": "The Fire Station Cannabis Co. Houghton"
+},
+"d:northern-specialty-health": {
+"street": "902 Razorback Dr",
+"zip": "49931",
+"city": "Houghton",
+"addr_id": "902 razorback 49931",
+"name": "Northern Specialty Health"
 }
 }

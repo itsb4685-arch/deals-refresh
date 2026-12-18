@@ -8,6 +8,8 @@ HW = re.compile(r'\b(battery|batteries|power case|charger|grinder|lighter|rollin
 BADCAT = ('Accessories', 'Merch', 'Gear', 'Other')
 hw_dropped = sum(1 for r in rows if HW.search(r['name']) or r['cat'] in BADCAT)
 rows = [r for r in rows if r['price'] and r['price'] > 0 and not HW.search(r['name']) and r['cat'] not in BADCAT]
+if not rows:   # Dec 18, 2026: an empty fetch must not crash the build; stop here so the last good rows.json / data.ts stay as they are
+    raise SystemExit('no rows in rows.json (empty fetch); last good data.ts / summary.json kept')
 def sz(r):
     s = r['size']; m = re.fullmatch(r'(\d+(?:\.\d+)?)mg', s)
     if m and r['cat'] != 'Edible': return f'{float(m.group(1)) / 1000:g}g'

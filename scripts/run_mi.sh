@@ -24,6 +24,7 @@ FALLBACK_FILES=(
   heady-mi/rows.json
   weedmaps-mi/rows.json weedmaps-mi/listings.json weedmaps-mi/qty.json weedmaps-mi/osrm_cache.json
   combined-mi/store_distances.json combined-mi/store_addresses.json
+  dutchie-mi/rows.json dutchie-mi/listings.json
 )
 
 # 1) Restore encrypted last-good fallback state (if cached)

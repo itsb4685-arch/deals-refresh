@@ -227,7 +227,7 @@ def sgroup(r):
     k = split_url_key(r['u'])
     return _STORE_GROUP.get(k, k or (r['s'], r['c']))
 def split_url_key(u):
-    if len(u) > 2 and u[1] == ':' and u[0] in 'jlw': return u[:2] + u[2:].split('/')[0]
+    if len(u) > 2 and u[1] == ':' and u[0] in 'jlwd': return u[:2] + u[2:].split('/')[0]
     return ''
 import glob as _glob
 _keys = set()
@@ -261,12 +261,106 @@ def merge_wm(rows, wm):
         o.setdefault('wu', w['wu'])
     return out
 
+
+# ---- Dutchie rows (dutchie-mi/run_all.sh -> dutchie-mi/rows.json), Dec 18 2026 ----
+# Dutchie (the stores' own embedded menus) is the main replacement for JointCommerce. Weedmaps rows stay as they are.
+# A Dutchie store is matched to the existing JointCommerce / Weedmaps store keys by street address, else by coordinates (< 150 m),
+# so the same store+type+size+product from two sources is one listing. JointCommerce rows of a brand are dropped at a store when
+# Dutchie (or Weedmaps) lists that brand at that store with at least 60% as many rows: JointCommerce stays only as a fallback.
+import math as _math
+try:
+    DUT = J('dutchie-mi/rows.json'); DUTR = DUT['rows']; DUTS = DUT.get('stores', {})
+except Exception as _e:
+    print('WARNING: no Dutchie rows:', _e); DUT = dict(meta={}); DUTR = []; DUTS = {}
+_DL = {}
+try: _DL = J('dutchie-mi/listings.json')
+except Exception: pass
+def _hav(a, b, c, d):
+    R_ = 6371000; p1, p2 = _math.radians(a), _math.radians(c); dp = p2 - p1; dl = _math.radians(d - b)
+    return 2 * R_ * _math.asin(_math.sqrt(_math.sin(dp / 2) ** 2 + _math.cos(p1) * _math.cos(p2) * _math.sin(dl / 2) ** 2))
+_DMAP = {}      # dutchie cName -> existing store key (j:/w:/l:) or None
+try:
+    _addr = json.load(open(f'{OUT}/store_addresses.json'))
+    _dist = json.load(open(f'{OUT}/store_distances.json'))['stores']
+    _ex = []
+    for _k in set(_dist) | set(_addr):
+        if _k[:2] not in ('j:', 'w:', 'l:'): continue
+        _a = _addr.get(_k) or {}; _dd = _dist.get(_k) or {}
+        _ex.append((_k, _a.get('addr_id') or SI.addr_id(_a.get('street'), _a.get('zip'), _a.get('city')), _dd.get('lat'), _dd.get('lon')))
+    for _cn in set(DUTS) | set(_DL):
+        _loc = (_DL.get(_cn) or {}).get('location') or {}
+        _st = DUTS.get(_cn) or {}
+        _aid = SI.addr_id(_loc.get('ln1') or _st.get('street'), _loc.get('zipcode') or _st.get('zip'), _loc.get('city') or _st.get('city'))
+        _m = [_k for _k, _a, _, _ in _ex if _aid and _a == _aid]
+        if not _m:
+            _la, _lo = _st.get('lat'), _st.get('lon')
+            if _la is None:
+                _g = (_loc.get('geometry') or {}).get('coordinates') or [None, None]; _lo, _la = _g[0], _g[1]
+            if _la is not None:
+                _c = sorted((_hav(_la, _lo, _y, _x), _k) for _k, _, _y, _x in _ex if _y is not None)
+                _m = [_k for _d, _k in _c[:1] if _d < 150]
+        _DMAP[_cn] = (sorted(_m, key=lambda k: (k[0] != 'j', k))[0] if _m else None)
+    print('Dutchie stores:', len(_DMAP), 'matched to an existing store:', sum(1 for v in _DMAP.values() if v), 'Dutchie rows:', len(DUTR), 'checked', DUT.get('meta', {}).get('checked'))
+except Exception as _e:
+    print('WARNING: Dutchie store matching failed:', _e)
+DGK = {}        # dutchie row url -> store group
+_DKEY_GROUP = {}   # 'd:<cName>' -> store group
+def dut_rows(brand, strip=None):
+    out = []
+    for r in DUTR:
+        if r['brand'] != brand: continue
+        nm = r['n']
+        if strip: nm = strip_brand(nm, strip)
+        nm = re.sub(r'\s*\|\s*\d+(?:\.\d+)?\s*(?:g|mg)\s*(?=\||$)', '', nm, flags=re.I)
+        nm = re.sub(r'\s*\|\s*', ' | ', nm).strip(' |-–') or r['n']
+        sz = r['sz'] or '—'
+        if sz == '—' and r['t'] != 'Edible': MERGE['dut_no_size_skipped'] += 1; continue
+        x = R(nm, r['t'], sz, r['p'], r['w'], r['pc'], r['s'], r['c'], r['u'])
+        x['u'] = 'd:' + r['slug'] + '/!' + r['u']      # key d:<dutchie store> for store identity/distances; tail = the full Dutchie product link
+        k = _DMAP.get(r['slug'])
+        x.update(src='d', fresh=True, wu=r['u'], gk=(_STORE_GROUP.get(k, k) if k else 'd:' + r['slug'])); DGK[x['u']] = x['gk']; _DKEY_GROUP['d:' + r['slug']] = x['gk']
+        out.append(x)
+    return out
+_sgroup0 = sgroup
+def sgroup(r):
+    if r.get('gk'): return r['gk']
+    if r.get('u') in DGK: return DGK[r['u']]
+    return _sgroup0(r)
+def _is_jc(r):
+    u = r.get('u') or ''
+    return not r.get('src') and not r.get('wu') and (u.startswith('j:') or not re.match(r'^[a-z]+:', u) or u.startswith('http') and 'jointcommerce.com' in u)
+DSTAT = {}
+DUT_CHECKED = DUT.get('meta', {}).get('checked')
+def use_dutchie(rows, brand, strip=None):
+    """merge Dutchie rows of one brand, then drop JointCommerce rows at stores Dutchie/Weedmaps cover for that brand."""
+    dr = dut_rows(brand, strip)
+    rows = list(rows)
+    if dr: rows = merge_wm(rows, dr)
+    cov = Counter(); jc = Counter()
+    for r in rows:
+        if r.get('src') in ('d', 'wm'): cov[sgroup(r)] += 1
+        elif _is_jc(r): jc[sgroup(r)] += 1
+    drop = {g for g, n in jc.items() if cov.get(g, 0) >= 0.6 * n}
+    out = [r for r in rows if not (_is_jc(r) and sgroup(r) in drop)]
+    DSTAT[brand] = dict(dutchie=len(dr), jc_before=sum(jc.values()), jc_dropped=len(rows) - len(out), jc_kept=sum(jc.values()) - (len(rows) - len(out)))
+    return out
+
+for _cn, _k in _DMAP.items():
+    if _k: _STORE_GROUP['d:' + _cn] = _STORE_GROUP.get(_k, _k)      # Dutchie store key -> same physical store group as its matched j:/w: key
 # ---- 1. 710 Labs ----
 f = J('710labs-mi/final.json'); checked['710 Labs'] = f['checked']
 half = [R(h['n'], 'Flower', '14g', h['p'], h['w'], h['pc'], h['s'], h['c'], h['u']) | {'tier': h['t']} for h in f['half']]
 half = uniq(half)
 _wm7 = wm_rows('710 Labs', '710 Labs')
 half = merge_wm(half, [r | {'tier': 'Deli-style' if re.search(r'\bdeli\b', r['n'], re.I) else 'Regular'} for r in _wm7 if r['t'] == 'Flower' and r['sz'] == '14g'])
+_dh = [r | {'tier': 'Deli-style' if re.search(r'\bdeli\b', r['n'], re.I) else 'Regular'} for r in dut_rows('710 Labs', '710 Labs') if r['t'] == 'Flower' and r['sz'] == '14g']
+if _dh:   # Dec 18: merge only the Dutchie 14g flower rows, then drop JC 14g rows at stores Dutchie/Weedmaps cover
+    half = merge_wm(half, _dh)
+    _cov = Counter(sgroup(r) for r in half if r.get('src') in ('d', 'wm')); _jc = Counter(sgroup(r) for r in half if _is_jc(r))
+    _drop = {g for g, n in _jc.items() if _cov.get(g, 0) >= 0.6 * n}; _n0 = len(half)
+    half = [r for r in half if not (_is_jc(r) and sgroup(r) in _drop)]
+    DSTAT['710 Labs (14g)'] = dict(dutchie=len(_dh), jc_before=sum(_jc.values()), jc_dropped=_n0 - len(half), jc_kept=sum(_jc.values()) - (_n0 - len(half)))
+for h in half: h.setdefault('tier', 'Deli-style' if re.search(r'\bdeli\b', h['n'], re.I) else 'Regular')
 deli_all = sorted([h for h in half if h['tier'] == 'Deli-style'], key=lambda r: (r['p'], -r['pc'], r['s']))
 deli = cap_store(deli_all, CAPS['deli'], 8)
 reg = sorted([h for h in half if h['tier'] != 'Deli-style'], key=lambda r: (r['p'], -r['pc'], r['s']))
@@ -307,6 +401,15 @@ _wmo = [r for r in _wm7 if not (r['t'] == 'Flower' and r['sz'] == '14g')]
 for r in _wmo:
     if r['t'] == 'Concentrate': r['q'] = TQ.code(TQ.classify(r['n']))
 oth_all = merge_wm(oth_all, _wmo)
+_do = [r for r in dut_rows('710 Labs', '710 Labs') if not (r['t'] == 'Flower' and r['sz'] == '14g')]
+if _do:
+    oth_all = merge_wm(oth_all, _do)
+    _cov = Counter(sgroup(r) for r in oth_all if r.get('src') in ('d', 'wm')); _jc = Counter(sgroup(r) for r in oth_all if _is_jc(r))
+    _drop = {g for g, n in _jc.items() if _cov.get(g, 0) >= 0.6 * n}; _n0 = len(oth_all)
+    oth_all = [r for r in oth_all if not (_is_jc(r) and sgroup(r) in _drop)]
+    for r in _do:
+        if r['t'] == 'Concentrate' and 'q' not in r: r['q'] = TQ.code(TQ.classify(r['n']))
+    DSTAT['710 Labs'] = dict(dutchie=len(_do) + len(_dh), jc_before=sum(_jc.values()), jc_dropped=_n0 - len(oth_all))
 print('710 other listings:', len(oth_all), 'of which live-shop-only stores:', nlive, Counter(r['t'] for r in oth_all))
 oth_tables = []
 def cat_table(title, pool, cap, **kw):
@@ -336,6 +439,7 @@ brands.append(dict(id='710-labs', name='710 Labs', source='710 Labs live shop me
 f = J('fearofboof-mi/final.json'); m = f['meta']; checked['Fear of Boof'] = m['checked']
 rows = [R(r['n'], r['cat'], size_label(r['sz'], r.get('g'), r['cat']), r['p'], r['w'], r['pc'], r['s'], r['c'], r['u']) for r in f['rows']]
 rows = merge_wm(uniq(rows), wm_rows('Fear of Boof', 'Fear of Boof'))
+rows = use_dutchie(rows, 'Fear of Boof', 'Fear of Boof')
 sel, al = deep_select(rows, CAPS['fob'])
 brands.append(dict(id='fear-of-boof', name='Fear of Boof', source='JointCommerce + Weedmaps', headline=headline(al),
     stats=f"{len(al)} listings at {m['stores']} stores in {m['cities']} cities; {sum(1 for r in al if r['pc'])} on sale", tables=[dict(title=None, rows=sel, total=len(al), pool=al)]))
@@ -344,6 +448,7 @@ brands.append(dict(id='fear-of-boof', name='Fear of Boof', source='JointCommerce
 f = J('superdope-mi/final.json'); s = f['summary']; checked['Super Dope'] = s['updated']
 rows = [R(r['name'], r['cat'], size_label(r.get('size'), r.get('g'), r['cat']), r['price'], r.get('was'), r.get('pct'), r['store'], r['city'], r['url']) for r in f['rows']]
 rows = merge_wm(uniq(rows), wm_rows('Super Dope', 'Super ?Dope'))
+rows = use_dutchie(rows, 'Super Dope', 'Super ?Dope')
 sel, al = deep_select(rows, CAPS['sd'])
 nwm = sum(1 for r in f['rows'] if r['src'] == 'WM')
 brands.append(dict(id='super-dope', name='Super Dope', source='JointCommerce + Weedmaps', headline=headline(al),
@@ -359,6 +464,7 @@ for r in J('stiiizy-mi/norm.json'):
     sz = f"{round(g * 1000):g}mg" if t == 'Edible' and g else (f'{g:g}g' if g else '—')
     rows.append(R(re.sub(r'^[\s\-–]+', '', strip_brand(r['name'], 'Stiiizy')), t, sz, r['price'], r.get('was'), r.get('pct'), re.split(r' - Recreational', r['store'])[0], r['city'], r['url']))
 rows = merge_wm(uniq(rows), wm_rows('STIIIZY', 'Stiii?zy'))
+rows = use_dutchie(rows, 'STIIIZY', 'Stiii?zy')
 sel, al = deep_select(rows, CAPS['stiiizy'])
 brands.append(dict(id='stiiizy', name='STIIIZY', source='JointCommerce + Weedmaps', headline=headline(al),
     stats=f"{len(al):,} product listings (batteries and hardware left out) at {f['withprod']} stores in {f['cities']} cities; {sum(1 for r in al if r['pc']):,} on sale", tables=[dict(title=None, rows=sel, total=len(al), pool=al)]))
@@ -368,6 +474,7 @@ f = J('bodegaboyz-mi/final.json'); checked['Bodega Boyz'] = f['checked']
 rows = [R(r['n'], r['cat'], size_label(r['sz']), r['p'], r['w'], r['pc'], r['s'], r['c'], r['u']) for r in f['deals']]
 _wmb = wm_rows('Bodega Boyz', '(?:The )?Bodega Boyz')   # v1.14: + Weedmaps (brand-tagged), JointCommerce = fallback
 if _wmb: rows = merge_wm(uniq(rows), _wmb)
+rows = use_dutchie(rows, 'Bodega Boyz', '(?:The )?Bodega Boyz')
 sel, al = deep_select(rows, CAPS['bodega'])
 brands.append(dict(id='bodega-boyz', name='Bodega Boyz', source='JointCommerce + Weedmaps' if _wmb else 'JointCommerce', headline=headline(al),
     stats=f"{len(al)} unique listings at {len({r['s'] for r in al})} stores in {len({r['c'] for r in al})} cities; {sum(1 for r in al if r['pc'])} on sale", tables=[dict(title=None, rows=sel, total=len(al), pool=al)]))
@@ -387,6 +494,7 @@ def jc_brand(folder, bid, name, cap, only=None):
     # v1.14: every JointCommerce brand also gets its Weedmaps rows (brand-tagged, weedmaps-mi); same store+type+size+name deduped, JointCommerce = fallback
     _wm = wm_rows(name, WMSTRIP.get(name, re.escape(name)))
     if _wm: rows = merge_wm(uniq(rows), _wm)
+    rows = use_dutchie(rows, name, WMSTRIP.get(name, re.escape(name)))
     sel, al = deep_select(rows, cap)
     brands.append(dict(id=bid, name=name, source='JointCommerce + Weedmaps' if _wm else 'JointCommerce', headline=headline(al),
         stats=f"{len(al):,} listings at {len({r['s'] for r in al})} stores; {sum(1 for r in al if r['pc']):,} on sale ({m.get('med_skipped', 0)} medical-only menus skipped)", tables=[dict(title=None, rows=sel, total=len(al), pool=al)]))
@@ -427,6 +535,17 @@ BOT_ONLY = brands[_n0:]; del brands[_n0:]
 BOT_CHECKED = {b['name']: checked.pop(b['name']) for b in BOT_ONLY}
 
 # ---- emit ----
+if DUT_CHECKED and DUTR:   # Dec 18 2026: a brand that got Dutchie rows is as fresh as the Dutchie fetch
+    try:
+        _dd = checked_dt(DUT_CHECKED)
+        for _k in list(checked) + list(BOT_CHECKED):
+            if DSTAT.get(_k, {}).get('dutchie') or (_k == '710 Labs' and DSTAT.get('710 Labs (14g)', {}).get('dutchie')):
+                _cur = (checked | BOT_CHECKED)[_k]
+                if _dd > checked_dt(_cur):
+                    if _k in checked: checked[_k] = DUT_CHECKED
+                    else: BOT_CHECKED[_k] = DUT_CHECKED
+    except Exception as _e: print('WARNING: Dutchie checked time not used:', _e)
+for _k, _v in DSTAT.items(): print('  dutchie', _k, _v)
 dts = {k: checked_dt(v) for k, v in checked.items()}
 updated = fmt_et(min(dts.values()))
 spread = (max(dts.values()) - min(dts.values())).total_seconds() / 60
@@ -440,8 +559,9 @@ n = lambda x: (str(int(x)) if float(x) == int(x) else repr(round(float(x), 2)))
 dc = json.load(open(f'{OUT}/store_distances.json')) if os.path.exists(f'{OUT}/store_distances.json') else dict(stores={})
 MID = {'j': '/menus/', 'l': '/product/', 'w': ''}
 def split_url(u):
-    if len(u) > 2 and u[1] == ':' and u[0] in 'jlw':
+    if len(u) > 2 and u[1] == ':' and u[0] in 'jlwd':
         k = u[:2] + u[2:].split('/')[0]; rest = u[len(k):]
+        if u[0] == 'd': return k, rest.lstrip('/')      # Dec 18: Dutchie rows: tail '!https://dutchie.com/...' (Pages show a tail starting with ! as the full link)
         if u[0] == 'w': return k, ''
         if rest.startswith(MID[u[0]]) and len(rest) > len(MID[u[0]]): return k, rest[len(MID[u[0]]):]
         return k, '!' + rest.lstrip('/')
@@ -522,6 +642,7 @@ try:
         if 'q' in r: x['q'] = r['q']
         if r.get('src') == 'wm': x['src'] = 'wm'
         elif r.get('wm_price'): x['src'] = 'jc+wm'
+        if (r.get('u') or '').startswith('d:'): x['src'] = 'dutchie'
         x['_g'] = sgroup(r)
         return x
     _bd = dict(quality=QUALITY, updated=updated, generated=datetime.datetime.now(ET).isoformat(), types=types, stores=_bstores,

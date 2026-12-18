@@ -61,8 +61,9 @@ def main():
     def dut_l(x):
         lo = x.get('location') or {}; c = (lo.get('geometry') or {}).get('coordinates') or [None, None]
         return 'd:' + x['cName'], dict(name=x['name'], city=lo.get('city'), latitude=c[1], longitude=c[0], address=lo.get('ln1'), zip_code=lo.get('zipcode'))
+    def bloom_l(x): return x['key'], dict(name=x['name'], city=x.get('city'), latitude=x.get('latitude'), longitude=x.get('longitude'), address=x.get('address'), zip_code=x.get('zip_code'))
     def jc_l(x): return x['key'], dict(name=x['name'], city=x.get('city'), latitude=x.get('latitude'), longitude=x.get('longitude'), address=x.get('address'), zip_code=x.get('zip_code'))
-    for nm, rf, lf, conv in [('Dutchie', 'dutchie_rows.json', 'dutchie_listings.json', dut_l), ('Jane', 'jane_rows.json', 'jane_listings.json', jane_l), ('JointCommerce', 'jc_rows.json', 'jc_listings.json', jc_l)]:
+    for nm, rf, lf, conv in [('Dutchie', 'dutchie_rows.json', 'dutchie_listings.json', dut_l), ('Jane', 'jane_rows.json', 'jane_listings.json', jane_l), ('Bloom site', 'bloom_rows.json', 'bloom_listings.json', bloom_l), ('JointCommerce', 'jc_rows.json', 'jc_listings.json', jc_l)]:
         rf, lf = f'{HERE}/raw/{rf}', f'{HERE}/raw/{lf}'
         if not (os.path.exists(rf) and os.path.exists(lf) and time.time() - os.path.getmtime(rf) < 36 * 3600): continue
         remap = {}

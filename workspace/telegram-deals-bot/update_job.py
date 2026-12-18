@@ -28,6 +28,7 @@ BRANDS = {   # brand -> (folder, output files that feed the combined build / its
     'v1.9 brands (Cookies, Peak Extracts, Covert, Kiva, Wyld, Lost Farm)': ('brands19-mi', ['rows.json']),
     'v1.10 heady brands (19, Weedmaps)': ('heady-mi', ['rows.json']),
     'Weedmaps': ('weedmaps-mi', ['rows.json', 'listings.json', 'qty.json', 'osrm_cache.json']),   # Weedmaps menus (5 brands) + Joyology Dutchie counts, ~4-5 min
+    'Dutchie (Michigan stores)': ('dutchie-mi', ['rows.json', 'listings.json']),   # Dec 18 2026: Dutchie menus, main replacement for JointCommerce (25 min cap in run_all.sh)
 }
 SNAP = f'{W}/telegram-deals-bot/state/update_snapshot'
 

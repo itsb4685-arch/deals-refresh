@@ -1,0 +1,121 @@
+name: Refresh Michigan and Ohio Menus
+
+on:
+  schedule:
+    # Covers 8:00 AM and 5:00 PM America/New_York year-round (EST=UTC-5, EDT=UTC-4).
+    # The time-gate job checks TZ=America/New_York hour == 08 or 17 so only the two ET slots run.
+    - cron: '0 12,13,21,22 * * *'
+  workflow_dispatch:
+    inputs:
+      target:
+        description: 'Which menu(s) to refresh'
+        required: true
+        default: 'both'
+        type: choice
+        options:
+          - both
+          - mi
+          - oh
+
+concurrency:
+  group: deals-refresh
+  cancel-in-progress: false
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      run_mi: ${{ steps.check.outputs.run_mi }}
+      run_oh: ${{ steps.check.outputs.run_oh }}
+    steps:
+      - id: check
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            TARGET="${{ inputs.target }}"
+            echo "Manual dispatch (target=$TARGET)"
+            [ "$TARGET" = "both" ] || [ "$TARGET" = "mi" ] && echo "run_mi=true" >> "$GITHUB_OUTPUT" || echo "run_mi=false" >> "$GITHUB_OUTPUT"
+            [ "$TARGET" = "both" ] || [ "$TARGET" = "oh" ] && echo "run_oh=true" >> "$GITHUB_OUTPUT" || echo "run_oh=false" >> "$GITHUB_OUTPUT"
+          else
+            HR=$(TZ=America/New_York date +%H)
+            echo "Scheduled trigger at $(TZ=America/New_York date '+%Y-%m-%d %H:%M %Z') (hour=$HR)"
+            if [ "$HR" = "08" ] || [ "$HR" = "17" ]; then
+              echo "run_mi=true" >> "$GITHUB_OUTPUT"
+              echo "run_oh=true" >> "$GITHUB_OUTPUT"
+            else
+              echo "Skipping non-target DST slot"
+              echo "run_mi=false" >> "$GITHUB_OUTPUT"
+              echo "run_oh=false" >> "$GITHUB_OUTPUT"
+            fi
+          fi
+
+  refresh-michigan:
+    needs: gate
+    if: needs.gate.outputs.run_mi == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+      - name: Verify Chrome binary
+        run: |
+          which google-chrome || (sudo apt-get update && sudo apt-get install -y chromium-browser)
+          google-chrome --version || true
+      - name: Restore encrypted MI fallback cache
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache/mi_state.enc
+          key: mi-state-${{ github.run_id }}
+          restore-keys: |
+            mi-state-
+      - name: Run Michigan refresh and publish
+        env:
+          TELEGRAM_BOT_PASSWORD: ${{ secrets.TELEGRAM_BOT_PASSWORD }}
+          GH_TOKEN: ${{ secrets.GH_PUSH_TOKEN }}
+        run: bash scripts/run_mi.sh
+      - name: Save encrypted MI fallback cache
+        if: success()
+        uses: actions/cache/save@v4
+        with:
+          path: .cache/mi_state.enc
+          key: mi-state-${{ github.run_id }}
+
+  refresh-ohio:
+    needs: gate
+    if: needs.gate.outputs.run_oh == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+      - name: Verify Chrome binary
+        run: |
+          which google-chrome || (sudo apt-get update && sudo apt-get install -y chromium-browser)
+          google-chrome --version || true
+      - name: Restore encrypted OH fallback cache
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache/oh_state.enc
+          key: oh-state-${{ github.run_id }}
+          restore-keys: |
+            oh-state-
+      - name: Run Ohio refresh and publish
+        env:
+          TELEGRAM_BOT_PASSWORD: ${{ secrets.TELEGRAM_BOT_PASSWORD }}
+          GH_TOKEN: ${{ secrets.GH_PUSH_TOKEN }}
+        run: bash scripts/run_oh.sh
+      - name: Save encrypted OH fallback cache
+        if: success()
+        uses: actions/cache/save@v4
+        with:
+          path: .cache/oh_state.enc
+          key: oh-state-${{ github.run_id }}

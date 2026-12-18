@@ -1,0 +1,25 @@
+# Never commit decrypted menus, raw fetched HTML, secrets, or build artifacts
+__pycache__/
+*.pyc
+*.enc
+*.log
+*.tmp
+.cache/
+.venv*/
+menu-feed/
+menu-repo/
+bot_data.json
+deals.json
+rows.json
+final.json
+norm.json
+jcrows.json
+jcstores.json
+summary.json
+data.ts
+data_block.ts
+conc_block.ts
+dutchie_rows.json
+jane_rows.json
+jc_rows.json
+brand_counts.json

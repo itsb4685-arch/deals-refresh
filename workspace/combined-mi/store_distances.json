@@ -1,0 +1,7562 @@
+{
+ "origin": {
+  "label": "Downtown Monroe, MI (Monroe city centre)",
+  "lat": 41.9145037,
+  "lon": -83.3968252,
+  "source": "OpenStreetMap/Nominatim \"Monroe, Monroe County, Michigan\""
+ },
+ "stores": {
+  "j:bank-of-buds": {
+   "name": "Bank of Buds",
+   "city": "Mount Clemens",
+   "lat": 42.5929623,
+   "lon": -82.8594368,
+   "coord_source": "JointCommerce store page",
+   "miles": 62.2,
+   "minutes": 77
+  },
+  "j:bloomery-cannabis-mt-clemons": {
+   "name": "Bloomery Cannabis - Mt Clemons",
+   "city": "Mount Clemens",
+   "lat": 42.6001533,
+   "lon": -82.8740035,
+   "coord_source": "JointCommerce store page",
+   "miles": 63.3,
+   "minutes": 79
+  },
+  "j:bloomery-cannabis-new-buffalo": {
+   "name": "Bloomery Cannabis - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7719715,
+   "lon": -86.7301404,
+   "coord_source": "JointCommerce store page",
+   "miles": 206.0,
+   "minutes": 237
+  },
+  "l:king-of-budz-inkster": {
+   "name": "King Of Budz - Inkster",
+   "city": "Inkster",
+   "lat": 42.2891,
+   "lon": -83.3289,
+   "coord_source": "710 Labs shop page",
+   "miles": 30.9,
+   "minutes": 42
+  },
+  "j:nar-cannabis-monroe": {
+   "name": "NAR Cannabis - Monroe",
+   "city": "Monroe",
+   "lat": 41.883684,
+   "lon": -83.440425,
+   "coord_source": "JointCommerce store page",
+   "miles": 3.7,
+   "minutes": 6
+  },
+  "l:natures-remedy-ferndale": {
+   "name": "Nature's Remedy - Ferndale",
+   "city": "Ferndale",
+   "lat": 42.467,
+   "lon": -83.1264,
+   "coord_source": "710 Labs shop page",
+   "miles": 49.0,
+   "minutes": 63
+  },
+  "j:puff-cannabis-new-buffalo": {
+   "name": "PUFF Cannabis - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.777996,
+   "lon": -86.732646,
+   "coord_source": "JointCommerce store page",
+   "miles": 212.0,
+   "minutes": 236
+  },
+  "j:puff-cannabis-kalamazoo": {
+   "name": "PUFF Cannabis - Kalamazoo",
+   "city": "Kalamazoo",
+   "lat": 42.2476382,
+   "lon": -85.5597463,
+   "coord_source": "JointCommerce store page",
+   "miles": 135.7,
+   "minutes": 155
+  },
+  "j:puff-cannabis-traverse-city": {
+   "name": "PUFF Cannabis - Traverse City",
+   "city": "Traverse City",
+   "lat": 44.7451173,
+   "lon": -85.5959574,
+   "coord_source": "JointCommerce store page",
+   "miles": 277.6,
+   "minutes": 320
+  },
+  "l:bowdega-utica": {
+   "name": "Bowdega - Utica",
+   "city": "Utica",
+   "lat": 42.6291,
+   "lon": -83.0117,
+   "coord_source": "710 Labs shop page",
+   "miles": 65.5,
+   "minutes": 84
+  },
+  "j:house-of-dank-recreational-cannabis-monroe": {
+   "name": "House of Dank Recreational Cannabis - Monroe",
+   "city": "Monroe",
+   "lat": 41.885155,
+   "lon": -83.39243,
+   "coord_source": "JointCommerce store page",
+   "miles": 2.3,
+   "minutes": 7
+  },
+  "j:quality-roots-waterford": {
+   "name": "Quality Roots - Waterford",
+   "city": "Waterford",
+   "lat": 42.660919,
+   "lon": -83.437784,
+   "coord_source": "JointCommerce store page",
+   "miles": 56.2,
+   "minutes": 74
+  },
+  "l:jars-iron-river": {
+   "name": "JARS - Iron River",
+   "city": "Caspian",
+   "lat": 46.0684,
+   "lon": -88.6421,
+   "coord_source": "710 Labs shop page",
+   "miles": 548.8,
+   "minutes": 628
+  },
+  "j:king-of-budz-monroe": {
+   "name": "King of Budz - Monroe",
+   "city": "Monroe",
+   "lat": 41.881149,
+   "lon": -83.393757,
+   "coord_source": "JointCommerce store page",
+   "miles": 2.5,
+   "minutes": 7
+  },
+  "j:king-of-budz-new-buffalo": {
+   "name": "King of Budz - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7708144,
+   "lon": -86.728236,
+   "coord_source": "JointCommerce store page",
+   "miles": 205.8,
+   "minutes": 236
+  },
+  "j:king-of-budz-taylor": {
+   "name": "King of Budz - Taylor",
+   "city": "Taylor",
+   "lat": 42.1988286,
+   "lon": -83.237825,
+   "coord_source": "JointCommerce store page",
+   "miles": 23.7,
+   "minutes": 30
+  },
+  "j:timber-cannabis-co-new-buffalo": {
+   "name": "Timber Cannabis Co - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7640497,
+   "lon": -86.7945091,
+   "coord_source": "JointCommerce store page",
+   "miles": 209.5,
+   "minutes": 241
+  },
+  "j:backpack-boyz-monroe": {
+   "name": "Backpack Boyz - Monroe",
+   "city": "Monroe",
+   "lat": 41.8810351,
+   "lon": -83.3956481,
+   "coord_source": "JointCommerce store page",
+   "miles": 2.5,
+   "minutes": 7
+  },
+  "j:joyology-monroe": {
+   "name": "Joyology - Monroe",
+   "city": "Monroe",
+   "lat": 41.88686,
+   "lon": -83.392901,
+   "coord_source": "JointCommerce store page",
+   "miles": 2.2,
+   "minutes": 7
+  },
+  "j:cloud-cannabis-detroit": {
+   "name": "Cloud Cannabis - Detroit",
+   "city": "Detroit",
+   "lat": 42.39018985,
+   "lon": -82.93515641895988,
+   "coord_source": "JointCommerce store page",
+   "miles": 47.4,
+   "minutes": 63
+  },
+  "j:cloud-cannabis-downtown-fulton": {
+   "name": "Cloud Cannabis - Downtown Fulton",
+   "city": "Grand Rapids",
+   "lat": 42.963523450000004,
+   "lon": -85.68396565,
+   "coord_source": "JointCommerce store page",
+   "miles": 175.9,
+   "minutes": 196
+  },
+  "j:cloud-cannabis-gaylord": {
+   "name": "Cloud Cannabis - Gaylord",
+   "city": "Gaylord",
+   "lat": 45.023037,
+   "lon": -84.692578,
+   "coord_source": "JointCommerce store page",
+   "miles": 258.0,
+   "minutes": 276
+  },
+  "j:cloud-cannabis-grand-rapids-28th-street": {
+   "name": "Cloud Cannabis - Grand Rapids 28th Street",
+   "city": "Grand Rapids",
+   "lat": 42.91269008080808,
+   "lon": -85.64381280808081,
+   "coord_source": "JointCommerce store page",
+   "miles": 170.3,
+   "minutes": 192
+  },
+  "j:19001-us-12": {
+   "name": "19001 US-12",
+   "city": "New Buffalo",
+   "lat": 41.7741669,
+   "lon": -86.7790133,
+   "coord_source": "JointCommerce store page",
+   "miles": 209.0,
+   "minutes": 241
+  },
+  "j:the-cake-house-pleasant-ridge": {
+   "name": "The Cake House - Pleasant Ridge",
+   "city": "Pleasant Ridge",
+   "lat": 42.4745145,
+   "lon": -83.1350948,
+   "coord_source": "JointCommerce store page",
+   "miles": 50.0,
+   "minutes": 63
+  },
+  "j:da-plugg-cannabis-co": {
+   "name": "Da Plugg Cannabis Co",
+   "city": "Battle Creek",
+   "lat": 42.30381283,
+   "lon": -85.19913351,
+   "coord_source": "JointCommerce store page",
+   "miles": 116.9,
+   "minutes": 136
+  },
+  "j:joyology-mt-clemens": {
+   "name": "Joyology - Mt. Clemens",
+   "city": "Mount Clemens",
+   "lat": 42.6013378,
+   "lon": -82.8917824,
+   "coord_source": "JointCommerce store page",
+   "miles": 62.7,
+   "minutes": 83
+  },
+  "j:dacut-monroe": {
+   "name": "DACUT - Monroe",
+   "city": "Monroe",
+   "lat": 41.8867795,
+   "lon": -83.3963852,
+   "coord_source": "JointCommerce store page",
+   "miles": 2.1,
+   "minutes": 6
+  },
+  "j:levels-cannabis-grand-rapids": {
+   "name": "Levels Cannabis - Grand Rapids",
+   "city": "Grand Rapids",
+   "lat": 42.9337962,
+   "lon": -85.6666218,
+   "coord_source": "JointCommerce store page",
+   "miles": 172.9,
+   "minutes": 198
+  },
+  "j:timber-cannabis-co-sturgis": {
+   "name": "Timber Cannabis Co - Sturgis",
+   "city": "Sturgis",
+   "lat": 41.804869919999994,
+   "lon": -85.42850630000001,
+   "coord_source": "JointCommerce store page",
+   "miles": 130.7,
+   "minutes": 155
+  },
+  "j:gramz-cannabis-romeo": {
+   "name": "Gramz Cannabis - Romeo",
+   "city": "Romeo",
+   "lat": 42.8181308,
+   "lon": -82.9809899,
+   "coord_source": "JointCommerce store page",
+   "miles": 79.5,
+   "minutes": 100
+  },
+  "j:cloud-cannabis-cedar-springs": {
+   "name": "Cloud Cannabis - Cedar Springs",
+   "city": "Cedar Springs",
+   "lat": 43.22740635638201,
+   "lon": -85.55109265854328,
+   "coord_source": "JointCommerce store page",
+   "miles": 188.1,
+   "minutes": 214
+  },
+  "j:house-of-dank-recreational-cannabis-new-buffalo": {
+   "name": "House of Dank Recreational Cannabis - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7695268,
+   "lon": -86.7270454,
+   "coord_source": "JointCommerce store page",
+   "miles": 205.7,
+   "minutes": 236
+  },
+  "j:dreams-canna": {
+   "name": "Dreams Canna",
+   "city": "Southfield",
+   "lat": 42.5006661,
+   "lon": -83.2844989,
+   "coord_source": "JointCommerce store page",
+   "miles": 48.9,
+   "minutes": 64
+  },
+  "j:fire-creek-battle-creek": {
+   "name": "Fire Creek - Battle Creek",
+   "city": "Battle Creek",
+   "lat": 42.299429,
+   "lon": -85.173509,
+   "coord_source": "JointCommerce store page",
+   "miles": 115.2,
+   "minutes": 133
+  },
+  "j:puff-utica": {
+   "name": "PUFF - Utica",
+   "city": "Utica",
+   "lat": 42.62482158052943,
+   "lon": -83.03248146260748,
+   "coord_source": "JointCommerce store page",
+   "miles": 64.5,
+   "minutes": 81
+  },
+  "j:dispo-hazel-park": {
+   "name": "Dispo - Hazel Park",
+   "city": "Hazel Park",
+   "lat": 42.4612856122449,
+   "lon": -83.11033287755102,
+   "coord_source": "JointCommerce store page",
+   "miles": 47.7,
+   "minutes": 59
+  },
+  "j:jars-cannabis-iron-river": {
+   "name": "JARS Cannabis - Iron River",
+   "city": "Caspian",
+   "lat": 46.06843,
+   "lon": -88.642212,
+   "coord_source": "JointCommerce store page",
+   "miles": 548.8,
+   "minutes": 628
+  },
+  "j:cloud-cannabis-new-baltimore": {
+   "name": "Cloud Cannabis - New Baltimore",
+   "city": "New Baltimore",
+   "lat": 42.67785772727272,
+   "lon": -82.75151045454545,
+   "coord_source": "JointCommerce store page",
+   "miles": 71.4,
+   "minutes": 89
+  },
+  "j:cloud-cannabis-utica": {
+   "name": "Cloud Cannabis - Utica",
+   "city": "Utica",
+   "lat": 42.61993,
+   "lon": -83.03255,
+   "coord_source": "JointCommerce store page",
+   "miles": 62.6,
+   "minutes": 81
+  },
+  "j:timber-cannabis-co-muskegon": {
+   "name": "Timber Cannabis Co - Muskegon",
+   "city": "Muskegon",
+   "lat": 43.219526,
+   "lon": -86.251458,
+   "coord_source": "JointCommerce store page",
+   "miles": 212.9,
+   "minutes": 236
+  },
+  "j:gatsby-cannabis-co-battle-creek": {
+   "name": "Gatsby Cannabis Co. - Battle Creek",
+   "city": "Battle Creek",
+   "lat": 42.297881,
+   "lon": -85.0811109,
+   "coord_source": "JointCommerce store page",
+   "miles": 109.8,
+   "minutes": 127
+  },
+  "j:house-of-dank-recreational-cannabis-saginaw": {
+   "name": "House of Dank Recreational Cannabis - Saginaw",
+   "city": "Saginaw",
+   "lat": 43.41447,
+   "lon": -83.90416,
+   "coord_source": "JointCommerce store page",
+   "miles": 125.6,
+   "minutes": 141
+  },
+  "j:timber-cannabis-co": {
+   "name": "Timber Cannabis Co",
+   "city": "Grand Rapids",
+   "lat": 42.997691,
+   "lon": -85.684298,
+   "coord_source": "JointCommerce store page",
+   "miles": 176.1,
+   "minutes": 196
+  },
+  "j:herbana-ann-arbor": {
+   "name": "Herbana - Ann Arbor",
+   "city": "Ann Arbor",
+   "lat": 42.2725015,
+   "lon": -83.7500528,
+   "coord_source": "JointCommerce store page",
+   "miles": 40.3,
+   "minutes": 55
+  },
+  "j:quality-roots-madison-heights": {
+   "name": "Quality Roots - Madison Heights",
+   "city": "Madison Heights",
+   "lat": 42.53392,
+   "lon": -83.104846,
+   "coord_source": "JointCommerce store page",
+   "miles": 53.2,
+   "minutes": 65
+  },
+  "j:quality-roots-berkley": {
+   "name": "Quality Roots - Berkley",
+   "city": "Berkley",
+   "lat": 42.48857418367347,
+   "lon": -83.1989317755102,
+   "coord_source": "JointCommerce store page",
+   "miles": 47.4,
+   "minutes": 63
+  },
+  "j:mindright": {
+   "name": "MindRight",
+   "city": "New Baltimore",
+   "lat": 42.681155541370785,
+   "lon": -82.75226216284688,
+   "coord_source": "JointCommerce store page",
+   "miles": 71.7,
+   "minutes": 90
+  },
+  "j:joyology-lake-orion": {
+   "name": "Joyology - Lake Orion",
+   "city": "Auburn Hills",
+   "lat": 42.692769,
+   "lon": -83.234563,
+   "coord_source": "JointCommerce store page",
+   "miles": 69.9,
+   "minutes": 84
+  },
+  "j:olswell-cannabis-co-grand-rapids": {
+   "name": "Olswell Cannabis Co - Grand Rapids",
+   "city": "Grand Rapids",
+   "lat": 42.9122788,
+   "lon": -85.6188236,
+   "coord_source": "JointCommerce store page",
+   "miles": 169.1,
+   "minutes": 190
+  },
+  "j:dispo-whitmore-lake": {
+   "name": "Dispo - Whitmore Lake",
+   "city": "Whitmore Lake",
+   "lat": 42.3793949,
+   "lon": -83.7547061,
+   "coord_source": "JointCommerce store page",
+   "miles": 47.2,
+   "minutes": 59
+  },
+  "j:zaza-cannabis-co": {
+   "name": "Zaza Cannabis Co",
+   "city": "Detroit",
+   "lat": 42.3833381,
+   "lon": -83.2359069,
+   "coord_source": "JointCommerce store page",
+   "miles": 40.0,
+   "minutes": 53
+  },
+  "j:dacut-flint": {
+   "name": "DACUT - Flint",
+   "city": "Flint",
+   "lat": 43.00034324237067,
+   "lon": -83.65395537023055,
+   "coord_source": "JointCommerce store page",
+   "miles": 97.6,
+   "minutes": 112
+  },
+  "j:border-buds": {
+   "name": "Border Buds",
+   "city": "New Buffalo",
+   "lat": 41.768444,
+   "lon": -86.727345,
+   "coord_source": "JointCommerce store page",
+   "miles": 205.7,
+   "minutes": 236
+  },
+  "j:exotics-cannabis-ypsilanti": {
+   "name": "Exotics Cannabis - Ypsilanti",
+   "city": "Ypsilanti",
+   "lat": 42.248003232323235,
+   "lon": -83.64223424242424,
+   "coord_source": "JointCommerce store page",
+   "miles": 37.2,
+   "minutes": 50
+  },
+  "j:dacut-detroit": {
+   "name": "DACUT - Detroit",
+   "city": "Detroit",
+   "lat": 42.4190981,
+   "lon": -82.9877378,
+   "coord_source": "JointCommerce store page",
+   "miles": 46.3,
+   "minutes": 60
+  },
+  "j:eleven-cannabis-company": {
+   "name": "Eleven Cannabis Company",
+   "city": "Berkley",
+   "lat": 42.48922435,
+   "lon": -83.18973768,
+   "coord_source": "JointCommerce store page",
+   "miles": 47.9,
+   "minutes": 65
+  },
+  "j:gazzz-cannabis": {
+   "name": "Gazzz Cannabis",
+   "city": "Roseville",
+   "lat": 42.50012241,
+   "lon": -82.96567213,
+   "coord_source": "JointCommerce store page",
+   "miles": 56.9,
+   "minutes": 70
+  },
+  "j:exclusive-coldwater": {
+   "name": "Exclusive - Coldwater",
+   "city": "Coldwater",
+   "lat": 41.937795,
+   "lon": -84.976255,
+   "coord_source": "JointCommerce store page",
+   "miles": 86.0,
+   "minutes": 125
+  },
+  "j:fly-shifter": {
+   "name": "Fly Shifter",
+   "city": "Detroit",
+   "lat": 42.4474436,
+   "lon": -83.0401745,
+   "coord_source": "JointCommerce store page",
+   "miles": 47.2,
+   "minutes": 63
+  },
+  "j:gatsby-cannabis-co-royal-oak": {
+   "name": "Gatsby Cannabis Co. - Royal Oak",
+   "city": "Royal Oak",
+   "lat": 42.5381549,
+   "lon": -83.1785109,
+   "coord_source": "JointCommerce store page",
+   "miles": 56.1,
+   "minutes": 72
+  },
+  "j:puff-bay-city": {
+   "name": "PUFF - Bay City",
+   "city": "Bay City",
+   "lat": 43.61774108952867,
+   "lon": -83.8687043000586,
+   "coord_source": "JointCommerce store page",
+   "miles": 143.4,
+   "minutes": 163
+  },
+  "j:puff-kalamazoo": {
+   "name": "PUFF - Kalamazoo",
+   "city": "Kalamazoo",
+   "lat": 42.247840333333336,
+   "lon": -85.56012966666667,
+   "coord_source": "JointCommerce store page",
+   "miles": 135.7,
+   "minutes": 154
+  },
+  "j:puff-river-rouge": {
+   "name": "PUFF - River Rouge",
+   "city": "River Rouge",
+   "lat": 42.2621755,
+   "lon": -83.1370831,
+   "coord_source": "JointCommerce store page",
+   "miles": 32.7,
+   "minutes": 43
+  },
+  "j:puff-cannabis-monroe": {
+   "name": "PUFF Cannabis - Monroe",
+   "city": "Monroe",
+   "lat": 41.8852842,
+   "lon": -83.3902638,
+   "coord_source": "JointCommerce store page",
+   "miles": 2.4,
+   "minutes": 8
+  },
+  "j:puff-cannabis-river-rouge": {
+   "name": "PUFF Cannabis - River Rouge",
+   "city": "River Rouge",
+   "lat": 42.2622456,
+   "lon": -83.1370493,
+   "coord_source": "JointCommerce store page",
+   "miles": 32.7,
+   "minutes": 43
+  },
+  "j:puff-cannabis-madison-heights": {
+   "name": "PUFF Cannabis - Madison Heights",
+   "city": "Madison Heights",
+   "lat": 42.5117497,
+   "lon": -83.1068986,
+   "coord_source": "JointCommerce store page",
+   "miles": 51.5,
+   "minutes": 64
+  },
+  "j:house-of-dank-cannabis-company-fort-st": {
+   "name": "House of Dank Cannabis Company - Fort St",
+   "city": "Detroit",
+   "lat": 42.2639682,
+   "lon": -83.1662819,
+   "coord_source": "JointCommerce store page",
+   "miles": 29.7,
+   "minutes": 37
+  },
+  "j:house-of-dank-cannabis-company-grand-rapids": {
+   "name": "House of Dank Cannabis Company - Grand Rapids",
+   "city": "Grand Rapids",
+   "lat": 42.9161021,
+   "lon": -85.5827315,
+   "coord_source": "JointCommerce store page",
+   "miles": 167.8,
+   "minutes": 187
+  },
+  "j:backpack-boyz-detroit": {
+   "name": "Backpack Boyz - Detroit",
+   "city": "Detroit",
+   "lat": 42.447435,
+   "lon": -83.039846,
+   "coord_source": "JointCommerce store page",
+   "miles": 47.2,
+   "minutes": 63
+  },
+  "j:weed-mart-hamtramck": {
+   "name": "Weed Mart - Hamtramck",
+   "city": "Hamtramck",
+   "lat": 42.4032752,
+   "lon": -83.0625704,
+   "coord_source": "JointCommerce store page",
+   "miles": 43.1,
+   "minutes": 56
+  },
+  "w:joyology-of-monroe": {
+   "name": "Trap Stars - Monroe",
+   "city": "Monroe",
+   "lat": 41.88664,
+   "lon": -83.39483,
+   "coord_source": "Weedmaps listing",
+   "miles": 2.1,
+   "minutes": 6
+  },
+  "w:puff-new-buffalo-recreation-21": {
+   "name": "PUFF New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.777997,
+   "lon": -86.732646,
+   "coord_source": "Weedmaps listing",
+   "miles": 212.0,
+   "minutes": 236
+  },
+  "w:the-wellflower-ypsilanti": {
+   "name": "Exotics Cannabis - Ypsilanti",
+   "city": "Ypsilanti",
+   "lat": 42.24827,
+   "lon": -83.64124,
+   "coord_source": "Weedmaps listing",
+   "miles": 37.1,
+   "minutes": 49
+  },
+  "w:dacut-monroe": {
+   "name": "DACUT - Monroe",
+   "city": "Monroe",
+   "lat": 41.886495,
+   "lon": -83.396619,
+   "coord_source": "Weedmaps listing",
+   "miles": 2.1,
+   "minutes": 6
+  },
+  "w:exotics-cannabis-1": {
+   "name": "Exotics Cannabis - Saginaw",
+   "city": "Saginaw",
+   "lat": 43.422148,
+   "lon": -83.9708,
+   "coord_source": "Weedmaps listing",
+   "miles": 129.9,
+   "minutes": 147
+  },
+  "w:bowdega": {
+   "name": "BOWDEGA UTICA",
+   "city": "Utica",
+   "lat": 42.629119,
+   "lon": -83.011679,
+   "coord_source": "Weedmaps listing",
+   "miles": 65.5,
+   "minutes": 84
+  },
+  "w:dispo-new-buffalo": {
+   "name": "Dispo New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.769304,
+   "lon": -86.786487,
+   "coord_source": "Weedmaps listing",
+   "miles": 209.0,
+   "minutes": 241
+  },
+  "w:top-cannabis-outlet-1": {
+   "name": "Top Cannabis Outlet - Saginaw",
+   "city": "Saginaw",
+   "lat": 43.451042,
+   "lon": -83.897161,
+   "coord_source": "Weedmaps listing",
+   "miles": 127.5,
+   "minutes": 142
+  },
+  "w:premier-cannabis-company": {
+   "name": "Premier Cannabis Saginaw West",
+   "city": "Saginaw",
+   "lat": 43.41519,
+   "lon": -83.976685,
+   "coord_source": "Weedmaps listing",
+   "miles": 129.8,
+   "minutes": 146
+  },
+  "w:premier-provisioning-saginaw": {
+   "name": "Premier Cannabis Saginaw",
+   "city": "Saginaw",
+   "lat": 43.428687,
+   "lon": -83.93046,
+   "coord_source": "Weedmaps listing",
+   "miles": 127.5,
+   "minutes": 143
+  },
+  "w:the-cake-house-detroit": {
+   "name": "The Cake House - Detroit",
+   "city": "Detroit",
+   "lat": 42.44414,
+   "lon": -83.18131,
+   "coord_source": "Weedmaps listing",
+   "miles": 45.2,
+   "minutes": 61
+  },
+  "w:space-station-cannabis": {
+   "name": "Space Station Cannabis",
+   "city": "White Pigeon",
+   "lat": 41.79445,
+   "lon": -85.65979,
+   "coord_source": "Weedmaps listing",
+   "miles": 142.8,
+   "minutes": 169
+  },
+  "w:gramz-cannabis-romeo": {
+   "name": "Gramz Cannabis - Romeo",
+   "city": "Bruce Township",
+   "lat": 42.818033,
+   "lon": -82.981052,
+   "coord_source": "Weedmaps listing",
+   "miles": 79.5,
+   "minutes": 100
+  },
+  "w:primitiv-niles": {
+   "name": "Primitiv - Niles",
+   "city": "Niles",
+   "lat": 41.813112,
+   "lon": -86.248559,
+   "coord_source": "Weedmaps listing",
+   "miles": 175.3,
+   "minutes": 207
+  },
+  "w:quality-roots-monroe": {
+   "name": "Quality Roots Monroe",
+   "city": "Monroe",
+   "lat": 41.90586,
+   "lon": -83.4061,
+   "coord_source": "Weedmaps listing",
+   "miles": 0.9,
+   "minutes": 3
+  },
+  "w:the-jazz-club": {
+   "name": "The Jazz Cannabis Club",
+   "city": "Detroit",
+   "lat": 42.413359,
+   "lon": -83.276411,
+   "coord_source": "Weedmaps listing",
+   "miles": 45.6,
+   "minutes": 57
+  },
+  "w:the-jazz-club-lapeer": {
+   "name": "The Jazz Club - Lapeer",
+   "city": "Lapeer",
+   "lat": 43.05017,
+   "lon": -83.29277,
+   "coord_source": "Weedmaps listing",
+   "miles": 96.3,
+   "minutes": 124
+  },
+  "w:puff-cannabis-company-1": {
+   "name": "PUFF Sturgis",
+   "city": "Sturgis",
+   "lat": 41.77656,
+   "lon": -85.42617,
+   "coord_source": "Weedmaps listing",
+   "miles": 128.9,
+   "minutes": 153
+  },
+  "w:pure-canna": {
+   "name": "Canna Plug",
+   "city": "Lansing",
+   "lat": 42.670909,
+   "lon": -84.537535,
+   "coord_source": "Weedmaps listing",
+   "miles": 103.8,
+   "minutes": 117
+  },
+  "w:dacut-east-detroit": {
+   "name": "DACUT",
+   "city": "Detroit",
+   "lat": 42.418838,
+   "lon": -82.987668,
+   "coord_source": "Weedmaps listing",
+   "miles": 46.3,
+   "minutes": 60
+  },
+  "w:lightsky-farms": {
+   "name": "LightSky Farms",
+   "city": "Burton",
+   "lat": 42.97561,
+   "lon": -83.650585,
+   "coord_source": "Weedmaps listing",
+   "miles": 84.0,
+   "minutes": 110
+  },
+  "w:gazzz": {
+   "name": "GAZZZ Cannabis Co",
+   "city": "Roseville",
+   "lat": 42.49994,
+   "lon": -82.965662,
+   "coord_source": "Weedmaps listing",
+   "miles": 56.9,
+   "minutes": 70
+  },
+  "w:puff-utica-macomb-county": {
+   "name": "PUFF Utica",
+   "city": "Utica",
+   "lat": 42.624958,
+   "lon": -83.032818,
+   "coord_source": "Weedmaps listing",
+   "miles": 64.5,
+   "minutes": 81
+  },
+  "j:puff-cannabis-centerline": {
+   "name": "PUFF Cannabis - Centerline",
+   "city": "Center Line",
+   "lat": 42.4884551,
+   "lon": -83.0339023,
+   "coord_source": "JointCommerce store page",
+   "miles": 53.9,
+   "minutes": 67
+  },
+  "j:leaf-and-bud-detroit": {
+   "name": "Leaf and Bud - Detroit",
+   "city": "Detroit",
+   "lat": 42.396064,
+   "lon": -83.13762,
+   "coord_source": "JointCommerce store page",
+   "miles": 42.7,
+   "minutes": 54
+  },
+  "j:urb-cannabis-monroe-rec": {
+   "name": "URB Cannabis - Monroe (Rec)",
+   "city": "Monroe",
+   "lat": 41.88246,
+   "lon": -83.39571,
+   "coord_source": "JointCommerce store page",
+   "miles": 2.4,
+   "minutes": 7
+  },
+  "j:stoney-leaf": {
+   "name": "Stoney Leaf",
+   "city": "Detroit",
+   "lat": 42.423089,
+   "lon": -83.038151,
+   "coord_source": "JointCommerce store page",
+   "miles": 45.5,
+   "minutes": 59
+  },
+  "j:urb-cannabis-flint-mt-morris": {
+   "name": "URB Cannabis - Flint Mt Morris",
+   "city": "Flint",
+   "lat": 43.06121171,
+   "lon": -83.75792216,
+   "coord_source": "JointCommerce store page",
+   "miles": 98.5,
+   "minutes": 112
+  },
+  "j:the-flower-bowl-west-warren": {
+   "name": "The Flower Bowl - West Warren",
+   "city": "Detroit",
+   "lat": 42.3428992,
+   "lon": -83.2323578,
+   "coord_source": "JointCommerce store page",
+   "miles": 37.1,
+   "minutes": 49
+  },
+  "j:cannabis-club-new-buffalo": {
+   "name": "Cannabis Club - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7634271,
+   "lon": -86.7243556,
+   "coord_source": "JointCommerce store page",
+   "miles": 205.2,
+   "minutes": 235
+  },
+  "j:smok-cannabis": {
+   "name": "Smok Cannabis",
+   "city": "Flint",
+   "lat": 43.0034409,
+   "lon": -83.6532524,
+   "coord_source": "JointCommerce store page",
+   "miles": 97.4,
+   "minutes": 112
+  },
+  "j:california-michigan-cannabis-company": {
+   "name": "California Michigan Cannabis Company",
+   "city": "Montgomery",
+   "lat": 41.7825503,
+   "lon": -84.931941,
+   "coord_source": "JointCommerce store page",
+   "miles": 112.3,
+   "minutes": 140
+  },
+  "j:top-cannabis-outlet-saginaw": {
+   "name": "Top Cannabis Outlet - Saginaw",
+   "city": "Saginaw",
+   "lat": 43.451036,
+   "lon": -83.8971801,
+   "coord_source": "JointCommerce store page",
+   "miles": 127.5,
+   "minutes": 142
+  },
+  "j:light-em-up-cannabis": {
+   "name": "Light Em Up Cannabis",
+   "city": "Detroit",
+   "lat": 42.3441051,
+   "lon": -83.1284126,
+   "coord_source": "JointCommerce store page",
+   "miles": 37.5,
+   "minutes": 50
+  },
+  "j:cannavibes-emporium": {
+   "name": "CannaVibes Emporium",
+   "city": "Battle Creek",
+   "lat": 42.31935035,
+   "lon": -85.20833956203829,
+   "coord_source": "JointCommerce store page",
+   "miles": 116.8,
+   "minutes": 137
+  },
+  "j:green-pharm-bay-city": {
+   "name": "Green Pharm - Bay City",
+   "city": "Bay City",
+   "lat": 43.6010661,
+   "lon": -83.9155692,
+   "coord_source": "JointCommerce store page",
+   "miles": 139.9,
+   "minutes": 156
+  },
+  "j:18300-us-12": {
+   "name": "18300 US-12",
+   "city": "New Buffalo",
+   "lat": 41.7892794,
+   "lon": -86.7564077,
+   "coord_source": "JointCommerce store page",
+   "miles": 212.6,
+   "minutes": 238
+  },
+  "j:bowz-dispensary": {
+   "name": "Bowz Dispensary",
+   "city": "Riverview",
+   "lat": 42.1558027,
+   "lon": -83.2117773,
+   "coord_source": "JointCommerce store page",
+   "miles": 21.9,
+   "minutes": 30
+  },
+  "j:hyde-cannabis-detroit": {
+   "name": "Hyde Cannabis - Detroit",
+   "city": "Detroit",
+   "lat": 42.4479486,
+   "lon": -83.0239422,
+   "coord_source": "JointCommerce store page",
+   "miles": 46.9,
+   "minutes": 63
+  },
+  "j:bazonzoes-walled-lake": {
+   "name": "Bazonzoes - Walled Lake",
+   "city": "Walled Lake",
+   "lat": 42.5394278,
+   "lon": -83.4662097,
+   "coord_source": "JointCommerce store page",
+   "miles": 48.3,
+   "minutes": 60
+  },
+  "j:ascend-cannabis-battle-creek": {
+   "name": "Ascend Cannabis - Battle Creek",
+   "city": "Battle Creek",
+   "lat": 42.2606048,
+   "lon": -85.1783218,
+   "coord_source": "JointCommerce store page",
+   "miles": 116.5,
+   "minutes": 135
+  },
+  "j:ascend-cannabis-detroit": {
+   "name": "Ascend Cannabis - Detroit",
+   "city": "Detroit",
+   "lat": 42.4255754,
+   "lon": -83.2812492,
+   "coord_source": "JointCommerce store page",
+   "miles": 46.4,
+   "minutes": 60
+  },
+  "j:ascend-cannabis-grand-rapids-century-ave": {
+   "name": "Ascend Cannabis - Grand Rapids - Century Ave",
+   "city": "Grand Rapids",
+   "lat": 42.9538318,
+   "lon": -85.6734844,
+   "coord_source": "JointCommerce store page",
+   "miles": 175.6,
+   "minutes": 195
+  },
+  "j:ascend-cannabis-grand-rapids-scribner-ave": {
+   "name": "Ascend Cannabis - Grand Rapids / Scribner Ave",
+   "city": "Grand Rapids",
+   "lat": 42.9879154,
+   "lon": -85.6761136,
+   "coord_source": "JointCommerce store page",
+   "miles": 175.2,
+   "minutes": 194
+  },
+  "j:31-cannabis-grand-haven": {
+   "name": "31 Cannabis - Grand Haven",
+   "city": "Grand Haven",
+   "lat": 43.0497612,
+   "lon": -86.22106579999999,
+   "coord_source": "JointCommerce store page",
+   "miles": 206.9,
+   "minutes": 233
+  },
+  "j:blow-new-buffalo": {
+   "name": "Blow New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.760487,
+   "lon": -86.799438,
+   "coord_source": "JointCommerce store page",
+   "miles": 209.4,
+   "minutes": 242
+  },
+  "j:levels-cannabis-new-buffalo": {
+   "name": "Levels Cannabis - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7781046,
+   "lon": -86.729232,
+   "coord_source": "JointCommerce store page",
+   "miles": 212.2,
+   "minutes": 237
+  },
+  "j:quality-roots-battle-creek": {
+   "name": "Quality Roots - Battle Creek",
+   "city": "Battle Creek",
+   "lat": 42.309979,
+   "lon": -85.135093,
+   "coord_source": "JointCommerce store page",
+   "miles": 112.5,
+   "minutes": 130
+  },
+  "j:pure-cannabis-oxford": {
+   "name": "Pure Cannabis - Oxford",
+   "city": "Oxford",
+   "lat": 42.8154875,
+   "lon": -83.251133,
+   "coord_source": "JointCommerce store page",
+   "miles": 78.2,
+   "minutes": 98
+  },
+  "j:craft-leaf": {
+   "name": "Craft Leaf",
+   "city": "Coldwater",
+   "lat": 41.9268279,
+   "lon": -85.0188443,
+   "coord_source": "JointCommerce store page",
+   "miles": 88.9,
+   "minutes": 130
+  },
+  "j:high-society-new-buffalo": {
+   "name": "High Society - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7719755,
+   "lon": -86.783197,
+   "coord_source": "JointCommerce store page",
+   "miles": 208.7,
+   "minutes": 240
+  },
+  "j:premier-cannabis-saginaw-east": {
+   "name": "Premier Cannabis - Saginaw East",
+   "city": "Saginaw",
+   "lat": 43.42868,
+   "lon": -83.93043,
+   "coord_source": "JointCommerce store page",
+   "miles": 127.5,
+   "minutes": 143
+  },
+  "j:the-plug-new-buffalo": {
+   "name": "The Plug - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7746099,
+   "lon": -86.7796352,
+   "coord_source": "JointCommerce store page",
+   "miles": 209.0,
+   "minutes": 241
+  },
+  "j:high-society-birch-run": {
+   "name": "High Society - Birch Run",
+   "city": "Birch Run",
+   "lat": 43.2469585,
+   "lon": -83.7702571,
+   "coord_source": "JointCommerce store page",
+   "miles": 111.8,
+   "minutes": 126
+  },
+  "j:high-society-lenox": {
+   "name": "High Society - Lenox",
+   "city": "New Haven",
+   "lat": 42.7475783,
+   "lon": -82.77498,
+   "coord_source": "JointCommerce store page",
+   "miles": 74.6,
+   "minutes": 92
+  },
+  "j:american-grown-tawas": {
+   "name": "American Grown - Tawas",
+   "city": "East Tawas",
+   "lat": 44.2927494,
+   "lon": -83.44682256,
+   "coord_source": "JointCommerce store page",
+   "miles": 207.8,
+   "minutes": 245
+  },
+  "j:antidote-dispensary-inkster": {
+   "name": "Antidote Dispensary - Inkster",
+   "city": "Inkster",
+   "lat": 42.2958338,
+   "lon": -83.2955267,
+   "coord_source": "JointCommerce store page",
+   "miles": 32.8,
+   "minutes": 46
+  },
+  "j:green-acres-cannabis-detroit-8-mile": {
+   "name": "Green Acres Cannabis - Detroit 8 Mile",
+   "city": "Detroit",
+   "lat": 42.4434739,
+   "lon": -83.2404373,
+   "coord_source": "JointCommerce store page",
+   "miles": 44.4,
+   "minutes": 59
+  },
+  "j:green-acres-cannabis-ecorse": {
+   "name": "Green Acres Cannabis - Ecorse",
+   "city": "Ecorse",
+   "lat": 42.2443781,
+   "lon": -83.1580765,
+   "coord_source": "JointCommerce store page",
+   "miles": 29.8,
+   "minutes": 38
+  },
+  "j:green-acres-wellness-center-inkster": {
+   "name": "Green Acres Wellness Center - Inkster",
+   "city": "Inkster",
+   "lat": 42.3008252,
+   "lon": -83.3107174,
+   "coord_source": "JointCommerce store page",
+   "miles": 32.8,
+   "minutes": 45
+  },
+  "j:herbana-haslett": {
+   "name": "Herbana - Haslett",
+   "city": "Haslett",
+   "lat": 42.7465139,
+   "lon": -84.4268706,
+   "coord_source": "JointCommerce store page",
+   "miles": 102.3,
+   "minutes": 120
+  },
+  "j:herbana-kalamazoo-rec": {
+   "name": "Herbana - Kalamazoo (Rec)",
+   "city": "Kalamazoo",
+   "lat": 42.2811023,
+   "lon": -85.6227172,
+   "coord_source": "JointCommerce store page",
+   "miles": 140.2,
+   "minutes": 164
+  },
+  "j:herbana-lansing": {
+   "name": "Herbana - Lansing",
+   "city": "Lansing",
+   "lat": 42.740967,
+   "lon": -84.578749,
+   "coord_source": "JointCommerce store page",
+   "miles": 109.1,
+   "minutes": 125
+  },
+  "j:high-society-east-lansing": {
+   "name": "High Society - East Lansing",
+   "city": "East Lansing",
+   "lat": 42.74952742,
+   "lon": -84.44816173,
+   "coord_source": "JointCommerce store page",
+   "miles": 103.4,
+   "minutes": 122
+  },
+  "j:high-society-mount-pleasant": {
+   "name": "High Society - Mount Pleasant",
+   "city": "Mount Pleasant",
+   "lat": 43.6069166,
+   "lon": -84.768141,
+   "coord_source": "JointCommerce store page",
+   "miles": 172.3,
+   "minutes": 191
+  },
+  "j:levels-cannabis-sturgis": {
+   "name": "Levels Cannabis - Sturgis",
+   "city": "Sturgis",
+   "lat": 41.7871407,
+   "lon": -85.4290085,
+   "coord_source": "JointCommerce store page",
+   "miles": 129.5,
+   "minutes": 153
+  },
+  "j:premier-cannabis-saginaw-west": {
+   "name": "Premier Cannabis - Saginaw West",
+   "city": "Saginaw",
+   "lat": 43.4152509,
+   "lon": -83.9767242,
+   "coord_source": "JointCommerce store page",
+   "miles": 129.8,
+   "minutes": 146
+  },
+  "j:smilez-allegan": {
+   "name": "Smilez - Allegan",
+   "city": "Allegan",
+   "lat": 42.5288598,
+   "lon": -85.8484695,
+   "coord_source": "JointCommerce store page",
+   "miles": 155.6,
+   "minutes": 188
+  },
+  "j:the-dude-abides-constantine-rec": {
+   "name": "The Dude Abides - Constantine (Rec)",
+   "city": "Constantine",
+   "lat": 41.8438298,
+   "lon": -85.670597,
+   "coord_source": "JointCommerce store page",
+   "miles": 145.8,
+   "minutes": 174
+  },
+  "j:mango-cannabis-new-buffalo": {
+   "name": "Mango Cannabis - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7997236,
+   "lon": -86.7007373,
+   "coord_source": "JointCommerce store page",
+   "miles": 210.7,
+   "minutes": 235
+  },
+  "j:dealz-cannabis-collective": {
+   "name": "Dealz Cannabis Collective",
+   "city": "Crystal Falls",
+   "lat": 46.062473,
+   "lon": -88.338152,
+   "coord_source": "JointCommerce store page",
+   "miles": 538.4,
+   "minutes": 605
+  },
+  "j:supergood": {
+   "name": "Supergood",
+   "city": "Grand Haven",
+   "lat": 43.042247,
+   "lon": -86.214162,
+   "coord_source": "JointCommerce store page",
+   "miles": 207.9,
+   "minutes": 235
+  },
+  "j:supergood-pentwater": {
+   "name": "Supergood - Pentwater",
+   "city": "Pentwater",
+   "lat": 43.7611585,
+   "lon": -86.3889759,
+   "coord_source": "JointCommerce store page",
+   "miles": 252.3,
+   "minutes": 275
+  },
+  "j:happy-daze-mt-pleasant": {
+   "name": "Happy Daze - Mt Pleasant",
+   "city": "Mount Pleasant",
+   "lat": 43.6113421,
+   "lon": -84.7660371,
+   "coord_source": "JointCommerce store page",
+   "miles": 173.3,
+   "minutes": 192
+  },
+  "j:eden-east-garden": {
+   "name": "Eden East Garden",
+   "city": "Adrian",
+   "lat": 41.89306,
+   "lon": -84.01059,
+   "coord_source": "JointCommerce store page",
+   "miles": 34.9,
+   "minutes": 58
+  },
+  "j:jars-cannabis-ann-arbor": {
+   "name": "JARS Cannabis - Ann Arbor",
+   "city": "Ypsilanti",
+   "lat": 42.244974,
+   "lon": -83.658666,
+   "coord_source": "JointCommerce store page",
+   "miles": 37.1,
+   "minutes": 49
+  },
+  "j:jars-cannabis-center-line": {
+   "name": "JARS Cannabis - Center Line",
+   "city": "Center Line",
+   "lat": 42.4897955,
+   "lon": -83.0337757,
+   "coord_source": "JointCommerce store page",
+   "miles": 54.0,
+   "minutes": 67
+  },
+  "j:jars-cannabis-chesterfieldnew-baltimore": {
+   "name": "JARS Cannabis - Chesterfield/New Baltimore",
+   "city": "New Baltimore",
+   "lat": 42.680015,
+   "lon": -82.829927,
+   "coord_source": "JointCommerce store page",
+   "miles": 69.0,
+   "minutes": 85
+  },
+  "j:vibe-the-ultimate-cannabis-experience": {
+   "name": "Vibe - The Ultimate Cannabis Experience",
+   "city": "Inkster",
+   "lat": 42.3109812,
+   "lon": -83.3292967,
+   "coord_source": "JointCommerce store page",
+   "miles": 32.6,
+   "minutes": 45
+  },
+  "j:smilez-burton": {
+   "name": "Smilez - Burton",
+   "city": "Burton",
+   "lat": 43.0322858,
+   "lon": -83.6283861,
+   "coord_source": "JointCommerce store page",
+   "miles": 99.8,
+   "minutes": 116
+  },
+  "j:house-of-dank-cannabis-company-ypsilanti": {
+   "name": "House of Dank Cannabis Company - Ypsilanti",
+   "city": "Ypsilanti",
+   "lat": 42.24009,
+   "lon": -83.59791,
+   "coord_source": "JointCommerce store page",
+   "miles": 34.8,
+   "minutes": 47
+  },
+  "j:house-of-dank-recreational-cannabis-ann-arbor": {
+   "name": "House of Dank Recreational Cannabis - Ann Arbor",
+   "city": "Ann Arbor",
+   "lat": 42.2822013,
+   "lon": -83.7851789,
+   "coord_source": "JointCommerce store page",
+   "miles": 41.3,
+   "minutes": 54
+  },
+  "j:house-of-dank-recreational-cannabis-kalamazoo": {
+   "name": "House of Dank Recreational Cannabis - Kalamazoo",
+   "city": "Kalamazoo",
+   "lat": 42.2709905,
+   "lon": -85.5313586,
+   "coord_source": "JointCommerce store page",
+   "miles": 133.7,
+   "minutes": 153
+  },
+  "j:elevated-exotics-menominee": {
+   "name": "Elevated Exotics - Menominee",
+   "city": "Menominee",
+   "lat": 45.11721398,
+   "lon": -87.61516819,
+   "coord_source": "JointCommerce store page",
+   "miles": 514.0,
+   "minutes": 575
+  },
+  "j:riverside-provisioning-grayling": {
+   "name": "Riverside Provisioning - Grayling",
+   "city": "Grayling",
+   "lat": 44.69223,
+   "lon": -84.84631,
+   "coord_source": "JointCommerce store page",
+   "miles": 238.3,
+   "minutes": 259
+  },
+  "j:elevated-exotics": {
+   "name": "Elevated Exotics",
+   "city": "New Buffalo",
+   "lat": 41.765208,
+   "lon": -86.790258,
+   "coord_source": "JointCommerce store page",
+   "miles": 209.4,
+   "minutes": 241
+  },
+  "j:supergood-new-buffalo": {
+   "name": "Supergood - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7655325,
+   "lon": -86.7919311,
+   "coord_source": "JointCommerce store page",
+   "miles": 209.4,
+   "minutes": 241
+  },
+  "j:herbology-cannabis-co-coldwater": {
+   "name": "Herbology Cannabis Co. - Coldwater",
+   "city": "Coldwater",
+   "lat": 41.9342506,
+   "lon": -84.9639717,
+   "coord_source": "JointCommerce store page",
+   "miles": 85.3,
+   "minutes": 123
+  },
+  "j:krewe-cannabis-co": {
+   "name": "Krewe Cannabis Co",
+   "city": "Benton Harbor",
+   "lat": 42.07438,
+   "lon": -86.41767,
+   "coord_source": "JointCommerce store page",
+   "miles": 184.2,
+   "minutes": 207
+  },
+  "j:green-eden": {
+   "name": "Green Eden",
+   "city": "Portage",
+   "lat": 42.212368,
+   "lon": -85.588713,
+   "coord_source": "JointCommerce store page",
+   "miles": 139.0,
+   "minutes": 160
+  },
+  "j:the-flower-bowl-new-buffalo": {
+   "name": "The Flower Bowl - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7985188,
+   "lon": -86.6996895,
+   "coord_source": "JointCommerce store page",
+   "miles": 210.7,
+   "minutes": 235
+  },
+  "j:the-mint-cannabis-coldwater": {
+   "name": "The Mint Cannabis - Coldwater",
+   "city": "Coldwater",
+   "lat": 41.936395,
+   "lon": -84.968815,
+   "coord_source": "JointCommerce store page",
+   "miles": 85.6,
+   "minutes": 124
+  },
+  "j:muha-meds-detroit": {
+   "name": "Muha Meds  - Detroit",
+   "city": "Detroit",
+   "lat": 42.415903,
+   "lon": -82.937824,
+   "coord_source": "JointCommerce store page",
+   "miles": 47.3,
+   "minutes": 59
+  },
+  "j:green-pharm-camden": {
+   "name": "Green Pharm Camden",
+   "city": "Camden",
+   "lat": 41.751769,
+   "lon": -84.751432,
+   "coord_source": "JointCommerce store page",
+   "miles": 98.2,
+   "minutes": 122
+  },
+  "j:lume-cannabis-co-oxford": {
+   "name": "Lume Cannabis Co. - Oxford",
+   "city": "Oxford",
+   "lat": 42.8151903,
+   "lon": -83.2522215,
+   "coord_source": "JointCommerce store page",
+   "miles": 78.2,
+   "minutes": 97
+  },
+  "j:muha-meds-ypsilanti": {
+   "name": "Muha Meds - Ypsilanti",
+   "city": "Ypsilanti",
+   "lat": 42.241306098662115,
+   "lon": -83.61759483215644,
+   "coord_source": "JointCommerce store page",
+   "miles": 35.6,
+   "minutes": 47
+  },
+  "j:the-cake-house-lansing": {
+   "name": "The Cake House - Lansing",
+   "city": "Lansing",
+   "lat": 42.6833079,
+   "lon": -84.5474895,
+   "coord_source": "JointCommerce store page",
+   "miles": 104.8,
+   "minutes": 119
+  },
+  "j:the-house-of-mary-jane": {
+   "name": "The House of Mary Jane",
+   "city": "Detroit",
+   "lat": 42.4315987,
+   "lon": -83.1871033,
+   "coord_source": "JointCommerce store page",
+   "miles": 45.7,
+   "minutes": 58
+  },
+  "j:the-refinery-detroit": {
+   "name": "The Refinery - Detroit",
+   "city": "Detroit",
+   "lat": 42.3798819,
+   "lon": -83.241003,
+   "coord_source": "JointCommerce store page",
+   "miles": 40.2,
+   "minutes": 54
+  },
+  "j:mystic-cannabis-dispensary-memphis": {
+   "name": "Mystic Cannabis Dispensary - Memphis",
+   "city": "Memphis",
+   "lat": 42.8967293,
+   "lon": -82.7687618,
+   "coord_source": "JointCommerce store page",
+   "miles": 86.5,
+   "minutes": 110
+  },
+  "j:green-buddha-cannabis-co-recreational": {
+   "name": "Green Buddha Cannabis Co- Recreational",
+   "city": "Ferndale",
+   "lat": 42.46178,
+   "lon": -83.1234,
+   "coord_source": "JointCommerce store page",
+   "miles": 48.5,
+   "minutes": 61
+  },
+  "j:bloom-city-club-sturgis": {
+   "name": "Bloom City Club - Sturgis",
+   "city": "Sturgis",
+   "lat": 41.7618205,
+   "lon": -85.4285712,
+   "coord_source": "JointCommerce store page",
+   "miles": 127.8,
+   "minutes": 150
+  },
+  "j:dunegrass-co-beulah": {
+   "name": "Dunegrass Co. - Beulah",
+   "city": "Beulah",
+   "lat": 44.6408548,
+   "lon": -86.0860174,
+   "coord_source": "JointCommerce store page",
+   "miles": 279.1,
+   "minutes": 324
+  },
+  "j:vibe-the-ultimate-cannabis-experience-new-buffalo": {
+   "name": "Vibe - The Ultimate Cannabis Experience - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7630954,
+   "lon": -86.7953828,
+   "coord_source": "JointCommerce store page",
+   "miles": 209.6,
+   "minutes": 241
+  },
+  "j:urb-cannabis-new-buffalo": {
+   "name": "URB Cannabis  - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7712764,
+   "lon": -86.7332116,
+   "coord_source": "JointCommerce store page",
+   "miles": 206.1,
+   "minutes": 237
+  },
+  "j:parc-cannabis": {
+   "name": "PARC Cannabis",
+   "city": "Alpena",
+   "lat": 45.07224515,
+   "lon": -83.4449534,
+   "coord_source": "JointCommerce store page",
+   "miles": 275.8,
+   "minutes": 316
+  },
+  "j:420-dank": {
+   "name": "420 Dank",
+   "city": "Detroit",
+   "lat": 42.41265,
+   "lon": -82.992859,
+   "coord_source": "JointCommerce store page",
+   "miles": 45.8,
+   "minutes": 59
+  },
+  "j:the-refinery-kalamazoo": {
+   "name": "The Refinery - Kalamazoo",
+   "city": "Kalamazoo",
+   "lat": 42.26345,
+   "lon": -85.53191,
+   "coord_source": "JointCommerce store page",
+   "miles": 133.8,
+   "minutes": 153
+  },
+  "j:kush-e-mart": {
+   "name": "Kush E Mart",
+   "city": "New Buffalo",
+   "lat": 41.7715811,
+   "lon": -86.7841062,
+   "coord_source": "JointCommerce store page",
+   "miles": 208.8,
+   "minutes": 241
+  },
+  "j:gramz-cannabis-three-rivers": {
+   "name": "Gramz Cannabis - Three Rivers",
+   "city": "Three Rivers",
+   "lat": 41.943758,
+   "lon": -85.651398,
+   "coord_source": "JointCommerce store page",
+   "miles": 153.2,
+   "minutes": 182
+  },
+  "j:timber-cannabis-co-2": {
+   "name": "Timber Cannabis Co",
+   "city": "Holly",
+   "lat": 42.79748,
+   "lon": -83.6274,
+   "coord_source": "JointCommerce store page",
+   "miles": 73.6,
+   "minutes": 100
+  },
+  "j:the-flower-bowl-cherry-hill": {
+   "name": "The Flower Bowl - Cherry Hill",
+   "city": "Inkster",
+   "lat": 42.3101771,
+   "lon": -83.310248,
+   "coord_source": "JointCommerce store page",
+   "miles": 33.4,
+   "minutes": 47
+  },
+  "j:olswell-cannabis-co-kalkaska": {
+   "name": "Olswell Cannabis Co - Kalkaska",
+   "city": "Kalkaska",
+   "lat": 44.7444356,
+   "lon": -85.1750939,
+   "coord_source": "JointCommerce store page",
+   "miles": 257.6,
+   "minutes": 286
+  },
+  "j:dispo-camden": {
+   "name": "Dispo - Camden",
+   "city": "Dorr",
+   "lat": 42.674192,
+   "lon": -85.643259,
+   "coord_source": "JointCommerce store page",
+   "miles": 159.8,
+   "minutes": 192
+  },
+  "j:dispo-fire-creek-battle-creek": {
+   "name": "Dispo - Fire Creek Battle Creek",
+   "city": "Battle Creek",
+   "lat": 42.299052,
+   "lon": -85.1737381,
+   "coord_source": "JointCommerce store page",
+   "miles": 115.2,
+   "minutes": 133
+  },
+  "j:dispo-portage": {
+   "name": "Dispo - Portage",
+   "city": "Portage",
+   "lat": 42.18583,
+   "lon": -85.540046,
+   "coord_source": "JointCommerce store page",
+   "miles": 139.3,
+   "minutes": 163
+  },
+  "j:dispo-romeo": {
+   "name": "Dispo - Romeo",
+   "city": "Romeo",
+   "lat": 42.8096,
+   "lon": -82.981098,
+   "coord_source": "JointCommerce store page",
+   "miles": 79.0,
+   "minutes": 99
+  },
+  "j:fire-creek-bay-city-north-rec": {
+   "name": "Fire Creek - Bay City North (Rec)",
+   "city": "Bay City",
+   "lat": 43.6267492,
+   "lon": -83.9137001,
+   "coord_source": "JointCommerce store page",
+   "miles": 141.7,
+   "minutes": 158
+  },
+  "j:urb-cannabis-monroe": {
+   "name": "URB CANNABIS - MONROE",
+   "city": "Monroe",
+   "lat": 41.88246,
+   "lon": -83.39571,
+   "coord_source": "JointCommerce store page",
+   "miles": 2.4,
+   "minutes": 7
+  },
+  "j:urb-sturgis": {
+   "name": "Urb Sturgis",
+   "city": "Sturgis",
+   "lat": 41.782448,
+   "lon": -85.427577,
+   "coord_source": "JointCommerce store page",
+   "miles": 129.2,
+   "minutes": 153
+  },
+  "j:cloud-cannabis-traverse-city": {
+   "name": "Cloud Cannabis - Traverse City",
+   "city": "Traverse City",
+   "lat": 44.7614895,
+   "lon": -85.5837671,
+   "coord_source": "JointCommerce store page",
+   "miles": 280.0,
+   "minutes": 319
+  },
+  "j:king-of-budz-roseville": {
+   "name": "King Of Budz - Roseville",
+   "city": "Roseville",
+   "lat": 42.5163345,
+   "lon": -82.9528396,
+   "coord_source": "JointCommerce store page",
+   "miles": 58.2,
+   "minutes": 72
+  },
+  "j:king-of-budz-detroit": {
+   "name": "King of Budz - Detroit",
+   "city": "Detroit",
+   "lat": 42.4003132,
+   "lon": -83.0010111,
+   "coord_source": "JointCommerce store page",
+   "miles": 44.2,
+   "minutes": 56
+  },
+  "j:king-of-budz-inkster": {
+   "name": "King Of Budz - Inkster",
+   "city": "Inkster",
+   "lat": 42.2890589,
+   "lon": -83.3289204,
+   "coord_source": "JointCommerce store page",
+   "miles": 31.0,
+   "minutes": 42
+  },
+  "j:exclusive-lowell": {
+   "name": "Exclusive - Lowell",
+   "city": "Lowell",
+   "lat": 42.93058,
+   "lon": -85.36778,
+   "coord_source": "JointCommerce store page",
+   "miles": 158.3,
+   "minutes": 180
+  },
+  "j:house-of-dank-cannabis-company-lapeer": {
+   "name": "House of Dank Cannabis Company - Lapeer",
+   "city": "Lapeer",
+   "lat": 43.050385,
+   "lon": -83.303826,
+   "coord_source": "JointCommerce store page",
+   "miles": 95.7,
+   "minutes": 123
+  },
+  "j:house-of-dank-recreational-cannabis-garden-city": {
+   "name": "House of Dank Recreational Cannabis - Garden City",
+   "city": "Garden City",
+   "lat": 42.3268082,
+   "lon": -83.3595038,
+   "coord_source": "JointCommerce store page",
+   "miles": 35.4,
+   "minutes": 47
+  },
+  "j:cloud-cannabis-muskegon": {
+   "name": "Cloud Cannabis - Muskegon",
+   "city": "Muskegon",
+   "lat": 43.295588,
+   "lon": -86.260375,
+   "coord_source": "JointCommerce store page",
+   "miles": 218.1,
+   "minutes": 242
+  },
+  "j:dispo-bay-city-north": {
+   "name": "Dispo - Bay City North",
+   "city": "Bay City",
+   "lat": 43.628327,
+   "lon": -83.913732,
+   "coord_source": "JointCommerce store page",
+   "miles": 141.8,
+   "minutes": 159
+  },
+  "j:olswell-cannabis-co-adrian": {
+   "name": "Olswell Cannabis Co - Adrian",
+   "city": "Adrian",
+   "lat": 41.8880731,
+   "lon": -84.0636971,
+   "coord_source": "JointCommerce store page",
+   "miles": 37.5,
+   "minutes": 62
+  },
+  "j:pure-options-detroit": {
+   "name": "Pure Options - Detroit",
+   "city": "Detroit",
+   "lat": 42.3215625,
+   "lon": -83.1129758,
+   "coord_source": "JointCommerce store page",
+   "miles": 35.3,
+   "minutes": 46
+  },
+  "j:quest-cannabis": {
+   "name": "Quest Cannabis",
+   "city": "Whitmore Lake",
+   "lat": 42.408408,
+   "lon": -83.761607,
+   "coord_source": "JointCommerce store page",
+   "miles": 49.3,
+   "minutes": 62
+  },
+  "j:rush-cannabis-oxford": {
+   "name": "Rush Cannabis - Oxford",
+   "city": "Oxford",
+   "lat": 42.8277998,
+   "lon": -83.2666825,
+   "coord_source": "JointCommerce store page",
+   "miles": 79.0,
+   "minutes": 98
+  },
+  "j:higher-love-ironwood-rec": {
+   "name": "Higher Love - Ironwood (Rec)",
+   "city": "Ironwood",
+   "lat": 46.4635185,
+   "lon": -90.1549718,
+   "coord_source": "JointCommerce store page",
+   "miles": 624.7,
+   "minutes": 713
+  },
+  "j:higher-love-menominee": {
+   "name": "Higher Love - Menominee",
+   "city": "Menominee",
+   "lat": 45.1069992,
+   "lon": -87.6196456,
+   "coord_source": "JointCommerce store page",
+   "miles": 514.9,
+   "minutes": 578
+  },
+  "j:house-of-dank-recreational-cannabis-traverse-city": {
+   "name": "House of Dank Recreational Cannabis - Traverse City",
+   "city": "Traverse City",
+   "lat": 44.7580724,
+   "lon": -85.5786237,
+   "coord_source": "JointCommerce store page",
+   "miles": 279.7,
+   "minutes": 319
+  },
+  "j:exotics-cannabis-saginaw": {
+   "name": "Exotics Cannabis - Saginaw",
+   "city": "Saginaw",
+   "lat": 43.4219799,
+   "lon": -83.9708866,
+   "coord_source": "JointCommerce store page",
+   "miles": 129.9,
+   "minutes": 147
+  },
+  "l:jars-monroe": {
+   "name": "JARS - Monroe",
+   "city": "Monroe",
+   "lat": 41.9029,
+   "lon": -83.4274,
+   "coord_source": "710 Labs shop page",
+   "miles": 2.2,
+   "minutes": 5
+  },
+  "l:jars-mt-clemens": {
+   "name": "JARS - Mt Clemens",
+   "city": "Mount Clemens",
+   "lat": 42.6005,
+   "lon": -82.9002,
+   "coord_source": "710 Labs shop page",
+   "miles": 62.3,
+   "minutes": 82
+  },
+  "l:jars-new-buffalo-exit-1": {
+   "name": "JARS - New Buffalo Exit 1",
+   "city": "New Buffalo",
+   "lat": 41.7719,
+   "lon": -86.7314,
+   "coord_source": "710 Labs shop page",
+   "miles": 206.0,
+   "minutes": 237
+  },
+  "l:jars-new-buffalo-us-12": {
+   "name": "JARS - New Buffalo US 12",
+   "city": "New Buffalo",
+   "lat": 41.7628,
+   "lon": -86.7967,
+   "coord_source": "710 Labs shop page",
+   "miles": 209.6,
+   "minutes": 241
+  },
+  "l:jars-utica": {
+   "name": "JARS - Utica",
+   "city": "Utica",
+   "lat": 42.628,
+   "lon": -83.0091,
+   "coord_source": "710 Labs shop page",
+   "miles": 65.4,
+   "minutes": 84
+  },
+  "l:jars-chesterfield": {
+   "name": "JARS - Chesterfield",
+   "city": "New Baltimore",
+   "lat": 42.68,
+   "lon": -82.8299,
+   "coord_source": "710 Labs shop page",
+   "miles": 69.0,
+   "minutes": 85
+  },
+  "l:jars-madison-heights": {
+   "name": "JARS - Madison Heights",
+   "city": "Madison Heights",
+   "lat": 42.5041,
+   "lon": -83.1165,
+   "coord_source": "710 Labs shop page",
+   "miles": 50.8,
+   "minutes": 62
+  },
+  "l:jars-mt-morris": {
+   "name": "JARS - Mt Morris",
+   "city": "Flint",
+   "lat": 43.0611,
+   "lon": -83.7653,
+   "coord_source": "710 Labs shop page",
+   "miles": 98.5,
+   "minutes": 112
+  },
+  "l:jars-oxford": {
+   "name": "JARS - Oxford",
+   "city": "Oxford",
+   "lat": 42.8079,
+   "lon": -83.249,
+   "coord_source": "710 Labs shop page",
+   "miles": 77.3,
+   "minutes": 95
+  },
+  "l:jars-riverview": {
+   "name": "JARS - Riverview",
+   "city": "Riverview",
+   "lat": 42.1732,
+   "lon": -83.1899,
+   "coord_source": "710 Labs shop page",
+   "miles": 23.2,
+   "minutes": 33
+  },
+  "l:jars-saugatuck": {
+   "name": "JARS - Saugatuck",
+   "city": "Fennville",
+   "lat": 42.6273,
+   "lon": -86.2084,
+   "coord_source": "710 Labs shop page",
+   "miles": 178.7,
+   "minutes": 219
+  },
+  "j:jars-cannabis-2": {
+   "name": "Jars Cannabis",
+   "city": "Flint",
+   "lat": 43.019254,
+   "lon": -83.635301,
+   "coord_source": "JointCommerce store page",
+   "miles": 98.4,
+   "minutes": 113
+  },
+  "l:puff-cannabis-utica-rec": {
+   "name": "Puff Cannabis Utica (Rec)",
+   "city": "Utica",
+   "lat": 42.6248,
+   "lon": -83.0326,
+   "coord_source": "710 Labs shop page",
+   "miles": 64.5,
+   "minutes": 81
+  },
+  "j:quality-roots-monroe": {
+   "name": "Quality Roots - Monroe",
+   "city": "Monroe",
+   "lat": 41.90586,
+   "lon": -83.4061,
+   "coord_source": "JointCommerce store page",
+   "miles": 0.9,
+   "minutes": 3
+  },
+  "j:timber-cannabis-co-mt-pleasant": {
+   "name": "Timber Cannabis Co - Mt Pleasant",
+   "city": "Mount Pleasant",
+   "lat": 43.6124191,
+   "lon": -84.7784643,
+   "coord_source": "JointCommerce store page",
+   "miles": 173.8,
+   "minutes": 193
+  },
+  "l:timber-cannabis-co-mount-pleasant": {
+   "name": "Timber Cannabis Co. - Mount Pleasant",
+   "city": "Mount Pleasant",
+   "lat": 43.6116,
+   "lon": -84.778,
+   "coord_source": "710 Labs shop page",
+   "miles": 173.8,
+   "minutes": 192
+  },
+  "j:urb-cannabis-mount-pleasant": {
+   "name": "URB Cannabis - Mount Pleasant",
+   "city": "Mount Pleasant",
+   "lat": 43.6115676,
+   "lon": -84.7595841,
+   "coord_source": "JointCommerce store page",
+   "miles": 172.9,
+   "minutes": 191
+  },
+  "l:bowdega-new-buffalo": {
+   "name": "Bowdega - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7627,
+   "lon": -86.7967,
+   "coord_source": "710 Labs shop page",
+   "miles": 209.6,
+   "minutes": 241
+  },
+  "l:fly-shifter-detroit": {
+   "name": "Fly Shifter - Detroit",
+   "city": "Detroit",
+   "lat": 42.4474,
+   "lon": -83.0402,
+   "coord_source": "710 Labs shop page",
+   "miles": 47.2,
+   "minutes": 63
+  },
+  "j:quality-roots-kalamazoo": {
+   "name": "Quality Roots - Kalamazoo",
+   "city": "Kalamazoo",
+   "lat": 42.292839,
+   "lon": -85.647551,
+   "coord_source": "JointCommerce store page",
+   "miles": 140.9,
+   "minutes": 165
+  },
+  "j:quality-roots-pontiac": {
+   "name": "Quality Roots Pontiac",
+   "city": "Pontiac",
+   "lat": 42.67733,
+   "lon": -83.299067,
+   "coord_source": "JointCommerce store page",
+   "miles": 61.9,
+   "minutes": 86
+  },
+  "l:house-of-dank-lapeer": {
+   "name": "House of Dank - Lapeer",
+   "city": "Lapeer",
+   "lat": 43.0504,
+   "lon": -83.3038,
+   "coord_source": "710 Labs shop page",
+   "miles": 95.7,
+   "minutes": 123
+  },
+  "j:green-pharm-detroit": {
+   "name": "Green Pharm - Detroit",
+   "city": "Detroit",
+   "lat": 42.2758509,
+   "lon": -83.1463072,
+   "coord_source": "JointCommerce store page",
+   "miles": 31.2,
+   "minutes": 38
+  },
+  "j:arcanna": {
+   "name": "Arcanna",
+   "city": "Ionia",
+   "lat": 42.9884151,
+   "lon": -85.0314996,
+   "coord_source": "JointCommerce store page",
+   "miles": 146.5,
+   "minutes": 168
+  },
+  "j:king-of-budz-ferndale": {
+   "name": "King of Budz - Ferndale",
+   "city": "Ferndale",
+   "lat": 42.460258,
+   "lon": -83.117845,
+   "coord_source": "JointCommerce store page",
+   "miles": 48.2,
+   "minutes": 61
+  },
+  "j:the-cake-house-ann-arbor": {
+   "name": "The Cake House - Ann Arbor",
+   "city": "Ann Arbor",
+   "lat": 42.2555788,
+   "lon": -83.7390377,
+   "coord_source": "JointCommerce store page",
+   "miles": 38.0,
+   "minutes": 51
+  },
+  "j:elevated-exotics-escanaba": {
+   "name": "Elevated Exotics - Escanaba",
+   "city": "Escanaba",
+   "lat": 45.7453993,
+   "lon": -87.0609406,
+   "coord_source": "JointCommerce store page",
+   "miles": 461.1,
+   "minutes": 510
+  },
+  "l:green-pharm-menominee": {
+   "name": "Green Pharm - Menominee",
+   "city": "Menominee",
+   "lat": 45.1184,
+   "lon": -87.6142,
+   "coord_source": "710 Labs shop page",
+   "miles": 513.9,
+   "minutes": 575
+  },
+  "l:house-of-dank-8-mile": {
+   "name": "House of Dank - 8 Mile",
+   "city": "Detroit",
+   "lat": 42.4469,
+   "lon": -83.0702,
+   "coord_source": "710 Labs shop page",
+   "miles": 47.4,
+   "minutes": 60
+  },
+  "l:house-of-dank-center-line": {
+   "name": "House of Dank - Center Line",
+   "city": "Center Line",
+   "lat": 42.4909,
+   "lon": -83.0331,
+   "coord_source": "710 Labs shop page",
+   "miles": 54.0,
+   "minutes": 67
+  },
+  "l:house-of-dank-woodward": {
+   "name": "House of Dank - Woodward",
+   "city": "Berkley",
+   "lat": 42.4989,
+   "lon": -83.1684,
+   "coord_source": "710 Labs shop page",
+   "miles": 52.4,
+   "minutes": 66
+  },
+  "l:house-of-dank-ypsilanti": {
+   "name": "House of Dank - Ypsilanti",
+   "city": "Ypsilanti",
+   "lat": 42.2401,
+   "lon": -83.5979,
+   "coord_source": "710 Labs shop page",
+   "miles": 34.8,
+   "minutes": 47
+  },
+  "j:house-of-dank-recreational-cannabis-lansing": {
+   "name": "House of Dank Recreational Cannabis - Lansing",
+   "city": "Lansing",
+   "lat": 42.7629247,
+   "lon": -84.5431458,
+   "coord_source": "JointCommerce store page",
+   "miles": 108.7,
+   "minutes": 126
+  },
+  "j:joyology-center-line": {
+   "name": "Joyology - Center Line",
+   "city": "Center Line",
+   "lat": 42.4897341730271,
+   "lon": -83.03408572555853,
+   "coord_source": "JointCommerce store page",
+   "miles": 54.0,
+   "minutes": 67
+  },
+  "l:puff-sturgis": {
+   "name": "PUFF - Sturgis",
+   "city": "Sturgis",
+   "lat": 41.7757,
+   "lon": -85.4262,
+   "coord_source": "710 Labs shop page",
+   "miles": 128.8,
+   "minutes": 152
+  },
+  "j:the-oui-d-shop-menominee": {
+   "name": "The Oui-d Shop - Menominee",
+   "city": "Menominee",
+   "lat": 45.1276662,
+   "lon": -87.613264,
+   "coord_source": "JointCommerce store page",
+   "miles": 513.2,
+   "minutes": 574
+  },
+  "j:boss-leaf": {
+   "name": "Boss Leaf",
+   "city": "Traverse City",
+   "lat": 44.761826,
+   "lon": -85.584892,
+   "coord_source": "JointCommerce store page",
+   "miles": 280.2,
+   "minutes": 320
+  },
+  "l:jars-ann-arbor": {
+   "name": "JARS - Ann Arbor",
+   "city": "Ypsilanti",
+   "lat": 42.2454,
+   "lon": -83.6999,
+   "coord_source": "710 Labs shop page",
+   "miles": 37.1,
+   "minutes": 50
+  },
+  "l:jars-center-line": {
+   "name": "JARS - Center Line",
+   "city": "Center Line",
+   "lat": 42.4898,
+   "lon": -83.0338,
+   "coord_source": "710 Labs shop page",
+   "miles": 54.0,
+   "minutes": 67
+  },
+  "l:jars-flint": {
+   "name": "JARS - Flint",
+   "city": "Flint",
+   "lat": 43.0193,
+   "lon": -83.6353,
+   "coord_source": "710 Labs shop page",
+   "miles": 98.4,
+   "minutes": 113
+  },
+  "l:jars-milan": {
+   "name": "JARS - Milan",
+   "city": "Milan",
+   "lat": 42.0948,
+   "lon": -83.676,
+   "coord_source": "710 Labs shop page",
+   "miles": 24.8,
+   "minutes": 36
+  },
+  "l:jars-norway": {
+   "name": "JARS - Norway",
+   "city": "Norway",
+   "lat": 45.7874,
+   "lon": -87.889,
+   "coord_source": "710 Labs shop page",
+   "miles": 502.7,
+   "minutes": 559
+  },
+  "l:jars-okemos": {
+   "name": "JARS - Okemos",
+   "city": "Okemos",
+   "lat": 42.6839,
+   "lon": -84.4317,
+   "coord_source": "710 Labs shop page",
+   "miles": 98.0,
+   "minutes": 111
+  },
+  "l:jars-owosso": {
+   "name": "JARS - Owosso",
+   "city": "Owosso",
+   "lat": 42.9973,
+   "lon": -84.169,
+   "coord_source": "710 Labs shop page",
+   "miles": 111.0,
+   "minutes": 136
+  },
+  "l:jars-saginaw": {
+   "name": "JARS - Saginaw",
+   "city": "Saginaw",
+   "lat": 43.4383,
+   "lon": -83.9497,
+   "coord_source": "710 Labs shop page",
+   "miles": 129.5,
+   "minutes": 146
+  },
+  "l:jars-wayland": {
+   "name": "JARS - Wayland",
+   "city": "Wayland",
+   "lat": 42.6732,
+   "lon": -85.6434,
+   "coord_source": "710 Labs shop page",
+   "miles": 159.8,
+   "minutes": 192
+  },
+  "j:jars-cannabis-battle-creek": {
+   "name": "JARS Cannabis - Battle Creek",
+   "city": "Battle Creek",
+   "lat": 42.2994368,
+   "lon": -85.1757882,
+   "coord_source": "JointCommerce store page",
+   "miles": 115.3,
+   "minutes": 133
+  },
+  "j:jars-cannabis-east-detroit": {
+   "name": "JARS Cannabis - East Detroit",
+   "city": "Detroit",
+   "lat": 42.448396,
+   "lon": -83.007205,
+   "coord_source": "JointCommerce store page",
+   "miles": 47.7,
+   "minutes": 65
+  },
+  "j:jars-cannabis-flint-mt-morris": {
+   "name": "JARS Cannabis - Flint Mt. Morris",
+   "city": "Flint",
+   "lat": 43.06052825,
+   "lon": -83.765182,
+   "coord_source": "JointCommerce store page",
+   "miles": 98.5,
+   "minutes": 111
+  },
+  "j:jars-cannabis-grand-rapids-40th-st": {
+   "name": "JARS Cannabis - Grand Rapids 40th St",
+   "city": "Grand Rapids",
+   "lat": 42.8915231,
+   "lon": -85.6421104,
+   "coord_source": "JointCommerce store page",
+   "miles": 171.7,
+   "minutes": 195
+  },
+  "j:jars-cannabis-grand-rapids-alpine": {
+   "name": "JARS Cannabis - Grand Rapids Alpine",
+   "city": "Grand Rapids",
+   "lat": 42.9965841,
+   "lon": -85.68867895,
+   "coord_source": "JointCommerce store page",
+   "miles": 176.3,
+   "minutes": 197
+  },
+  "j:jars-cannabis-hazel-park": {
+   "name": "JARS Cannabis - Hazel Park",
+   "city": "Hazel Park",
+   "lat": 42.4477493,
+   "lon": -83.0836538,
+   "coord_source": "JointCommerce store page",
+   "miles": 46.9,
+   "minutes": 59
+  },
+  "j:jars-cannabis-jackson": {
+   "name": "JARS Cannabis - Jackson",
+   "city": "Jackson",
+   "lat": 42.2623353,
+   "lon": -84.4243308,
+   "coord_source": "JointCommerce store page",
+   "miles": 75.9,
+   "minutes": 91
+  },
+  "j:jars-cannabis-lansing": {
+   "name": "JARS Cannabis - Lansing",
+   "city": "Lansing",
+   "lat": 42.66390284775717,
+   "lon": -84.54053386804006,
+   "coord_source": "JointCommerce store page",
+   "miles": 104.0,
+   "minutes": 119
+  },
+  "j:jars-cannabis-monroe": {
+   "name": "JARS Cannabis - Monroe",
+   "city": "Monroe",
+   "lat": 41.90215593561421,
+   "lon": -83.42764601759376,
+   "coord_source": "JointCommerce store page",
+   "miles": 2.2,
+   "minutes": 5
+  },
+  "j:jars-cannabis-mt-clemens": {
+   "name": "JARS Cannabis - Mt Clemens",
+   "city": "Mount Clemens",
+   "lat": 42.600668,
+   "lon": -82.900093,
+   "coord_source": "JointCommerce store page",
+   "miles": 62.3,
+   "minutes": 81
+  },
+  "j:jars-cannabis-mt-pleasant": {
+   "name": "JARS Cannabis - Mt Pleasant",
+   "city": "Mount Pleasant",
+   "lat": 43.611449,
+   "lon": -84.824069,
+   "coord_source": "JointCommerce store page",
+   "miles": 175.5,
+   "minutes": 196
+  },
+  "j:jars-cannabis-muskegon": {
+   "name": "JARS Cannabis - Muskegon",
+   "city": "Muskegon",
+   "lat": 43.21957867,
+   "lon": -86.2447814,
+   "coord_source": "JointCommerce store page",
+   "miles": 211.4,
+   "minutes": 236
+  },
+  "j:jars-cannabis-new-buffalo-exit-1": {
+   "name": "JARS Cannabis - New Buffalo Exit 1",
+   "city": "New Buffalo",
+   "lat": 41.7719141,
+   "lon": -86.7313975,
+   "coord_source": "JointCommerce store page",
+   "miles": 206.0,
+   "minutes": 237
+  },
+  "j:jars-cannabis-new-buffalo-us-12": {
+   "name": "JARS Cannabis - New Buffalo US-12",
+   "city": "New Buffalo",
+   "lat": 41.7609346,
+   "lon": -86.7988635,
+   "coord_source": "JointCommerce store page",
+   "miles": 209.4,
+   "minutes": 242
+  },
+  "j:jars-cannabis-port-huron": {
+   "name": "JARS Cannabis - Port Huron",
+   "city": "Port Huron",
+   "lat": 42.975875,
+   "lon": -82.4238633,
+   "coord_source": "JointCommerce store page",
+   "miles": 97.2,
+   "minutes": 117
+  },
+  "j:jars-cannabis-river-rouge": {
+   "name": "JARS Cannabis - River Rouge",
+   "city": "River Rouge",
+   "lat": 42.26267945,
+   "lon": -83.13689107410026,
+   "coord_source": "JointCommerce store page",
+   "miles": 32.6,
+   "minutes": 42
+  },
+  "j:jars-cannabis-west-detroit": {
+   "name": "JARS Cannabis - West Detroit",
+   "city": "Detroit",
+   "lat": 42.4451921,
+   "lon": -83.1814094,
+   "coord_source": "JointCommerce store page",
+   "miles": 45.1,
+   "minutes": 60
+  },
+  "j:leaf-and-bud-hazel-park": {
+   "name": "Leaf and Bud - Hazel Park",
+   "city": "Hazel Park",
+   "lat": 42.4484361,
+   "lon": -83.0843401,
+   "coord_source": "JointCommerce store page",
+   "miles": 47.0,
+   "minutes": 60
+  },
+  "j:trap-stars-new-buffalo": {
+   "name": "Trap Stars - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7656333,
+   "lon": -86.7914962,
+   "coord_source": "JointCommerce store page",
+   "miles": 209.4,
+   "minutes": 241
+  },
+  "j:cloud-cannabis-kalamazoo": {
+   "name": "Cloud Cannabis - Kalamazoo",
+   "city": "Kalamazoo",
+   "lat": 42.3185219,
+   "lon": -85.5774018,
+   "coord_source": "JointCommerce store page",
+   "miles": 138.7,
+   "minutes": 162
+  },
+  "l:cloud-cannabis-ann-arbor": {
+   "name": "Cloud Cannabis - Ann Arbor",
+   "city": "Ann Arbor",
+   "lat": 42.2978,
+   "lon": -83.7229,
+   "coord_source": "710 Labs shop page",
+   "miles": 41.6,
+   "minutes": 55
+  },
+  "l:cloud-cannabis-grand-rapids-28th-st": {
+   "name": "Cloud Cannabis - Grand Rapids (28th St)",
+   "city": "Grand Rapids",
+   "lat": 42.9121,
+   "lon": -85.6441,
+   "coord_source": "710 Labs shop page",
+   "miles": 170.4,
+   "minutes": 192
+  },
+  "l:cloud-cannabis-grand-rapids-fulton-st": {
+   "name": "Cloud Cannabis - Grand Rapids (Fulton St)",
+   "city": "Grand Rapids",
+   "lat": 42.9636,
+   "lon": -85.6839,
+   "coord_source": "710 Labs shop page",
+   "miles": 175.9,
+   "minutes": 196
+  },
+  "l:timber-cannabis-co-allegan": {
+   "name": "Timber Cannabis Co. - Allegan",
+   "city": "Allegan",
+   "lat": 42.5252,
+   "lon": -85.8493,
+   "coord_source": "710 Labs shop page",
+   "miles": 155.3,
+   "minutes": 186
+  },
+  "l:timber-cannabis-co-big-rapids": {
+   "name": "Timber Cannabis Co. - Big Rapids",
+   "city": "Big Rapids",
+   "lat": 43.6873,
+   "lon": -85.4846,
+   "coord_source": "710 Labs shop page",
+   "miles": 227.1,
+   "minutes": 248
+  },
+  "j:gardens-dispensary-urban-kalamazoo": {
+   "name": "Gardens Dispensary - Urban Kalamazoo",
+   "city": "Kalamazoo",
+   "lat": 42.285556,
+   "lon": -85.574727,
+   "coord_source": "JointCommerce store page",
+   "miles": 136.5,
+   "minutes": 157
+  },
+  "j:the-fire-station-ishpeming": {
+   "name": "The Fire Station - Ishpeming",
+   "city": "Ishpeming",
+   "lat": 46.5040432,
+   "lon": -87.6641755,
+   "coord_source": "JointCommerce store page",
+   "miles": 494.4,
+   "minutes": 553
+  },
+  "j:crave-cannabis-monroe": {
+   "name": "Crave Cannabis - Monroe",
+   "city": "Monroe",
+   "lat": 41.906538,
+   "lon": -83.4071179,
+   "coord_source": "JointCommerce store page",
+   "miles": 0.9,
+   "minutes": 2
+  },
+  "j:jars-cannabis-5": {
+   "name": "Jars Cannabis",
+   "city": "Utica",
+   "lat": 42.628021,
+   "lon": -83.009112,
+   "coord_source": "JointCommerce store page",
+   "miles": 65.4,
+   "minutes": 84
+  },
+  "j:gardens-dispensary-bay-city": {
+   "name": "Gardens Dispensary - Bay City",
+   "city": "Bay City",
+   "lat": 43.6031112,
+   "lon": -83.8774609,
+   "coord_source": "JointCommerce store page",
+   "miles": 141.9,
+   "minutes": 160
+  },
+  "j:the-fire-station-hannahville": {
+   "name": "The Fire Station - Hannahville",
+   "city": "Harris",
+   "lat": 45.7032715,
+   "lon": -87.33769374,
+   "coord_source": "JointCommerce store page",
+   "miles": 473.5,
+   "minutes": 525
+  },
+  "j:the-fire-station-marquette": {
+   "name": "The Fire Station - Marquette",
+   "city": "Marquette",
+   "lat": 46.5440263,
+   "lon": -87.3997895,
+   "coord_source": "JointCommerce store page",
+   "miles": 481.1,
+   "minutes": 535
+  },
+  "j:canna-klub-wolverine": {
+   "name": "Canna Klub - Wolverine",
+   "city": "Wolverine",
+   "lat": 45.272677,
+   "lon": -84.582189,
+   "coord_source": "JointCommerce store page",
+   "miles": 276.7,
+   "minutes": 293
+  },
+  "j:gramz-cannabis-hazel-park": {
+   "name": "Gramz Cannabis - Hazel Park",
+   "city": "Hazel Park",
+   "lat": 42.4600701,
+   "lon": -83.1063161,
+   "coord_source": "JointCommerce store page",
+   "miles": 47.6,
+   "minutes": 59
+  },
+  "j:the-mint-cannabis-monroe": {
+   "name": "The Mint Cannabis - Monroe",
+   "city": "Monroe",
+   "lat": 41.9160945,
+   "lon": -83.4186888,
+   "coord_source": "JointCommerce store page",
+   "miles": 1.5,
+   "minutes": 5
+  },
+  "j:the-fire-station-iron-river": {
+   "name": "The Fire Station - Iron River",
+   "city": "Iron River",
+   "lat": 46.0902994,
+   "lon": -88.6432557,
+   "coord_source": "JointCommerce store page",
+   "miles": 547.3,
+   "minutes": 625
+  },
+  "j:the-mint-cannabis-kalamazoo": {
+   "name": "The Mint Cannabis - Kalamazoo",
+   "city": "Kalamazoo",
+   "lat": 42.2593329,
+   "lon": -85.5717185,
+   "coord_source": "JointCommerce store page",
+   "miles": 136.9,
+   "minutes": 157
+  },
+  "j:jars-cannabis-3": {
+   "name": "Jars Cannabis",
+   "city": "Madison Heights",
+   "lat": 42.504043,
+   "lon": -83.116535,
+   "coord_source": "JointCommerce store page",
+   "miles": 50.8,
+   "minutes": 62
+  },
+  "j:jazz-cannabis-club-lapeer": {
+   "name": "Jazz Cannabis Club Lapeer",
+   "city": "Lapeer",
+   "lat": 43.050162,
+   "lon": -83.292776,
+   "coord_source": "JointCommerce store page",
+   "miles": 96.3,
+   "minutes": 124
+  },
+  "j:rush-cannabis-hazel-park": {
+   "name": "Rush Cannabis - Hazel Park",
+   "city": "Hazel Park",
+   "lat": 42.474489,
+   "lon": -83.104765,
+   "coord_source": "JointCommerce store page",
+   "miles": 48.3,
+   "minutes": 61
+  },
+  "w:bank-of-buds-cannabis-co": {
+   "name": "Bank of Buds Cannabis Co",
+   "city": "Mount Clemens",
+   "lat": 42.59288,
+   "lon": -82.8594,
+   "coord_source": "Weedmaps listing",
+   "miles": 62.2,
+   "minutes": 77
+  },
+  "w:king-of-budz-new-buffalo": {
+   "name": "King of Budz - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.770137,
+   "lon": -86.727558,
+   "coord_source": "Weedmaps listing",
+   "miles": 205.7,
+   "minutes": 236
+  },
+  "w:hempnotize-llc-dba-glass-jar-cannabis": {
+   "name": "NAR Monroe",
+   "city": "Monroe",
+   "lat": 41.8836,
+   "lon": -83.44078,
+   "coord_source": "Weedmaps listing",
+   "miles": 3.7,
+   "minutes": 7
+  },
+  "w:house-of-dank-new-buffalo-rec": {
+   "name": "HOUSE OF DANK NEW BUFFALO REC",
+   "city": "New Buffalo",
+   "lat": 41.76959,
+   "lon": -86.72683,
+   "coord_source": "Weedmaps listing",
+   "miles": 205.7,
+   "minutes": 236
+  },
+  "w:quality-roots-berkley": {
+   "name": "Quality Roots - Berkley",
+   "city": "Berkley",
+   "lat": 42.488733,
+   "lon": -83.199127,
+   "coord_source": "Weedmaps listing",
+   "miles": 47.4,
+   "minutes": 64
+  },
+  "w:quality-roots-hamtramck": {
+   "name": "Quality Roots - Hamtramck",
+   "city": "Hamtramck",
+   "lat": 42.396933,
+   "lon": -83.066956,
+   "coord_source": "Weedmaps listing",
+   "miles": 42.4,
+   "minutes": 54
+  },
+  "w:quality-roots-madison-heights": {
+   "name": "Quality Roots - Madison Heights",
+   "city": "Madison Heights",
+   "lat": 42.533915,
+   "lon": -83.104824,
+   "coord_source": "Weedmaps listing",
+   "miles": 53.2,
+   "minutes": 65
+  },
+  "w:quality-roots-pontiac": {
+   "name": "Quality Roots - Pontiac",
+   "city": "Pontiac",
+   "lat": 42.677317,
+   "lon": -83.299073,
+   "coord_source": "Weedmaps listing",
+   "miles": 61.9,
+   "minutes": 86
+  },
+  "w:joyology-niles": {
+   "name": "Joyology - Niles",
+   "city": "Niles",
+   "lat": 41.823556,
+   "lon": -86.248291,
+   "coord_source": "Weedmaps listing",
+   "miles": 174.5,
+   "minutes": 207
+  },
+  "w:cmh-holdings-2-llc": {
+   "name": "HOUSE OF DANK MONROE REC",
+   "city": "Monroe",
+   "lat": 41.885155,
+   "lon": -83.39243,
+   "coord_source": "Weedmaps listing",
+   "miles": 2.3,
+   "minutes": 7
+  },
+  "w:trap-stars-outlet": {
+   "name": "Trap Stars Outlet",
+   "city": "New Buffalo",
+   "lat": 41.765586,
+   "lon": -86.791466,
+   "coord_source": "Weedmaps listing",
+   "miles": 209.4,
+   "minutes": 241
+  },
+  "w:mindright-llc-2": {
+   "name": "MindRight",
+   "city": "New Baltimore",
+   "lat": 42.6818,
+   "lon": -82.754,
+   "coord_source": "Weedmaps listing",
+   "miles": 71.8,
+   "minutes": 91
+  },
+  "w:olswell-cannabis-co-3": {
+   "name": "Olswell Cannabis Co",
+   "city": "Grand Rapids",
+   "lat": 42.912257,
+   "lon": -85.618817,
+   "coord_source": "Weedmaps listing",
+   "miles": 169.1,
+   "minutes": 190
+  },
+  "w:bowdega-new-buffalo": {
+   "name": "BOWDEGA - NEW BUFFALO",
+   "city": "New Buffalo",
+   "lat": 41.78857,
+   "lon": -86.757235,
+   "coord_source": "Weedmaps listing",
+   "miles": 212.6,
+   "minutes": 238
+  },
+  "w:315north": {
+   "name": "315 North",
+   "city": "Inkster",
+   "lat": 42.294765,
+   "lon": -83.30335,
+   "coord_source": "Weedmaps listing",
+   "miles": 32.4,
+   "minutes": 45
+  },
+  "w:backpack-boyz-3": {
+   "name": "Backpack Boyz - Detroit",
+   "city": "Detroit",
+   "lat": 42.4474,
+   "lon": -83.03975,
+   "coord_source": "Weedmaps listing",
+   "miles": 47.2,
+   "minutes": 63
+  },
+  "w:dispo-shop-romeo": {
+   "name": "Dispo Romeo",
+   "city": "Bruce Township",
+   "lat": 42.8096,
+   "lon": -82.981098,
+   "coord_source": "Weedmaps listing",
+   "miles": 79.0,
+   "minutes": 99
+  },
+  "w:nature-s-remedy-41": {
+   "name": "Nature's Remedy - Ferndale's Hidden Gem",
+   "city": "Ferndale",
+   "lat": 42.46693,
+   "lon": -83.12643,
+   "coord_source": "Weedmaps listing",
+   "miles": 49.0,
+   "minutes": 63
+  },
+  "w:nbt-group-llc": {
+   "name": "URB CANNABIS - NEW BUFFALO",
+   "city": "New Buffalo",
+   "lat": 41.771437,
+   "lon": -86.733022,
+   "coord_source": "Weedmaps listing",
+   "miles": 206.1,
+   "minutes": 237
+  },
+  "j:great-lakes-exotics-cannabis-co-north-gaylord": {
+   "name": "Great Lakes Exotics Cannabis Co. North - Gaylord",
+   "city": "Gaylord",
+   "lat": 45.0277751,
+   "lon": -84.684794,
+   "coord_source": "JointCommerce store page",
+   "miles": 257.4,
+   "minutes": 273
+  },
+  "j:the-mint-cannabis-portage": {
+   "name": "The Mint Cannabis - Portage",
+   "city": "Portage",
+   "lat": 42.233124,
+   "lon": -85.589007,
+   "coord_source": "JointCommerce store page",
+   "miles": 137.5,
+   "minutes": 157
+  },
+  "j:the-mint-cannabis-roseville": {
+   "name": "The Mint Cannabis - Roseville",
+   "city": "Roseville",
+   "lat": 42.5080273,
+   "lon": -82.9676959,
+   "coord_source": "JointCommerce store page",
+   "miles": 57.7,
+   "minutes": 72
+  },
+  "j:nirvana-center-menominee": {
+   "name": "Nirvana Center - Menominee",
+   "city": "Menominee",
+   "lat": 45.1067271,
+   "lon": -87.6179804,
+   "coord_source": "JointCommerce store page",
+   "miles": 514.8,
+   "minutes": 577
+  },
+  "j:smilez-quincy": {
+   "name": "Smilez - Quincy",
+   "city": "Quincy",
+   "lat": 41.9425963,
+   "lon": -84.8947374,
+   "coord_source": "JointCommerce store page",
+   "miles": 81.6,
+   "minutes": 117
+  },
+  "j:smilez-three-rivers": {
+   "name": "Smilez - Three Rivers",
+   "city": "Three Rivers",
+   "lat": 41.939899,
+   "lon": -85.645378,
+   "coord_source": "JointCommerce store page",
+   "miles": 153.3,
+   "minutes": 183
+  },
+  "j:smilez-wayne": {
+   "name": "Smilez - Wayne",
+   "city": "Wayne",
+   "lat": 42.2792872,
+   "lon": -83.4119182,
+   "coord_source": "JointCommerce store page",
+   "miles": 29.8,
+   "minutes": 39
+  },
+  "j:first-class-cannabis-ann-arbor": {
+   "name": "First Class Cannabis - Ann Arbor",
+   "city": "Ann Arbor",
+   "lat": 42.2304978,
+   "lon": -83.7112025,
+   "coord_source": "JointCommerce store page",
+   "miles": 35.8,
+   "minutes": 49
+  },
+  "j:first-class-cannabis-lansing": {
+   "name": "First Class Cannabis - Lansing",
+   "city": "Lansing",
+   "lat": 42.7592196,
+   "lon": -84.5665958,
+   "coord_source": "JointCommerce store page",
+   "miles": 109.1,
+   "minutes": 126
+  },
+  "j:royal-weed": {
+   "name": "Royal Weed",
+   "city": "Paw Paw",
+   "lat": 42.2112376,
+   "lon": -85.9646416,
+   "coord_source": "JointCommerce store page",
+   "miles": 158.2,
+   "minutes": 179
+  },
+  "j:the-dude-abides-coldwater": {
+   "name": "The Dude Abides - Coldwater",
+   "city": "Coldwater",
+   "lat": 41.9414994,
+   "lon": -84.9719539,
+   "coord_source": "JointCommerce store page",
+   "miles": 86.0,
+   "minutes": 125
+  },
+  "j:the-dude-abides-sturgis": {
+   "name": "The Dude Abides - Sturgis",
+   "city": "Sturgis",
+   "lat": 41.7851872,
+   "lon": -85.4263043,
+   "coord_source": "JointCommerce store page",
+   "miles": 129.5,
+   "minutes": 154
+  },
+  "j:high-society-wellness-llc": {
+   "name": "High Society Wellness LLC",
+   "city": "Davison",
+   "lat": 43.033399450000005,
+   "lon": -83.5183082217608,
+   "coord_source": "JointCommerce store page",
+   "miles": 84.3,
+   "minutes": 118
+  },
+  "j:firelight-and-co": {
+   "name": "Firelight and Co",
+   "city": "Marquette",
+   "lat": 46.46533,
+   "lon": -87.430313,
+   "coord_source": "JointCommerce store page",
+   "miles": 481.5,
+   "minutes": 534
+  },
+  "j:mango-cannabis-lansing": {
+   "name": "Mango Cannabis - Lansing",
+   "city": "Lansing",
+   "lat": 42.6757252,
+   "lon": -84.5480358,
+   "coord_source": "JointCommerce store page",
+   "miles": 104.3,
+   "minutes": 118
+  },
+  "j:pure-cannabis-new-buffalo": {
+   "name": "Pure Cannabis - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.799541,
+   "lon": -86.701592,
+   "coord_source": "JointCommerce store page",
+   "miles": 210.7,
+   "minutes": 236
+  },
+  "j:twisted-bee": {
+   "name": "Twisted Bee",
+   "city": "Dowagiac",
+   "lat": 41.9804683,
+   "lon": -86.128109,
+   "coord_source": "JointCommerce store page",
+   "miles": 179.7,
+   "minutes": 212
+  },
+  "j:dispo-jackson": {
+   "name": "Dispo - Jackson",
+   "city": "Jackson",
+   "lat": 42.27674,
+   "lon": -84.3122,
+   "coord_source": "JointCommerce store page",
+   "miles": 69.4,
+   "minutes": 84
+  },
+  "j:highway-dispo-muskegon": {
+   "name": "Highway Dispo - Muskegon",
+   "city": "Muskegon",
+   "lat": 43.190648,
+   "lon": -86.25803406,
+   "coord_source": "JointCommerce store page",
+   "miles": 210.5,
+   "minutes": 232
+  },
+  "j:planet-420": {
+   "name": "Planet 420",
+   "city": "Flint",
+   "lat": 43.0072291,
+   "lon": -83.6537512,
+   "coord_source": "JointCommerce store page",
+   "miles": 97.1,
+   "minutes": 111
+  },
+  "j:noxx-28th-street": {
+   "name": "NOXX - 28th Street",
+   "city": "Grand Rapids",
+   "lat": 42.912548615384615,
+   "lon": -85.60677669230769,
+   "coord_source": "JointCommerce store page",
+   "miles": 168.4,
+   "minutes": 189
+  },
+  "j:consume-cannabis-quincy": {
+   "name": "Consume Cannabis - Quincy",
+   "city": "Quincy",
+   "lat": 41.941352,
+   "lon": -84.897741,
+   "coord_source": "JointCommerce store page",
+   "miles": 81.7,
+   "minutes": 117
+  },
+  "j:local-roots-cannabis-laingsburg": {
+   "name": "Local Roots Cannabis - Laingsburg",
+   "city": "Laingsburg",
+   "lat": 42.8912339,
+   "lon": -84.3528194,
+   "coord_source": "JointCommerce store page",
+   "miles": 109.5,
+   "minutes": 133
+  },
+  "j:high-profile-constantine": {
+   "name": "High Profile - Constantine",
+   "city": "Constantine",
+   "lat": 41.8417197,
+   "lon": -85.66908,
+   "coord_source": "JointCommerce store page",
+   "miles": 145.6,
+   "minutes": 173
+  },
+  "j:exotics-cannabis-adrian": {
+   "name": "Exotics Cannabis - Adrian",
+   "city": "Adrian",
+   "lat": 41.9051806,
+   "lon": -84.0717118,
+   "coord_source": "JointCommerce store page",
+   "miles": 38.2,
+   "minutes": 64
+  },
+  "j:herbology-cannabis-co-tekonsha": {
+   "name": "Herbology Cannabis Co. - Tekonsha",
+   "city": "Tekonsha",
+   "lat": 42.10607367,
+   "lon": -84.98590968,
+   "coord_source": "JointCommerce store page",
+   "miles": 94.4,
+   "minutes": 132
+  },
+  "j:pleasantrees-dispensary-east-lansing": {
+   "name": "Pleasantrees Dispensary - East Lansing",
+   "city": "East Lansing",
+   "lat": 42.74746005,
+   "lon": -84.45150376118994,
+   "coord_source": "JointCommerce store page",
+   "miles": 103.5,
+   "minutes": 122
+  },
+  "j:pleasantrees-dispensary-hamtramck": {
+   "name": "Pleasantrees Dispensary - Hamtramck",
+   "city": "Hamtramck",
+   "lat": 42.3911579,
+   "lon": -83.0604956,
+   "coord_source": "JointCommerce store page",
+   "miles": 42.1,
+   "minutes": 53
+  },
+  "j:pleasantrees-dispensary-houghton-lake": {
+   "name": "Pleasantrees Dispensary - Houghton Lake",
+   "city": "Prudenville",
+   "lat": 44.2982487,
+   "lon": -84.681766,
+   "coord_source": "JointCommerce store page",
+   "miles": 212.2,
+   "minutes": 232
+  },
+  "j:star-budz-flint": {
+   "name": "Star Budz - Flint",
+   "city": "Flint",
+   "lat": 43.0233537,
+   "lon": -83.6554988,
+   "coord_source": "JointCommerce store page",
+   "miles": 97.8,
+   "minutes": 112
+  },
+  "j:the-flower-bowl-river-rouge": {
+   "name": "The Flower Bowl - River Rouge",
+   "city": "River Rouge",
+   "lat": 42.2782677,
+   "lon": -83.1313716,
+   "coord_source": "JointCommerce store page",
+   "miles": 32.3,
+   "minutes": 42
+  },
+  "j:herbology-cannabis-co-west-branch": {
+   "name": "Herbology Cannabis Co. - West Branch",
+   "city": "West Branch",
+   "lat": 44.27617663265306,
+   "lon": -84.22641651020409,
+   "coord_source": "JointCommerce store page",
+   "miles": 189.9,
+   "minutes": 207
+  },
+  "j:gardens-dispensary-saginaw-courtside": {
+   "name": "Gardens Dispensary - Saginaw Courtside",
+   "city": "Saginaw",
+   "lat": 43.42245934693878,
+   "lon": -83.97109775510204,
+   "coord_source": "JointCommerce store page",
+   "miles": 129.9,
+   "minutes": 147
+  },
+  "j:herbology-cannabis-co-river-rouge-jefferson-ave": {
+   "name": "Herbology Cannabis Co. - River Rouge Jefferson Ave",
+   "city": "River Rouge",
+   "lat": 42.262464,
+   "lon": -83.137705,
+   "coord_source": "JointCommerce store page",
+   "miles": 32.6,
+   "minutes": 42
+  },
+  "j:higher-love-norway": {
+   "name": "Higher Love - Norway",
+   "city": "Norway",
+   "lat": 45.7919552,
+   "lon": -87.9210985,
+   "coord_source": "JointCommerce store page",
+   "miles": 504.5,
+   "minutes": 561
+  },
+  "j:moses-roses-2": {
+   "name": "Moses Roses",
+   "city": "Eastpointe",
+   "lat": 42.450799,
+   "lon": -82.941317,
+   "coord_source": "JointCommerce store page",
+   "miles": 50.9,
+   "minutes": 65
+  },
+  "j:planet-59": {
+   "name": "Planet 59",
+   "city": "Waterford",
+   "lat": 42.657579936134724,
+   "lon": -83.37920564843712,
+   "coord_source": "JointCommerce store page",
+   "miles": 58.2,
+   "minutes": 79
+  },
+  "j:royal-treatment": {
+   "name": "Royal Treatment",
+   "city": "Royal Oak",
+   "lat": 42.480250949524375,
+   "lon": -83.13923810059165,
+   "coord_source": "JointCommerce store page",
+   "miles": 50.3,
+   "minutes": 64
+  },
+  "j:herbal-solutions": {
+   "name": "Herbal Solutions",
+   "city": "Ypsilanti",
+   "lat": 42.24128685,
+   "lon": -83.61413752823364,
+   "coord_source": "JointCommerce store page",
+   "miles": 35.3,
+   "minutes": 46
+  },
+  "j:liv-cannabis-westland": {
+   "name": "LIV Cannabis - Westland",
+   "city": "Westland",
+   "lat": 42.3235367,
+   "lon": -83.4116873,
+   "coord_source": "JointCommerce store page",
+   "miles": 32.7,
+   "minutes": 42
+  },
+  "j:jars-cannabis-riverview": {
+   "name": "JARS Cannabis - Riverview",
+   "city": "Riverview",
+   "lat": 42.1732038,
+   "lon": -83.1898593,
+   "coord_source": "JointCommerce store page",
+   "miles": 23.2,
+   "minutes": 33
+  },
+  "j:skymint-big-rapids": {
+   "name": "Skymint - Big Rapids",
+   "city": "Big Rapids",
+   "lat": 43.68881464217107,
+   "lon": -85.48523384774161,
+   "coord_source": "JointCommerce store page",
+   "miles": 227.1,
+   "minutes": 248
+  },
+  "j:green-pharm-hazel-park": {
+   "name": "Green Pharm - Hazel Park",
+   "city": "Hazel Park",
+   "lat": 42.4612438,
+   "lon": -83.0973439,
+   "coord_source": "JointCommerce store page",
+   "miles": 47.8,
+   "minutes": 60
+  },
+  "j:the-fire-station-menominee": {
+   "name": "The Fire Station - Menominee",
+   "city": "Menominee",
+   "lat": 45.12694645,
+   "lon": -87.614407,
+   "coord_source": "JointCommerce store page",
+   "miles": 513.4,
+   "minutes": 574
+  },
+  "l:jars-kalamazoo": {
+   "name": "JARS - Kalamazoo",
+   "city": "Portage",
+   "lat": 42.2398,
+   "lon": -85.5596,
+   "coord_source": "710 Labs shop page",
+   "miles": 136.0,
+   "minutes": 155
+  },
+  "l:puff-madison-heights": {
+   "name": "PUFF - Madison Heights",
+   "city": "Madison Heights",
+   "lat": 42.5118,
+   "lon": -83.1068,
+   "coord_source": "710 Labs shop page",
+   "miles": 51.5,
+   "minutes": 64
+  },
+  "w:bloomery-cannabis": {
+   "name": "Bloomery Cannabis Mt Clemens - 21+ Recreational",
+   "city": "Mount Clemens",
+   "lat": 42.600136,
+   "lon": -82.874046,
+   "coord_source": "Weedmaps listing",
+   "miles": 63.3,
+   "minutes": 79
+  },
+  "w:clarity-cannabis-hazel-park": {
+   "name": "CLARITY Cannabis - Hazel Park",
+   "city": "Hazel Park",
+   "lat": 42.472841,
+   "lon": -83.104727,
+   "coord_source": "Weedmaps listing",
+   "miles": 48.2,
+   "minutes": 61
+  },
+  "w:green-pharm-clinic": {
+   "name": "Green Pharm - Detroit - Recreational!",
+   "city": "Detroit",
+   "lat": 42.275853,
+   "lon": -83.146319,
+   "coord_source": "Weedmaps listing",
+   "miles": 31.2,
+   "minutes": 38
+  },
+  "w:crave-cannabis": {
+   "name": "Crave Cannabis",
+   "city": "Monroe",
+   "lat": 41.90636,
+   "lon": -83.40674,
+   "coord_source": "Weedmaps listing",
+   "miles": 0.8,
+   "minutes": 2
+  },
+  "w:puff-river-rouge": {
+   "name": "PUFF River Rouge - RECREATIONAL 21+",
+   "city": "River Rouge",
+   "lat": 42.262243,
+   "lon": -83.13705,
+   "coord_source": "Weedmaps listing",
+   "miles": 32.7,
+   "minutes": 43
+  },
+  "w:house-of-dank-313": {
+   "name": "HOUSE OF DANK 8 MILE REC",
+   "city": "Detroit",
+   "lat": 42.446908,
+   "lon": -83.070098,
+   "coord_source": "Weedmaps listing",
+   "miles": 47.6,
+   "minutes": 60
+  },
+  "w:house-of-dank-garden-city-rec": {
+   "name": "HOUSE OF DANK GARDEN CITY REC",
+   "city": "Garden City",
+   "lat": 42.326755,
+   "lon": -83.359509,
+   "coord_source": "Weedmaps listing",
+   "miles": 35.4,
+   "minutes": 47
+  },
+  "w:joyology-6": {
+   "name": "Joyology - Sherwood Ave",
+   "city": "Center Line",
+   "lat": 42.476314,
+   "lon": -83.037262,
+   "coord_source": "Weedmaps listing",
+   "miles": 52.4,
+   "minutes": 67
+  },
+  "w:bowz-cannabis": {
+   "name": "BOWZ Cannabis",
+   "city": "Brownstown",
+   "lat": 42.155731,
+   "lon": -83.211842,
+   "coord_source": "Weedmaps listing",
+   "miles": 21.9,
+   "minutes": 30
+  },
+  "w:bowz-cannabis-1": {
+   "name": "Bowz - Luna Pier",
+   "city": "Luna Pier",
+   "lat": 41.807439,
+   "lon": -83.446285,
+   "coord_source": "Weedmaps listing",
+   "miles": 9.9,
+   "minutes": 15
+  },
+  "w:eleven-cannabis-co": {
+   "name": "Eleven Cannabis Co",
+   "city": "Berkley",
+   "lat": 42.489032,
+   "lon": -83.189653,
+   "coord_source": "Weedmaps listing",
+   "miles": 47.9,
+   "minutes": 65
+  },
+  "w:urb-cannabis-mt-morris-flint": {
+   "name": "URB CANNABIS - MT. MORRIS - FLINT",
+   "city": "Flint",
+   "lat": 43.061069,
+   "lon": -83.757859,
+   "coord_source": "Weedmaps listing",
+   "miles": 98.4,
+   "minutes": 112
+  },
+  "w:the-cakehouse-lansing": {
+   "name": "The Cake House - Lansing",
+   "city": "Lansing",
+   "lat": 42.68331,
+   "lon": -84.54749,
+   "coord_source": "Weedmaps listing",
+   "miles": 104.8,
+   "minutes": 119
+  },
+  "w:the-cake-house-pleasant-ridge": {
+   "name": "The Cake House - Pleasant Ridge",
+   "city": "Pleasant Ridge",
+   "lat": 42.47489,
+   "lon": -83.134769,
+   "coord_source": "Weedmaps listing",
+   "miles": 49.9,
+   "minutes": 63
+  },
+  "w:backpack-boyz-monroe": {
+   "name": "Backpack Boyz Monroe",
+   "city": "Monroe",
+   "lat": 41.880955,
+   "lon": -83.395685,
+   "coord_source": "Weedmaps listing",
+   "miles": 2.5,
+   "minutes": 7
+  },
+  "w:exotics-cannabis-2": {
+   "name": "Exotics Cannabis - Pontiac NOW OPENED!!",
+   "city": "Pontiac",
+   "lat": 42.65551,
+   "lon": -83.31378,
+   "coord_source": "Weedmaps listing",
+   "miles": 59.5,
+   "minutes": 83
+  },
+  "w:the-refinery-detroit": {
+   "name": "The Refinery Detroit",
+   "city": "Detroit",
+   "lat": 42.379937,
+   "lon": -83.241089,
+   "coord_source": "Weedmaps listing",
+   "miles": 40.2,
+   "minutes": 54
+  },
+  "w:king-of-budz-2": {
+   "name": "King of Budz - Ferndale",
+   "city": "Ferndale",
+   "lat": 42.460175,
+   "lon": -83.117835,
+   "coord_source": "Weedmaps listing",
+   "miles": 48.2,
+   "minutes": 61
+  },
+  "w:dacut": {
+   "name": "DACUT - FLINT",
+   "city": "Flint",
+   "lat": 43.00045,
+   "lon": -83.65397,
+   "coord_source": "Weedmaps listing",
+   "miles": 97.6,
+   "minutes": 112
+  },
+  "w:loud-cannabis": {
+   "name": "LOUD! Cannabis",
+   "city": "Warren",
+   "lat": 42.533759,
+   "lon": -83.084851,
+   "coord_source": "Weedmaps listing",
+   "miles": 54.2,
+   "minutes": 68
+  },
+  "w:the-cake-house-ann-arbor": {
+   "name": "The Cake House - Ann Arbor",
+   "city": "Ann Arbor",
+   "lat": 42.25569,
+   "lon": -83.73904,
+   "coord_source": "Weedmaps listing",
+   "miles": 38.0,
+   "minutes": 51
+  },
+  "w:royal-treatment": {
+   "name": "Royal Treatment",
+   "city": "Royal Oak",
+   "lat": 42.48014,
+   "lon": -83.13906,
+   "coord_source": "Weedmaps listing",
+   "miles": 50.8,
+   "minutes": 64
+  },
+  "w:zippy-cannabis": {
+   "name": "Zippy Cannabis",
+   "city": "Warren",
+   "lat": 42.4874,
+   "lon": -83.08438,
+   "coord_source": "Weedmaps listing",
+   "miles": 50.4,
+   "minutes": 63
+  },
+  "w:cloud-cannabis-new-baltimore": {
+   "name": "Cloud Cannabis - New Baltimore - REC 21+",
+   "city": "New Baltimore",
+   "lat": 42.67819,
+   "lon": -82.751222,
+   "coord_source": "Weedmaps listing",
+   "miles": 71.4,
+   "minutes": 89
+  },
+  "w:cloud-cannabis-utica-rec": {
+   "name": "Cloud Cannabis - Utica - REC 21+",
+   "city": "Utica",
+   "lat": 42.620354,
+   "lon": -83.032879,
+   "coord_source": "Weedmaps listing",
+   "miles": 62.6,
+   "minutes": 81
+  },
+  "w:mango-lansing": {
+   "name": "Mango Cannabis - Lansing",
+   "city": "Lansing",
+   "lat": 42.67587,
+   "lon": -84.54809,
+   "coord_source": "Weedmaps listing",
+   "miles": 104.3,
+   "minutes": 118
+  },
+  "w:blazed-cannabis-2": {
+   "name": "Blazed Cannabis",
+   "city": "Quincy",
+   "lat": 41.941352,
+   "lon": -84.897741,
+   "coord_source": "Weedmaps listing",
+   "miles": 81.7,
+   "minutes": 117
+  },
+  "w:king-of-budz-1": {
+   "name": "King of Budz - Monroe",
+   "city": "Monroe",
+   "lat": 41.88119,
+   "lon": -83.39359,
+   "coord_source": "Weedmaps listing",
+   "miles": 2.5,
+   "minutes": 7
+  },
+  "w:king-of-budz-inkster": {
+   "name": "King of Budz Inkster",
+   "city": "Inkster",
+   "lat": 42.289078,
+   "lon": -83.328881,
+   "coord_source": "Weedmaps listing",
+   "miles": 30.9,
+   "minutes": 42
+  },
+  "w:king-of-budz-roseville": {
+   "name": "King of Budz Roseville",
+   "city": "Roseville",
+   "lat": 42.516353,
+   "lon": -82.952877,
+   "coord_source": "Weedmaps listing",
+   "miles": 58.2,
+   "minutes": 72
+  },
+  "w:king-of-budz-taylor": {
+   "name": "King of Budz Taylor",
+   "city": "Taylor",
+   "lat": 42.19881,
+   "lon": -83.23794,
+   "coord_source": "Weedmaps listing",
+   "miles": 23.7,
+   "minutes": 30
+  },
+  "w:gramz-cannabis-detroit-1": {
+   "name": "Gramz Cannabis Detroit",
+   "city": "Detroit",
+   "lat": 42.447577,
+   "lon": -83.034946,
+   "coord_source": "Weedmaps listing",
+   "miles": 47.5,
+   "minutes": 63
+  },
+  "w:detroit-herbal-center": {
+   "name": "High Club Cannabis Co. Detroit",
+   "city": "Detroit",
+   "lat": 42.393391,
+   "lon": -83.159965,
+   "coord_source": "Weedmaps listing",
+   "miles": 42.6,
+   "minutes": 53
+  },
+  "w:dispo-hazel-park": {
+   "name": "Dispo Hazel Park",
+   "city": "Hazel Park",
+   "lat": 42.461395,
+   "lon": -83.110782,
+   "coord_source": "Weedmaps listing",
+   "miles": 47.8,
+   "minutes": 59
+  },
+  "w:exclusive-ann-arbor-recreational": {
+   "name": "Exclusive Cannabis - Ann Arbor Medical & Recreational",
+   "city": "Ann Arbor",
+   "lat": 42.23248,
+   "lon": -83.72588,
+   "coord_source": "Weedmaps listing",
+   "miles": 36.7,
+   "minutes": 51
+  },
+  "w:house-of-dank-fort-st": {
+   "name": "HOUSE OF DANK FORT ST REC",
+   "city": "Detroit",
+   "lat": 42.263,
+   "lon": -83.166259,
+   "coord_source": "Weedmaps listing",
+   "miles": 29.9,
+   "minutes": 37
+  },
+  "w:kinship-provisioning": {
+   "name": "Kinship Cannabis Co - Albion",
+   "city": "Albion",
+   "lat": 42.263633,
+   "lon": -84.645702,
+   "coord_source": "Weedmaps listing",
+   "miles": 86.3,
+   "minutes": 101
+  },
+  "w:mint-cannabis-2": {
+   "name": "Mint Cannabis - Monroe",
+   "city": "Monroe",
+   "lat": 41.91559,
+   "lon": -83.41816,
+   "coord_source": "Weedmaps listing",
+   "miles": 1.5,
+   "minutes": 5
+  },
+  "w:olswell-cannabis-co-5": {
+   "name": "Olswell Cannabis Co",
+   "city": "Adrian",
+   "lat": 41.88917,
+   "lon": -84.06174,
+   "coord_source": "Weedmaps listing",
+   "miles": 37.3,
+   "minutes": 61
+  },
+  "w:puff-monroe": {
+   "name": "PUFF Monroe - RECREATIONAL 21+ NOW OPEN!",
+   "city": "Monroe",
+   "lat": 41.88525,
+   "lon": -83.39253,
+   "coord_source": "Weedmaps listing",
+   "miles": 2.3,
+   "minutes": 7
+  },
+  "w:planet-59": {
+   "name": "Planet 59 - Recreational",
+   "city": "Waterford",
+   "lat": 42.65765,
+   "lon": -83.37941,
+   "coord_source": "Weedmaps listing",
+   "miles": 58.2,
+   "minutes": 79
+  },
+  "w:quality-roots-2": {
+   "name": "Quality Roots - Waterford",
+   "city": "Waterford",
+   "lat": 42.6616,
+   "lon": -83.4375,
+   "coord_source": "Weedmaps listing",
+   "miles": 56.3,
+   "minutes": 74
+  },
+  "w:quest-cannabis-1": {
+   "name": "Quest Cannabis",
+   "city": "Whitmore Lake",
+   "lat": 42.408419,
+   "lon": -83.761619,
+   "coord_source": "Weedmaps listing",
+   "miles": 49.3,
+   "minutes": 62
+  },
+  "w:vibe-consulting-llc": {
+   "name": "Vibe Inkster",
+   "city": "Inkster",
+   "lat": 42.31091,
+   "lon": -83.3293,
+   "coord_source": "Weedmaps listing",
+   "miles": 32.5,
+   "minutes": 45
+  },
+  "w:house-of-dank-ypsilanti-wayne": {
+   "name": "HOUSE OF DANK YPSILANTI REC",
+   "city": "Ypsilanti",
+   "lat": 42.24,
+   "lon": -83.59797,
+   "coord_source": "Weedmaps listing",
+   "miles": 34.8,
+   "minutes": 47
+  },
+  "w:jars-ann-arbor-packard": {
+   "name": "JARS Cannabis - Ann Arbor",
+   "city": "Ann Arbor",
+   "lat": 42.24515,
+   "lon": -83.7006,
+   "coord_source": "Weedmaps listing",
+   "miles": 37.2,
+   "minutes": 50
+  },
+  "w:jars-cannabis-hazel-park": {
+   "name": "JARS Cannabis - Hazel Park",
+   "city": "Hazel Park",
+   "lat": 42.447685,
+   "lon": -83.083781,
+   "coord_source": "Weedmaps listing",
+   "miles": 47.1,
+   "minutes": 59
+  },
+  "w:jars-mt-clemens": {
+   "name": "JARS Cannabis - Mt Clemens",
+   "city": "Mount Clemens",
+   "lat": 42.60067,
+   "lon": -82.9001,
+   "coord_source": "Weedmaps listing",
+   "miles": 62.3,
+   "minutes": 81
+  },
+  "w:jars-detroit-west": {
+   "name": "JARS Cannabis - West Detroit",
+   "city": "Detroit",
+   "lat": 42.445577,
+   "lon": -83.147494,
+   "coord_source": "Weedmaps listing",
+   "miles": 46.8,
+   "minutes": 63
+  },
+  "w:puff-madison-heights-oakland-county": {
+   "name": "PUFF Madison Heights - Recreational 21+",
+   "city": "Madison Heights",
+   "lat": 42.51175,
+   "lon": -83.106899,
+   "coord_source": "Weedmaps listing",
+   "miles": 51.5,
+   "minutes": 64
+  },
+  "w:timber-cannabis-co-holly": {
+   "name": "Timber Cannabis Co - Holly",
+   "city": "Holly",
+   "lat": 42.79747,
+   "lon": -83.62738,
+   "coord_source": "Weedmaps listing",
+   "miles": 73.6,
+   "minutes": 100
+  },
+  "w:dr-greenthumb-s-detroitt": {
+   "name": "FLY SHIFTER RECREATIONAL CANNABIS - DETROIT",
+   "city": "Warren",
+   "lat": 42.447743,
+   "lon": -83.045289,
+   "coord_source": "Weedmaps listing",
+   "miles": 48.7,
+   "minutes": 62
+  },
+  "w:nar-cannabis": {
+   "name": "NAR Cannabis - Inkster",
+   "city": "Inkster",
+   "lat": 42.28757,
+   "lon": -83.33424,
+   "coord_source": "Weedmaps listing",
+   "miles": 29.7,
+   "minutes": 43
+  },
+  "w:the-clinic-ypsilanti": {
+   "name": "The Clinic - Ypsilanti",
+   "city": "Ypsilanti",
+   "lat": 42.245496,
+   "lon": -83.622378,
+   "coord_source": "Weedmaps listing",
+   "miles": 36.1,
+   "minutes": 48
+  },
+  "w:cloud-cannabis-2": {
+   "name": "Cloud Cannabis - Ann Arbor - REC 21+",
+   "city": "Ann Arbor",
+   "lat": 42.297808,
+   "lon": -83.722701,
+   "coord_source": "Weedmaps listing",
+   "miles": 41.5,
+   "minutes": 55
+  },
+  "w:dispo-whitmore-lake": {
+   "name": "Dispo - Whitmore Lake",
+   "city": "Whitmore Lake",
+   "lat": 42.3788,
+   "lon": -83.760335,
+   "coord_source": "Weedmaps listing",
+   "miles": 47.4,
+   "minutes": 59
+  },
+  "w:cloud-cannabis-6": {
+   "name": "Cloud Cannabis - Detroit - REC 21+",
+   "city": "Grosse Pointe Park",
+   "lat": 42.39007,
+   "lon": -82.93449,
+   "coord_source": "Weedmaps listing",
+   "miles": 47.4,
+   "minutes": 63
+  },
+  "w:jars-cannabis-jackson": {
+   "name": "JARS Cannabis - Jackson",
+   "city": "Jackson",
+   "lat": 42.262366,
+   "lon": -84.424359,
+   "coord_source": "Weedmaps listing",
+   "miles": 75.9,
+   "minutes": 91
+  },
+  "w:jars-lansing": {
+   "name": "JARS Cannabis - Lansing",
+   "city": "Lansing",
+   "lat": 42.655117,
+   "lon": -84.532522,
+   "coord_source": "Weedmaps listing",
+   "miles": 104.3,
+   "minutes": 118
+  },
+  "w:jars-monroe": {
+   "name": "JARS Cannabis - Monroe",
+   "city": "Monroe",
+   "lat": 41.90286,
+   "lon": -83.42734,
+   "coord_source": "Weedmaps listing",
+   "miles": 2.2,
+   "minutes": 5
+  },
+  "w:jars-flint-mt-morris": {
+   "name": "JARS Cannabis - Mt. Morris",
+   "city": "Flint",
+   "lat": 43.061124,
+   "lon": -83.765183,
+   "coord_source": "Weedmaps listing",
+   "miles": 98.5,
+   "minutes": 112
+  },
+  "w:jars-river-rouge": {
+   "name": "JARS Cannabis - River Rouge",
+   "city": "River Rouge",
+   "lat": 42.262733,
+   "lon": -83.136896,
+   "coord_source": "Weedmaps listing",
+   "miles": 32.6,
+   "minutes": 42
+  },
+  "w:jars-cannabis-riverview": {
+   "name": "JARS Cannabis - Riverview",
+   "city": "Riverview",
+   "lat": 42.173192,
+   "lon": -83.18993,
+   "coord_source": "Weedmaps listing",
+   "miles": 23.2,
+   "minutes": 33
+  },
+  "w:levels-waterford": {
+   "name": "Levels Cannabis - Waterford",
+   "city": "Waterford",
+   "lat": 42.666199,
+   "lon": -83.328453,
+   "coord_source": "Weedmaps listing",
+   "miles": 60.0,
+   "minutes": 83
+  },
+  "w:pure-options-east-lansing": {
+   "name": "Pure Options Cannabis Dispensary Frandor",
+   "city": "Lansing",
+   "lat": 42.734542,
+   "lon": -84.508765,
+   "coord_source": "Weedmaps listing",
+   "miles": 105.0,
+   "minutes": 119
+  },
+  "w:pure-options-cannabis-dispensary-detroit": {
+   "name": "Pure Options Cannabis Dispensary Detroit",
+   "city": "Detroit",
+   "lat": 42.32163,
+   "lon": -83.113,
+   "coord_source": "Weedmaps listing",
+   "miles": 35.3,
+   "minutes": 46
+  },
+  "w:high-club": {
+   "name": "High Club Port Huron",
+   "city": "Port Huron",
+   "lat": 42.976566,
+   "lon": -82.433483,
+   "coord_source": "Weedmaps listing",
+   "miles": 97.6,
+   "minutes": 118
+  },
+  "w:gatsby-cannabis-co-2": {
+   "name": "Gatsby Cannabis Co. - Royal Oak",
+   "city": "Royal Oak",
+   "lat": 42.538211,
+   "lon": -83.178567,
+   "coord_source": "Weedmaps listing",
+   "miles": 56.1,
+   "minutes": 72
+  },
+  "w:michigan-s-finest-mmd-1": {
+   "name": "Michigan's Finest Cannabis Co.",
+   "city": "Romulus",
+   "lat": 42.26577,
+   "lon": -83.424153,
+   "coord_source": "Weedmaps listing",
+   "miles": 27.8,
+   "minutes": 37
+  },
+  "w:green-pharm": {
+   "name": "Green Pharm - Hazel Park - Recreational",
+   "city": "Hazel Park",
+   "lat": 42.46127,
+   "lon": -83.09736,
+   "coord_source": "Weedmaps listing",
+   "miles": 47.8,
+   "minutes": 59
+  },
+  "w:house-of-dank-gratiot-1": {
+   "name": "HOUSE OF DANK GRATIOT REC",
+   "city": "Detroit",
+   "lat": 42.412651,
+   "lon": -82.992942,
+   "coord_source": "Weedmaps listing",
+   "miles": 45.8,
+   "minutes": 59
+  },
+  "w:mood420": {
+   "name": "Zaza Cannabis Co",
+   "city": "Detroit",
+   "lat": 42.383481,
+   "lon": -83.236058,
+   "coord_source": "Weedmaps listing",
+   "miles": 40.0,
+   "minutes": 53
+  },
+  "w:happy-daze-3": {
+   "name": "Happy Daze",
+   "city": "Monroe",
+   "lat": 41.881881,
+   "lon": -83.394415,
+   "coord_source": "Weedmaps listing",
+   "miles": 2.4,
+   "minutes": 7
+  },
+  "w:smok-cannabis": {
+   "name": "Smók Cannabis",
+   "city": "Flint",
+   "lat": 42.99185,
+   "lon": -83.651172,
+   "coord_source": "Weedmaps listing",
+   "miles": 85.1,
+   "minutes": 112
+  },
+  "w:top-cannabis-outlet-3": {
+   "name": "Top Cannabis Outlet",
+   "city": "Burton",
+   "lat": 43.03286,
+   "lon": -83.632363,
+   "coord_source": "Weedmaps listing",
+   "miles": 99.6,
+   "minutes": 115
+  },
+  "w:top-cannabis-outlet-2": {
+   "name": "Top Cannabis Outlet - NOW OPEN!",
+   "city": "River Rouge",
+   "lat": 42.270433,
+   "lon": -83.135555,
+   "coord_source": "Weedmaps listing",
+   "miles": 32.1,
+   "minutes": 41
+  },
+  "w:puff-center-line": {
+   "name": "PUFF Center Line - OPEN NOW",
+   "city": "Center Line",
+   "lat": 42.48844,
+   "lon": -83.03388,
+   "coord_source": "Weedmaps listing",
+   "miles": 53.9,
+   "minutes": 67
+  },
+  "w:weedmart-359": {
+   "name": "Weedmart - Hamtramck - Detroit",
+   "city": "Hamtramck",
+   "lat": 42.40316,
+   "lon": -83.0626,
+   "coord_source": "Weedmaps listing",
+   "miles": 43.0,
+   "minutes": 56
+  },
+  "w:rush-cannabis-1": {
+   "name": "Rush Cannabis - Saline",
+   "city": "Saline",
+   "lat": 42.16167,
+   "lon": -83.79325,
+   "coord_source": "Weedmaps listing",
+   "miles": 32.8,
+   "minutes": 51
+  },
+  "w:king-of-budz": {
+   "name": "King of Budz - Detroit",
+   "city": "Detroit",
+   "lat": 42.399924,
+   "lon": -83.0011,
+   "coord_source": "Weedmaps listing",
+   "miles": 44.1,
+   "minutes": 56
+  },
+  "w:vibe-the-ultimate-cannabis-experience": {
+   "name": "Vibe - Quincy",
+   "city": "Quincy",
+   "lat": 41.94131,
+   "lon": -84.89814,
+   "coord_source": "Weedmaps listing",
+   "miles": 81.8,
+   "minutes": 118
+  },
+  "w:leaf-and-bud": {
+   "name": "Leaf and Bud Detroit",
+   "city": "Detroit",
+   "lat": 42.396033,
+   "lon": -83.137894,
+   "coord_source": "Weedmaps listing",
+   "miles": 42.7,
+   "minutes": 54
+  },
+  "w:stoney-leaf": {
+   "name": "Stoney Leaf",
+   "city": "Hamtramck",
+   "lat": 42.423092,
+   "lon": -83.038137,
+   "coord_source": "Weedmaps listing",
+   "miles": 45.5,
+   "minutes": 59
+  },
+  "w:cannabis-king": {
+   "name": "Cannabis King - Burton",
+   "city": "Burton",
+   "lat": 42.980591,
+   "lon": -83.667482,
+   "coord_source": "Weedmaps listing",
+   "miles": 95.2,
+   "minutes": 111
+  },
+  "w:the-mint-cannabis-roseville": {
+   "name": "Mint Cannabis - Roseville",
+   "city": "Roseville",
+   "lat": 42.508019,
+   "lon": -82.967748,
+   "coord_source": "Weedmaps listing",
+   "miles": 57.7,
+   "minutes": 72
+  },
+  "w:jars-centerline": {
+   "name": "JARS Cannabis - Center Line",
+   "city": "Center Line",
+   "lat": 42.489795,
+   "lon": -83.03377,
+   "coord_source": "Weedmaps listing",
+   "miles": 54.0,
+   "minutes": 67
+  },
+  "w:jars-chesterfield": {
+   "name": "JARS Cannabis - Chesterfield/New Baltimore",
+   "city": "Chesterfield",
+   "lat": 42.68003,
+   "lon": -82.82987,
+   "coord_source": "Weedmaps listing",
+   "miles": 69.0,
+   "minutes": 85
+  },
+  "w:jars-cannabis-madison-heights": {
+   "name": "JARS Cannabis - Madison Heights",
+   "city": "Madison Heights",
+   "lat": 42.50399,
+   "lon": -83.11655,
+   "coord_source": "Weedmaps listing",
+   "miles": 50.8,
+   "minutes": 63
+  },
+  "w:jars-port-huron": {
+   "name": "JARS Cannabis - Port Huron",
+   "city": "Port Huron",
+   "lat": 42.975823,
+   "lon": -82.42369,
+   "coord_source": "Weedmaps listing",
+   "miles": 97.2,
+   "minutes": 117
+  },
+  "w:smilez-flint": {
+   "name": "Smilez Dispensary Burton",
+   "city": "Burton",
+   "lat": 43.03226,
+   "lon": -83.62839,
+   "coord_source": "Weedmaps listing",
+   "miles": 99.8,
+   "minutes": 116
+  },
+  "w:jars-cannabis-east-detroit": {
+   "name": "JARS Cannabis - East Detroit",
+   "city": "Detroit",
+   "lat": 42.44807,
+   "lon": -83.007458,
+   "coord_source": "Weedmaps listing",
+   "miles": 47.7,
+   "minutes": 65
+  },
+  "w:jars-cannabis-utica": {
+   "name": "JARS Cannabis - Utica",
+   "city": "Utica",
+   "lat": 42.62802,
+   "lon": -83.0091,
+   "coord_source": "Weedmaps listing",
+   "miles": 65.4,
+   "minutes": 84
+  },
+  "w:jars-flint": {
+   "name": "JARS Cannabis - Flint",
+   "city": "Flint",
+   "lat": 43.0193,
+   "lon": -83.635266,
+   "coord_source": "Weedmaps listing",
+   "miles": 98.4,
+   "minutes": 113
+  },
+  "w:rush-cannabis-oxford": {
+   "name": "Rush Cannabis - Oxford",
+   "city": "Oxford",
+   "lat": 42.827816,
+   "lon": -83.266676,
+   "coord_source": "Weedmaps listing",
+   "miles": 79.0,
+   "minutes": 98
+  },
+  "w:jars-cannabis-milan": {
+   "name": "JARS Cannabis - Milan",
+   "city": "Milan",
+   "lat": 42.094796,
+   "lon": -83.675931,
+   "coord_source": "Weedmaps listing",
+   "miles": 24.9,
+   "minutes": 36
+  },
+  "w:jars-cannabis-okemos": {
+   "name": "JARS Cannabis - Okemos",
+   "city": "Okemos",
+   "lat": 42.68394,
+   "lon": -84.431651,
+   "coord_source": "Weedmaps listing",
+   "miles": 98.0,
+   "minutes": 111
+  },
+  "w:bazonzoes-8": {
+   "name": "Bazonzoes | South Lansing | Recreational",
+   "city": "Lansing",
+   "lat": 42.66147,
+   "lon": -84.539845,
+   "coord_source": "Weedmaps listing",
+   "miles": 103.8,
+   "minutes": 117
+  },
+  "j:quality-roots-hamtramck": {
+   "name": "Quality Roots - Hamtramck",
+   "city": "Hamtramck",
+   "lat": 42.397000285714284,
+   "lon": -83.06721671428572,
+   "coord_source": "JointCommerce store page",
+   "miles": 42.4,
+   "minutes": 54
+  },
+  "w:vive-cannabis-co": {
+   "name": "Vive cannabis co",
+   "city": "Detroit",
+   "lat": 42.377435,
+   "lon": -83.028772,
+   "coord_source": "Weedmaps listing",
+   "miles": 41.9,
+   "minutes": 53
+  },
+  "w:premier-provisioning-centerllc": {
+   "name": "Premier Cannabis Caro",
+   "city": "Caro",
+   "lat": 43.496686,
+   "lon": -83.387068,
+   "coord_source": "Weedmaps listing",
+   "miles": 128.4,
+   "minutes": 172
+  },
+  "w:rush-cannabis": {
+   "name": "Rush Cannabis",
+   "city": "Hazel Park",
+   "lat": 42.47447,
+   "lon": -83.104815,
+   "coord_source": "Weedmaps listing",
+   "miles": 48.3,
+   "minutes": 61
+  },
+  "w:jazz-club-inkster": {
+   "name": "The Jazz Cannabis Club - Inkster",
+   "city": "Inkster",
+   "lat": 42.2948027,
+   "lon": -83.309164,
+   "coord_source": "Weedmaps listing",
+   "miles": 32.4,
+   "minutes": 45
+  },
+  "w:gramz-cannabis-hazel-park": {
+   "name": "Gramz Cannabis - Hazel Park",
+   "city": "Hazel Park",
+   "lat": 42.459992,
+   "lon": -83.106369,
+   "coord_source": "Weedmaps listing",
+   "miles": 47.7,
+   "minutes": 59
+  },
+  "w:high-society-lenox": {
+   "name": "High Society Lenox - NOW OPEN",
+   "city": "Lenox",
+   "lat": 42.747585,
+   "lon": -82.774974,
+   "coord_source": "Weedmaps listing",
+   "miles": 74.6,
+   "minutes": 92
+  },
+  "j:31-cannabis-park-place": {
+   "name": "31 Cannabis - Park Place",
+   "city": "Muskegon",
+   "lat": 43.2175959,
+   "lon": -86.2539529,
+   "coord_source": "JointCommerce store page",
+   "miles": 212.9,
+   "minutes": 236
+  },
+  "j:420-factory-detroit": {
+   "name": "420 Factory - Detroit",
+   "city": "Detroit",
+   "lat": 42.3482849,
+   "lon": -83.1968935,
+   "coord_source": "JointCommerce store page",
+   "miles": 36.3,
+   "minutes": 49
+  },
+  "j:altitude-cannabis-company-recreational-cannabis-dispensary-21-medical-patients-are-welcomed": {
+   "name": "Altitude Cannabis Company - Recreational Cannabis Dispensary 21+ Medical Patients are welcomed!",
+   "city": "Bay City",
+   "lat": 43.6126809,
+   "lon": -83.91391759999999,
+   "coord_source": "JointCommerce store page",
+   "miles": 140.7,
+   "minutes": 158
+  },
+  "j:ascend-cannabis-grand-rapids-28th-st": {
+   "name": "Ascend Cannabis - Grand Rapids - 28th St",
+   "city": "Grand Rapids",
+   "lat": 42.9135166,
+   "lon": -85.5981311,
+   "coord_source": "JointCommerce store page",
+   "miles": 168.1,
+   "minutes": 189
+  },
+  "j:authentic-231": {
+   "name": "Authentic 231",
+   "city": "Manistee",
+   "lat": 44.2582986,
+   "lon": -86.3183681,
+   "coord_source": "JointCommerce store page",
+   "miles": 278.4,
+   "minutes": 318
+  },
+  "j:banzen-dispensary": {
+   "name": "Banzen Dispensary",
+   "city": "Coldwater",
+   "lat": 41.935512,
+   "lon": -84.9804236,
+   "coord_source": "JointCommerce store page",
+   "miles": 86.3,
+   "minutes": 125
+  },
+  "j:cookies-grand-rapids": {
+   "name": "Cookies - Grand Rapids",
+   "city": "Grand Rapids",
+   "lat": 42.99561936734694,
+   "lon": -85.6770624489796,
+   "coord_source": "JointCommerce store page",
+   "miles": 176.1,
+   "minutes": 195
+  },
+  "j:dank-garden": {
+   "name": "Dank Garden",
+   "city": "Detroit",
+   "lat": 42.394973,
+   "lon": -83.148663,
+   "coord_source": "JointCommerce store page",
+   "miles": 43.2,
+   "minutes": 54
+  },
+  "j:exclusive-grand-rapids": {
+   "name": "Exclusive - Grand Rapids",
+   "city": "Grand Rapids",
+   "lat": 42.9092076,
+   "lon": -85.6092052,
+   "coord_source": "JointCommerce store page",
+   "miles": 168.8,
+   "minutes": 190
+  },
+  "j:exclusive-kalamazoo": {
+   "name": "Exclusive - Kalamazoo",
+   "city": "Kalamazoo",
+   "lat": 42.2806827,
+   "lon": -85.5341296,
+   "coord_source": "JointCommerce store page",
+   "miles": 134.7,
+   "minutes": 155
+  },
+  "j:exclusive-muskegon": {
+   "name": "Exclusive - Muskegon",
+   "city": "Muskegon",
+   "lat": 43.2342844,
+   "lon": -86.131049,
+   "coord_source": "JointCommerce store page",
+   "miles": 211.6,
+   "minutes": 238
+  },
+  "j:first-class-cannabis-camden": {
+   "name": "First Class Cannabis - Camden",
+   "city": "Camden",
+   "lat": 41.7557248,
+   "lon": -84.7572312,
+   "coord_source": "JointCommerce store page",
+   "miles": 98.1,
+   "minutes": 122
+  },
+  "j:green-genie-dearborn-heights-warren-ave": {
+   "name": "Green Genie - Dearborn Heights - Warren Ave",
+   "city": "Detroit",
+   "lat": 42.34334,
+   "lon": -83.236371,
+   "coord_source": "JointCommerce store page",
+   "miles": 37.3,
+   "minutes": 50
+  },
+  "j:greencare-recreational": {
+   "name": "GreenCare Recreational",
+   "city": "River Rouge",
+   "lat": 42.269901440361444,
+   "lon": -83.1355449692771,
+   "coord_source": "JointCommerce store page",
+   "miles": 32.4,
+   "minutes": 42
+  },
+  "j:high-club-detroit": {
+   "name": "High Club - Detroit",
+   "city": "Detroit",
+   "lat": 42.3934009,
+   "lon": -83.1599688,
+   "coord_source": "JointCommerce store page",
+   "miles": 42.6,
+   "minutes": 53
+  },
+  "j:high-club-port-huron": {
+   "name": "High Club - Port Huron",
+   "city": "Port Huron",
+   "lat": 42.9765875,
+   "lon": -82.4334841,
+   "coord_source": "JointCommerce store page",
+   "miles": 97.6,
+   "minutes": 118
+  },
+  "j:high-in-the-pines": {
+   "name": "High In The Pines",
+   "city": "Baldwin",
+   "lat": 43.900382,
+   "lon": -85.803262,
+   "coord_source": "JointCommerce store page",
+   "miles": 242.2,
+   "minutes": 275
+  },
+  "j:high-profile-ironwood": {
+   "name": "High Profile - Ironwood",
+   "city": "Ironwood",
+   "lat": 46.4635457,
+   "lon": -90.1724912,
+   "coord_source": "JointCommerce store page",
+   "miles": 625.6,
+   "minutes": 715
+  },
+  "j:high-profile-kalamazoo-west-michigan-rec": {
+   "name": "High Profile - Kalamazoo West Michigan (Rec)",
+   "city": "Kalamazoo",
+   "lat": 42.2898849,
+   "lon": -85.5952348,
+   "coord_source": "JointCommerce store page",
+   "miles": 138.0,
+   "minutes": 160
+  },
+  "j:high-profile-muskegon-rec": {
+   "name": "High Profile - Muskegon (Rec)",
+   "city": "Muskegon",
+   "lat": 43.2191914,
+   "lon": -86.2129093,
+   "coord_source": "JointCommerce store page",
+   "miles": 211.1,
+   "minutes": 233
+  },
+  "j:high-way-61": {
+   "name": "High-Way 61",
+   "city": "Standish",
+   "lat": 43.98391737,
+   "lon": -84.02097346,
+   "coord_source": "JointCommerce store page",
+   "miles": 166.7,
+   "minutes": 183
+  },
+  "j:house-of-zen": {
+   "name": "House of Zen",
+   "city": "Detroit",
+   "lat": 42.3869213,
+   "lon": -82.9517974,
+   "coord_source": "JointCommerce store page",
+   "miles": 46.5,
+   "minutes": 61
+  },
+  "j:inhale-detroit": {
+   "name": "Inhale Detroit",
+   "city": "Detroit",
+   "lat": 42.449744,
+   "lon": -82.959737,
+   "coord_source": "JointCommerce store page",
+   "miles": 49.1,
+   "minutes": 66
+  },
+  "j:jars-cannabis-oxford-1": {
+   "name": "JARS Cannabis - Oxford",
+   "city": "Oxford",
+   "lat": 42.8078875,
+   "lon": -83.2490325,
+   "coord_source": "JointCommerce store page",
+   "miles": 77.3,
+   "minutes": 95
+  },
+  "j:jars-cannabis-oxford": {
+   "name": "JARS Cannabis - Oxford",
+   "city": "Oxford",
+   "lat": 42.8264309,
+   "lon": -83.252633,
+   "coord_source": "JointCommerce store page",
+   "miles": 79.1,
+   "minutes": 99
+  },
+  "j:jars-cannabis-saginaw": {
+   "name": "JARS Cannabis - Saginaw",
+   "city": "Saginaw",
+   "lat": 43.43825,
+   "lon": -83.949401,
+   "coord_source": "JointCommerce store page",
+   "miles": 129.5,
+   "minutes": 146
+  },
+  "j:levels-cannabis-ironwood": {
+   "name": "Levels Cannabis - Ironwood",
+   "city": "Ironwood",
+   "lat": 46.4629601,
+   "lon": -90.1672795,
+   "coord_source": "JointCommerce store page",
+   "miles": 625.3,
+   "minutes": 714
+  },
+  "j:levels-cannabis-waterford": {
+   "name": "Levels Cannabis - Waterford",
+   "city": "Waterford",
+   "lat": 42.6663808,
+   "lon": -83.3287322,
+   "coord_source": "JointCommerce store page",
+   "miles": 60.0,
+   "minutes": 83
+  },
+  "j:lighthouse-traverse-city": {
+   "name": "Lighthouse - Traverse City",
+   "city": "Traverse City",
+   "lat": 44.754843,
+   "lon": -85.595812,
+   "coord_source": "JointCommerce store page",
+   "miles": 280.8,
+   "minutes": 321
+  },
+  "j:muha-meds-michigan-ave": {
+   "name": "Muha Meds - Michigan Ave",
+   "city": "Detroit",
+   "lat": 42.331358,
+   "lon": -83.1409511,
+   "coord_source": "JointCommerce store page",
+   "miles": 35.7,
+   "minutes": 47
+  },
+  "j:nar-cannabis-inkster": {
+   "name": "NAR Cannabis - Inkster",
+   "city": "Inkster",
+   "lat": 42.288546211127304,
+   "lon": -83.33408161718663,
+   "coord_source": "JointCommerce store page",
+   "miles": 29.7,
+   "minutes": 43
+  },
+  "j:new-standard-hazel-park": {
+   "name": "New Standard - Hazel Park",
+   "city": "Hazel Park",
+   "lat": 42.4755938,
+   "lon": -83.1042552,
+   "coord_source": "JointCommerce store page",
+   "miles": 48.5,
+   "minutes": 61
+  },
+  "j:nirvana-center-center-line": {
+   "name": "Nirvana Center - Center Line",
+   "city": "Center Line",
+   "lat": 42.47162315075377,
+   "lon": -83.03602916582915,
+   "coord_source": "JointCommerce store page",
+   "miles": 49.3,
+   "minutes": 67
+  },
+  "j:nirvana-center-coldwater": {
+   "name": "Nirvana Center - Coldwater",
+   "city": "Coldwater",
+   "lat": 41.935195,
+   "lon": -84.971891,
+   "coord_source": "JointCommerce store page",
+   "miles": 85.7,
+   "minutes": 124
+  },
+  "j:nirvana-center-kalamazoo": {
+   "name": "Nirvana Center - Kalamazoo",
+   "city": "Kalamazoo",
+   "lat": 42.295507,
+   "lon": -85.643589,
+   "coord_source": "JointCommerce store page",
+   "miles": 140.4,
+   "minutes": 164
+  },
+  "j:nirvana-center-monroe": {
+   "name": "Nirvana Center - Monroe",
+   "city": "Monroe",
+   "lat": 41.8808038,
+   "lon": -83.3948557,
+   "coord_source": "JointCommerce store page",
+   "miles": 2.5,
+   "minutes": 6
+  },
+  "j:noxx-plainfield": {
+   "name": "NOXX - Plainfield",
+   "city": "Grand Rapids",
+   "lat": 42.9856649,
+   "lon": -85.6665813,
+   "coord_source": "JointCommerce store page",
+   "miles": 174.4,
+   "minutes": 195
+  },
+  "j:planet-jane": {
+   "name": "Planet Jane",
+   "city": "Ypsilanti",
+   "lat": 42.25359245087692,
+   "lon": -83.6197276058632,
+   "coord_source": "JointCommerce store page",
+   "miles": 36.2,
+   "minutes": 48
+  },
+  "j:puff-cannabis-oscoda": {
+   "name": "PUFF Cannabis - Oscoda",
+   "city": "Oscoda",
+   "lat": 44.4149921,
+   "lon": -83.32891,
+   "coord_source": "JointCommerce store page",
+   "miles": 219.6,
+   "minutes": 261
+  },
+  "j:puff-hamtramck": {
+   "name": "PUFF - Hamtramck",
+   "city": "Hamtramck",
+   "lat": 42.404174,
+   "lon": -83.0631195,
+   "coord_source": "JointCommerce store page",
+   "miles": 43.1,
+   "minutes": 57
+  },
+  "j:pure-cannabis-monroe": {
+   "name": "Pure Cannabis - Monroe",
+   "city": "Monroe",
+   "lat": 41.897424,
+   "lon": -83.417081,
+   "coord_source": "JointCommerce store page",
+   "miles": 1.8,
+   "minutes": 4
+  },
+  "j:pure-cannabis-new-baltimore": {
+   "name": "Pure Cannabis - New Baltimore",
+   "city": "New Baltimore",
+   "lat": 42.6830961,
+   "lon": -82.7554449,
+   "coord_source": "JointCommerce store page",
+   "miles": 71.9,
+   "minutes": 91
+  },
+  "j:quality-roots-corunna": {
+   "name": "Quality Roots - Corunna",
+   "city": "Corunna",
+   "lat": 42.985461,
+   "lon": -84.137594,
+   "coord_source": "JointCommerce store page",
+   "miles": 115.9,
+   "minutes": 135
+  },
+  "j:sozo-flint": {
+   "name": "Sozo - Flint",
+   "city": "Flint",
+   "lat": 43.0248492,
+   "lon": -83.6853812,
+   "coord_source": "JointCommerce store page",
+   "miles": 97.1,
+   "minutes": 112
+  },
+  "j:sozo-saginaw": {
+   "name": "Sozo - Saginaw",
+   "city": "Saginaw",
+   "lat": 43.4434268,
+   "lon": -83.9759815,
+   "coord_source": "JointCommerce store page",
+   "miles": 130.6,
+   "minutes": 149
+  },
+  "j:the-fire-station-ironwood": {
+   "name": "The Fire Station Ironwood",
+   "city": "Ironwood",
+   "lat": 46.4628548,
+   "lon": -90.1569044,
+   "coord_source": "JointCommerce store page",
+   "miles": 624.8,
+   "minutes": 714
+  },
+  "j:the-grassy-knoll": {
+   "name": "The Grassy Knoll",
+   "city": "Muskegon",
+   "lat": 43.201128,
+   "lon": -86.258447,
+   "coord_source": "JointCommerce store page",
+   "miles": 211.2,
+   "minutes": 233
+  },
+  "j:the-green-door-south-haven": {
+   "name": "The Green Door - South Haven",
+   "city": "South Haven",
+   "lat": 42.382363,
+   "lon": -86.269043,
+   "coord_source": "JointCommerce store page",
+   "miles": 182.3,
+   "minutes": 214
+  },
+  "j:the-green-door-watervliet": {
+   "name": "The Green Door - Watervliet",
+   "city": "Watervliet",
+   "lat": 42.18062,
+   "lon": -86.26131,
+   "coord_source": "JointCommerce store page",
+   "miles": 172.7,
+   "minutes": 194
+  },
+  "j:the-trap-cannabis-co": {
+   "name": "The Trap Cannabis Co.",
+   "city": "Muskegon",
+   "lat": 43.2193485,
+   "lon": -86.2495798,
+   "coord_source": "JointCommerce store page",
+   "miles": 213.0,
+   "minutes": 236
+  },
+  "j:true-leaf-sturgis": {
+   "name": "True Leaf - Sturgis",
+   "city": "Sturgis",
+   "lat": 41.807263,
+   "lon": -85.4323475,
+   "coord_source": "JointCommerce store page",
+   "miles": 131.3,
+   "minutes": 157
+  },
+  "j:ultra-cannabis-recreational-medical": {
+   "name": "Ultra Cannabis - Recreational & Medical",
+   "city": "Detroit",
+   "lat": 42.443908,
+   "lon": -83.2216274,
+   "coord_source": "JointCommerce store page",
+   "miles": 43.4,
+   "minutes": 57
+  },
+  "j:uniq-cannabis": {
+   "name": "Uniq Cannabis",
+   "city": "Monroe",
+   "lat": 41.876388,
+   "lon": -83.39375,
+   "coord_source": "JointCommerce store page",
+   "miles": 3.0,
+   "minutes": 9
+  },
+  "j:west-coast-rec": {
+   "name": "West Coast (Rec)",
+   "city": "Detroit",
+   "lat": 42.3955044,
+   "lon": -83.1556948,
+   "coord_source": "JointCommerce store page",
+   "miles": 42.8,
+   "minutes": 53
+  },
+  "w:pure-cannabis-outlet": {
+   "name": "Pure Cannabis Outlet - Monroe",
+   "city": "Monroe",
+   "lat": 41.89717,
+   "lon": -83.41729,
+   "coord_source": "Weedmaps listing",
+   "miles": 1.8,
+   "minutes": 4
+  },
+  "w:exclusive-monroe": {
+   "name": "Exclusive Cookies - Monroe Medical & Recreational",
+   "city": "Monroe",
+   "lat": 41.88621,
+   "lon": -83.3939,
+   "coord_source": "Weedmaps listing",
+   "miles": 2.2,
+   "minutes": 6
+  },
+  "w:uniq-cannabis": {
+   "name": "Uniq Cannabis Dispensary Monroe",
+   "city": "Monroe",
+   "lat": 41.8791,
+   "lon": -83.39167,
+   "coord_source": "Weedmaps listing",
+   "miles": 15.4,
+   "minutes": 21
+  },
+  "w:hometown-provisions-llc": {
+   "name": "Blue Sky Cannabis Co.",
+   "city": "Belleville",
+   "lat": 42.202855,
+   "lon": -83.477957,
+   "coord_source": "Weedmaps listing",
+   "miles": 25.2,
+   "minutes": 40
+  },
+  "w:smilez-ypsilanti-wayne": {
+   "name": "Smilez Dispensary Wayne",
+   "city": "Wayne",
+   "lat": 42.279108,
+   "lon": -83.411956,
+   "coord_source": "Weedmaps listing",
+   "miles": 29.8,
+   "minutes": 39
+  },
+  "w:muha-meds-ypsilanti": {
+   "name": "Muha Meds Ypsilanti - Recreational",
+   "city": "Ypsilanti",
+   "lat": 42.242168,
+   "lon": -83.617589,
+   "coord_source": "Weedmaps listing",
+   "miles": 35.6,
+   "minutes": 46
+  },
+  "w:planet-jane": {
+   "name": "Planet Jane - The Only Place To Get Yours",
+   "city": "Ypsilanti",
+   "lat": 42.253455,
+   "lon": -83.62067,
+   "coord_source": "Weedmaps listing",
+   "miles": 36.3,
+   "minutes": 49
+  },
+  "w:endo-4": {
+   "name": "ENDO VIBE CANNABIS CENTERS - YPSI",
+   "city": "Ypsilanti",
+   "lat": 42.256145,
+   "lon": -83.628367,
+   "coord_source": "Weedmaps listing",
+   "miles": 36.8,
+   "minutes": 50
+  },
+  "w:moses-roses": {
+   "name": "Moses Roses",
+   "city": "Lincoln Park",
+   "lat": 42.26284,
+   "lon": -83.17711,
+   "coord_source": "Weedmaps listing",
+   "miles": 30.0,
+   "minutes": 38
+  },
+  "w:dispo-ann-arbor": {
+   "name": "First Class Cannabis - Ann Arbor",
+   "city": "Ann Arbor",
+   "lat": 42.229973,
+   "lon": -83.713349,
+   "coord_source": "Weedmaps listing",
+   "miles": 35.9,
+   "minutes": 49
+  },
+  "w:herbology-cannabis-co-rec": {
+   "name": "Herbology Cannabis Co. - Jefferson Ave - Recreational",
+   "city": "River Rouge",
+   "lat": 42.262504,
+   "lon": -83.137758,
+   "coord_source": "Weedmaps listing",
+   "miles": 32.6,
+   "minutes": 42
+  },
+  "w:turtle-pie-co-1": {
+   "name": "The Flower Bowl - River Rouge",
+   "city": "River Rouge",
+   "lat": 42.278163,
+   "lon": -83.131344,
+   "coord_source": "Weedmaps listing",
+   "miles": 32.3,
+   "minutes": 42
+  },
+  "w:green-genie-warren-ave": {
+   "name": "Green Genie Dearborn Heights",
+   "city": "Detroit",
+   "lat": 42.34337,
+   "lon": -83.23639,
+   "coord_source": "Weedmaps listing",
+   "miles": 37.3,
+   "minutes": 50
+  },
+  "w:muha-meds-1": {
+   "name": "Muha Meds Michigan Ave",
+   "city": "Detroit",
+   "lat": 42.331447,
+   "lon": -83.140877,
+   "coord_source": "Weedmaps listing",
+   "miles": 35.7,
+   "minutes": 47
+  },
+  "w:420-factory": {
+   "name": "420 Factory - NOW REC",
+   "city": "Detroit",
+   "lat": 42.348214,
+   "lon": -83.196999,
+   "coord_source": "Weedmaps listing",
+   "miles": 36.4,
+   "minutes": 49
+  },
+  "w:light-em-up-cannabis-company": {
+   "name": "LIGHT EM UP CANNABIS",
+   "city": "Detroit",
+   "lat": 42.34414,
+   "lon": -83.12841,
+   "coord_source": "Weedmaps listing",
+   "miles": 37.5,
+   "minutes": 50
+  },
+  "w:endovibe": {
+   "name": "ENDO VIBE CANNABIS CENTERS - ADRIAN",
+   "city": "Adrian",
+   "lat": 41.8897,
+   "lon": -84.03348,
+   "coord_source": "Weedmaps listing",
+   "miles": 35.9,
+   "minutes": 59
+  },
+  "w:levels-cannabis-6": {
+   "name": "Levels Cannabis",
+   "city": "Adrian",
+   "lat": 41.883228,
+   "lon": -84.043858,
+   "coord_source": "Weedmaps listing",
+   "miles": 36.8,
+   "minutes": 61
+  },
+  "w:exotics-cannabis": {
+   "name": "Exotics Cannabis - Adrian - NOW OPEN!",
+   "city": "Adrian",
+   "lat": 41.905193,
+   "lon": -84.071742,
+   "coord_source": "Weedmaps listing",
+   "miles": 38.2,
+   "minutes": 64
+  },
+  "w:plan-b-wellness-center-detroit": {
+   "name": "Plan B Wellness Center",
+   "city": "Detroit",
+   "lat": 42.44346,
+   "lon": -83.240961,
+   "coord_source": "Weedmaps listing",
+   "miles": 44.4,
+   "minutes": 59
+  },
+  "w:ultra-cannabis": {
+   "name": "Ultra Cannabis - Recreational",
+   "city": "Detroit",
+   "lat": 42.443925,
+   "lon": -83.221622,
+   "coord_source": "Weedmaps listing",
+   "miles": 43.4,
+   "minutes": 57
+  },
+  "w:puff-cannabis-company": {
+   "name": "Exclusive Hamtramck - RECREATIONAL 21+",
+   "city": "Hamtramck",
+   "lat": 42.404113,
+   "lon": -83.063234,
+   "coord_source": "Weedmaps listing",
+   "miles": 43.1,
+   "minutes": 57
+  },
+  "w:house-of-zen-2": {
+   "name": "House of Zen",
+   "city": "Detroit",
+   "lat": 42.386891,
+   "lon": -82.951765,
+   "coord_source": "Weedmaps listing",
+   "miles": 46.5,
+   "minutes": 61
+  },
+  "w:muha-meds-detroit": {
+   "name": "Muha Meds - Detroit",
+   "city": "Detroit",
+   "lat": 42.415204,
+   "lon": -82.939162,
+   "coord_source": "Weedmaps listing",
+   "miles": 47.4,
+   "minutes": 60
+  },
+  "w:pure-cannabis-1": {
+   "name": "Pure Cannabis Outlet - Warren",
+   "city": "Warren",
+   "lat": 42.476722,
+   "lon": -83.083993,
+   "coord_source": "Weedmaps listing",
+   "miles": 49.9,
+   "minutes": 63
+  },
+  "w:420-dank-422": {
+   "name": "420 Dank",
+   "city": "Detroit",
+   "lat": 42.449055,
+   "lon": -82.986469,
+   "coord_source": "Weedmaps listing",
+   "miles": 48.6,
+   "minutes": 66
+  },
+  "w:nirvana-center-center-line-rec": {
+   "name": "Nirvana Center - Center Line (REC)",
+   "city": "Center Line",
+   "lat": 42.472188,
+   "lon": -83.0359,
+   "coord_source": "Weedmaps listing",
+   "miles": 49.3,
+   "minutes": 67
+  },
+  "w:inhale-detroit": {
+   "name": "Inhale Detroit",
+   "city": "Detroit",
+   "lat": 42.449733,
+   "lon": -82.959741,
+   "coord_source": "Weedmaps listing",
+   "miles": 49.1,
+   "minutes": 66
+  },
+  "w:liberty-madison-heights": {
+   "name": "Liberty Madison Heights",
+   "city": "Madison Heights",
+   "lat": 42.510829,
+   "lon": -83.11686,
+   "coord_source": "Weedmaps listing",
+   "miles": 51.3,
+   "minutes": 63
+  },
+  "w:the-grove-27": {
+   "name": "The Grove",
+   "city": "Center Line",
+   "lat": 42.487345,
+   "lon": -83.031822,
+   "coord_source": "Weedmaps listing",
+   "miles": 53.9,
+   "minutes": 67
+  },
+  "w:moses-roses-eastpointe-1": {
+   "name": "Moses Roses Eastpointe",
+   "city": "Eastpointe",
+   "lat": 42.450774,
+   "lon": -82.94134,
+   "coord_source": "Weedmaps listing",
+   "miles": 50.9,
+   "minutes": 65
+  },
+  "w:420-dank-423": {
+   "name": "420 Dank - Jackson",
+   "city": "Jackson",
+   "lat": 42.27674,
+   "lon": -84.312165,
+   "coord_source": "Weedmaps listing",
+   "miles": 69.4,
+   "minutes": 84
+  },
+  "w:choice-labs": {
+   "name": "CHOICE PAGE AVE",
+   "city": "Jackson",
+   "lat": 42.238457,
+   "lon": -84.359224,
+   "coord_source": "Weedmaps listing",
+   "miles": 74.6,
+   "minutes": 90
+  },
+  "w:high-q-cannabis": {
+   "name": "High Q Cannabis",
+   "city": "Chesterfield",
+   "lat": 42.66687,
+   "lon": -82.84394,
+   "coord_source": "Weedmaps listing",
+   "miles": 68.0,
+   "minutes": 85
+  },
+  "w:stoned-goat-cannabis": {
+   "name": "Stoned Goat Cannabis",
+   "city": "Osseo",
+   "lat": 41.8851,
+   "lon": -84.55978,
+   "coord_source": "Weedmaps listing",
+   "miles": 65.4,
+   "minutes": 103
+  },
+  "w:jars-oxford": {
+   "name": "JARS Cannabis - Oxford",
+   "city": "Oxford",
+   "lat": 42.80797,
+   "lon": -83.249027,
+   "coord_source": "Weedmaps listing",
+   "miles": 77.3,
+   "minutes": 95
+  },
+  "w:pure-new-baltimore-recreational-medical": {
+   "name": "Pure Cannabis Outlet - New Baltimore",
+   "city": "New Baltimore",
+   "lat": 42.682611,
+   "lon": -82.756077,
+   "coord_source": "Weedmaps listing",
+   "miles": 72.0,
+   "minutes": 92
+  },
+  "w:pure-retail": {
+   "name": "Pure Cannabis Outlet - Oxford",
+   "city": "Oxford",
+   "lat": 42.81556,
+   "lon": -83.25081,
+   "coord_source": "Weedmaps listing",
+   "miles": 78.2,
+   "minutes": 98
+  },
+  "w:high-profile-webberville": {
+   "name": "High Profile - Webberville",
+   "city": "Webberville",
+   "lat": 42.657803,
+   "lon": -84.191571,
+   "coord_source": "Weedmaps listing",
+   "miles": 86.4,
+   "minutes": 100
+  },
+  "w:sfp-cannabis": {
+   "name": "South Flint Plaza Cannabis",
+   "city": "Flint",
+   "lat": 42.980219,
+   "lon": -83.691234,
+   "coord_source": "Weedmaps listing",
+   "miles": 93.7,
+   "minutes": 108
+  },
+  "w:local-roots-cannabis-perry": {
+   "name": "Local Roots Cannabis- Perry",
+   "city": "Perry",
+   "lat": 42.83369,
+   "lon": -84.22002,
+   "coord_source": "Weedmaps listing",
+   "miles": 98.4,
+   "minutes": 116
+  },
+  "w:smilez-coldwater-reading": {
+   "name": "Smilez Dispensary - Quincy",
+   "city": "Quincy",
+   "lat": 41.945971,
+   "lon": -84.87782,
+   "coord_source": "Weedmaps listing",
+   "miles": 80.7,
+   "minutes": 115
+  },
+  "w:flint-town-cannabis": {
+   "name": "Flint Town Cannabis",
+   "city": "Flint",
+   "lat": 43.002221,
+   "lon": -83.73154,
+   "coord_source": "Weedmaps listing",
+   "miles": 94.1,
+   "minutes": 107
+  },
+  "w:premier-cannabis-flushing": {
+   "name": "Premier Cannabis Flushing",
+   "city": "Flushing",
+   "lat": 43.059826,
+   "lon": -83.794279,
+   "coord_source": "Weedmaps listing",
+   "miles": 100.0,
+   "minutes": 114
+  },
+  "w:810-collective": {
+   "name": "810 Collective",
+   "city": "Flint",
+   "lat": 43.066462,
+   "lon": -83.76438,
+   "coord_source": "Weedmaps listing",
+   "miles": 99.0,
+   "minutes": 114
+  },
+  "j:burn-cannabis-retail": {
+   "name": "Burn Cannabis Retail",
+   "city": "Warren",
+   "lat": 42.474465,
+   "lon": -83.046259,
+   "coord_source": "JointCommerce store page",
+   "miles": 53.2,
+   "minutes": 66
+  },
+  "j:burn-cannabis-roseville": {
+   "name": "Burn Cannabis - Roseville",
+   "city": "Roseville",
+   "lat": 42.5176694,
+   "lon": -82.9506809,
+   "coord_source": "JointCommerce store page",
+   "miles": 58.3,
+   "minutes": 72
+  },
+  "j:cannabis-king": {
+   "name": "Cannabis King",
+   "city": "Burton",
+   "lat": 42.979972706536714,
+   "lon": -83.6676780668989,
+   "coord_source": "JointCommerce store page",
+   "miles": 95.2,
+   "minutes": 111
+  },
+  "j:cannaisseur-recreational": {
+   "name": "Cannaisseur Recreational",
+   "city": "Lansing",
+   "lat": 42.7657741,
+   "lon": -84.5424527,
+   "coord_source": "JointCommerce store page",
+   "miles": 108.9,
+   "minutes": 126
+  },
+  "j:cho-stanton-now-open": {
+   "name": "CHO Stanton - NOW OPEN!",
+   "city": "Stanton",
+   "lat": 43.292467,
+   "lon": -85.081395,
+   "coord_source": "JointCommerce store page",
+   "miles": 169.1,
+   "minutes": 199
+  },
+  "j:crafted-leaf-grand-rapids": {
+   "name": "Crafted Leaf - Grand Rapids",
+   "city": "Grand Rapids",
+   "lat": 42.9703535,
+   "lon": -85.6493343,
+   "coord_source": "JointCommerce store page",
+   "miles": 173.0,
+   "minutes": 192
+  },
+  "j:depot-dispo": {
+   "name": "Depot Dispo",
+   "city": "Leslie",
+   "lat": 42.4517063,
+   "lon": -84.429131,
+   "coord_source": "JointCommerce store page",
+   "miles": 88.2,
+   "minutes": 104
+  },
+  "j:dispo-bay-city-south": {
+   "name": "Dispo - Bay City South",
+   "city": "Bay City",
+   "lat": 43.604692,
+   "lon": -83.915158,
+   "coord_source": "JointCommerce store page",
+   "miles": 140.1,
+   "minutes": 157
+  },
+  "j:elevated-exotics-republic": {
+   "name": "Elevated Exotics - Republic",
+   "city": "Republic",
+   "lat": 46.385105,
+   "lon": -87.9938039,
+   "coord_source": "JointCommerce store page",
+   "miles": 516.2,
+   "minutes": 581
+  },
+  "j:envy-canna": {
+   "name": "Envy Canna",
+   "city": "Muskegon",
+   "lat": 43.2337737,
+   "lon": -86.151306,
+   "coord_source": "JointCommerce store page",
+   "miles": 214.2,
+   "minutes": 237
+  },
+  "j:essence-provisioning-center-harper-woods": {
+   "name": "Essence Provisioning Center - Harper Woods",
+   "city": "Harper Woods",
+   "lat": 42.4400318,
+   "lon": -82.9483148,
+   "coord_source": "JointCommerce store page",
+   "miles": 50.0,
+   "minutes": 65
+  },
+  "j:first-class-cannabis-benton-harbor": {
+   "name": "First Class Cannabis - Benton Harbor",
+   "city": "Benton Harbor",
+   "lat": 42.1168749,
+   "lon": -86.4525267,
+   "coord_source": "JointCommerce store page",
+   "miles": 184.1,
+   "minutes": 209
+  },
+  "j:gage-cannabis-grand-rapids-rec": {
+   "name": "Gage Cannabis - Grand Rapids (Rec)",
+   "city": "Grand Rapids",
+   "lat": 43.0039484,
+   "lon": -85.5934851,
+   "coord_source": "JointCommerce store page",
+   "miles": 172.3,
+   "minutes": 191
+  },
+  "j:gramz-cannabis-lapeer": {
+   "name": "Gramz Cannabis - Lapeer",
+   "city": "Lapeer",
+   "lat": 43.05070341,
+   "lon": -83.30449135,
+   "coord_source": "JointCommerce store page",
+   "miles": 95.7,
+   "minutes": 123
+  },
+  "j:gramz-cannabis-mt-morris": {
+   "name": "Gramz Cannabis - Mt. Morris",
+   "city": "Mount Morris",
+   "lat": 43.13514,
+   "lon": -83.68254,
+   "coord_source": "JointCommerce store page",
+   "miles": 104.6,
+   "minutes": 123
+  },
+  "j:great-lakes-exotics-cannabis-co-gaylord-otsego": {
+   "name": "Great Lakes Exotics Cannabis Co - Gaylord Otsego",
+   "city": "Gaylord",
+   "lat": 44.993247,
+   "lon": -84.6765928,
+   "coord_source": "JointCommerce store page",
+   "miles": 254.8,
+   "minutes": 271
+  },
+  "j:green-pharm-menominee": {
+   "name": "Green Pharm - Menominee",
+   "city": "Menominee",
+   "lat": 45.1183804,
+   "lon": -87.6141576,
+   "coord_source": "JointCommerce store page",
+   "miles": 513.9,
+   "minutes": 575
+  },
+  "j:green-pharm-traverse-city-recreational-medical": {
+   "name": "Green Pharm - Traverse City - Recreational & Medical",
+   "city": "Traverse City",
+   "lat": 44.750417,
+   "lon": -85.575376,
+   "coord_source": "JointCommerce store page",
+   "miles": 279.5,
+   "minutes": 319
+  },
+  "j:green-tree-relief-coldwater": {
+   "name": "Green Tree Relief - Coldwater",
+   "city": "Coldwater",
+   "lat": 41.9371852,
+   "lon": -84.9786576,
+   "coord_source": "JointCommerce store page",
+   "miles": 86.0,
+   "minutes": 124
+  },
+  "j:green-tree-relief-reading": {
+   "name": "Green Tree Relief - Reading",
+   "city": "Reading",
+   "lat": 41.8392064,
+   "lon": -84.7481799,
+   "coord_source": "JointCommerce store page",
+   "miles": 82.9,
+   "minutes": 118
+  },
+  "j:high-profile-buchanan": {
+   "name": "High Profile - Buchanan",
+   "city": "Buchanan",
+   "lat": 41.8269149,
+   "lon": -86.3502799,
+   "coord_source": "JointCommerce store page",
+   "miles": 184.9,
+   "minutes": 214
+  },
+  "j:high-profile-webberville": {
+   "name": "High Profile - Webberville",
+   "city": "Webberville",
+   "lat": 42.663077,
+   "lon": -84.1972412,
+   "coord_source": "JointCommerce store page",
+   "miles": 85.8,
+   "minutes": 98
+  },
+  "j:high-society-big-rapids": {
+   "name": "High Society - Big Rapids",
+   "city": "Big Rapids",
+   "lat": 43.689490864217106,
+   "lon": -85.48525108477416,
+   "coord_source": "JointCommerce store page",
+   "miles": 227.1,
+   "minutes": 248
+  },
+  "j:high-society-charlotte": {
+   "name": "High Society - Charlotte",
+   "city": "Charlotte",
+   "lat": 42.5715827,
+   "lon": -84.8259624,
+   "coord_source": "JointCommerce store page",
+   "miles": 122.0,
+   "minutes": 138
+  },
+  "j:high-society-saline": {
+   "name": "High Society - Saline",
+   "city": "Saline",
+   "lat": 42.1723225,
+   "lon": -83.77206405,
+   "coord_source": "JointCommerce store page",
+   "miles": 34.8,
+   "minutes": 49
+  },
+  "j:horticultural-urban-botanicals-hub": {
+   "name": "Horticultural Urban Botanicals (H.U.B.)",
+   "city": "Saginaw",
+   "lat": 43.444212,
+   "lon": -83.885,
+   "coord_source": "JointCommerce store page",
+   "miles": 127.8,
+   "minutes": 145
+  },
+  "j:hydrobudz": {
+   "name": "Hydrobudz",
+   "city": "Brooklyn",
+   "lat": 42.1096765,
+   "lon": -84.2453003,
+   "coord_source": "JointCommerce store page",
+   "miles": 48.7,
+   "minutes": 74
+  },
+  "j:jailhouse-cannabis-mancelona": {
+   "name": "Jailhouse Cannabis - Mancelona",
+   "city": "Mancelona",
+   "lat": 44.90263,
+   "lon": -85.061139,
+   "coord_source": "JointCommerce store page",
+   "miles": 262.0,
+   "minutes": 297
+  },
+  "j:jars-cannabis-milan": {
+   "name": "JARS Cannabis - Milan",
+   "city": "Milan",
+   "lat": 42.0948106,
+   "lon": -83.6759494,
+   "coord_source": "JointCommerce store page",
+   "miles": 24.9,
+   "minutes": 36
+  },
+  "j:jars-cannabis-okemos": {
+   "name": "JARS Cannabis - Okemos",
+   "city": "Okemos",
+   "lat": 42.6838713,
+   "lon": -84.4316676,
+   "coord_source": "JointCommerce store page",
+   "miles": 98.0,
+   "minutes": 111
+  },
+  "j:jars-cannabis-owosso": {
+   "name": "JARS Cannabis - Owosso",
+   "city": "Owosso",
+   "lat": 42.9972956,
+   "lon": -84.1689842,
+   "coord_source": "JointCommerce store page",
+   "miles": 111.0,
+   "minutes": 136
+  },
+  "j:jars-cannabis-saugatuck": {
+   "name": "JARS Cannabis - Saugatuck",
+   "city": "Fennville",
+   "lat": 42.626969,
+   "lon": -86.210849,
+   "coord_source": "JointCommerce store page",
+   "miles": 178.6,
+   "minutes": 219
+  },
+  "j:jars-cannabis-wayland": {
+   "name": "JARS Cannabis - Wayland",
+   "city": "Wayland",
+   "lat": 42.67355096969697,
+   "lon": -85.6433073939394,
+   "coord_source": "JointCommerce store page",
+   "miles": 159.8,
+   "minutes": 192
+  },
+  "j:levels-cannabis-grand-haven": {
+   "name": "Levels Cannabis - Grand Haven",
+   "city": "Grand Haven",
+   "lat": 43.0669932,
+   "lon": -86.2160141,
+   "coord_source": "JointCommerce store page",
+   "miles": 205.9,
+   "minutes": 231
+  },
+  "j:levels-cannabis-niles": {
+   "name": "Levels Cannabis - Niles",
+   "city": "Niles",
+   "lat": 41.814988,
+   "lon": -86.2474272,
+   "coord_source": "JointCommerce store page",
+   "miles": 174.6,
+   "minutes": 207
+  },
+  "j:liv-cannabis-lake-orion": {
+   "name": "LIV Cannabis - Lake Orion",
+   "city": "Lake Orion",
+   "lat": 42.777119,
+   "lon": -83.238844,
+   "coord_source": "JointCommerce store page",
+   "miles": 75.1,
+   "minutes": 91
+  },
+  "j:liv-cannabis-lansing": {
+   "name": "LIV Cannabis - Lansing",
+   "city": "Lansing",
+   "lat": 42.6668566,
+   "lon": -84.5861113,
+   "coord_source": "JointCommerce store page",
+   "miles": 106.0,
+   "minutes": 119
+  },
+  "j:liv": {
+   "name": "Liv",
+   "city": "Ferndale",
+   "lat": 42.4675474,
+   "lon": -83.1236124,
+   "coord_source": "JointCommerce store page",
+   "miles": 48.8,
+   "minutes": 62
+  },
+  "j:local-roots-cannabis-perry": {
+   "name": "Local Roots Cannabis - Perry",
+   "city": "Perry",
+   "lat": 42.83382359,
+   "lon": -84.22013801,
+   "coord_source": "JointCommerce store page",
+   "miles": 98.4,
+   "minutes": 116
+  },
+  "j:lumberjacks-provisioning-center-dowling": {
+   "name": "Lumberjack's Provisioning Center - Dowling",
+   "city": "Dowling",
+   "lat": 42.5225566,
+   "lon": -85.2531908,
+   "coord_source": "JointCommerce store page",
+   "miles": 131.3,
+   "minutes": 159
+  },
+  "j:lume-cannabis-co-adrian": {
+   "name": "Lume Cannabis Co. - Adrian",
+   "city": "Adrian",
+   "lat": 41.8879175,
+   "lon": -84.0441206,
+   "coord_source": "JointCommerce store page",
+   "miles": 36.5,
+   "minutes": 60
+  },
+  "j:lume-cannabis-co-ann-arbor": {
+   "name": "Lume Cannabis Co. - Ann Arbor",
+   "city": "Ann Arbor",
+   "lat": 42.2731009,
+   "lon": -83.7776031,
+   "coord_source": "JointCommerce store page",
+   "miles": 41.9,
+   "minutes": 55
+  },
+  "j:lume-cannabis-co-bear-creek": {
+   "name": "Lume Cannabis Co. - Bear Creek",
+   "city": "Petoskey",
+   "lat": 45.3551132,
+   "lon": -84.9690017,
+   "coord_source": "JointCommerce store page",
+   "miles": 291.7,
+   "minutes": 321
+  },
+  "j:lume-cannabis-co-berkley": {
+   "name": "Lume Cannabis Co. - Berkley",
+   "city": "Berkley",
+   "lat": 42.5033581,
+   "lon": -83.1769411,
+   "coord_source": "JointCommerce store page",
+   "miles": 53.0,
+   "minutes": 67
+  },
+  "j:lume-cannabis-co-big-rapids": {
+   "name": "Lume Cannabis Co. - Big Rapids",
+   "city": "Big Rapids",
+   "lat": 43.6883039,
+   "lon": -85.4848246,
+   "coord_source": "JointCommerce store page",
+   "miles": 227.1,
+   "minutes": 248
+  },
+  "j:lume-cannabis-co-birch-run": {
+   "name": "Lume Cannabis Co. - Birch Run",
+   "city": "Birch Run",
+   "lat": 43.2497949,
+   "lon": -83.7661142,
+   "coord_source": "JointCommerce store page",
+   "miles": 111.8,
+   "minutes": 126
+  },
+  "j:lume-cannabis-co-cadillac": {
+   "name": "Lume Cannabis Co. - Cadillac",
+   "city": "Cadillac",
+   "lat": 44.23888149512215,
+   "lon": -85.39659508284414,
+   "coord_source": "JointCommerce store page",
+   "miles": 232.6,
+   "minutes": 263
+  },
+  "j:lume-cannabis-co-coldwater": {
+   "name": "Lume Cannabis Co. - Coldwater",
+   "city": "Coldwater",
+   "lat": 41.9338879,
+   "lon": -84.9704534,
+   "coord_source": "JointCommerce store page",
+   "miles": 85.7,
+   "minutes": 124
+  },
+  "j:lume-cannabis-co-escanaba": {
+   "name": "Lume Cannabis Co. - Escanaba",
+   "city": "Escanaba",
+   "lat": 45.73036144,
+   "lon": -87.09583812,
+   "coord_source": "JointCommerce store page",
+   "miles": 462.4,
+   "minutes": 512
+  },
+  "j:lume-cannabis-co-gaylord": {
+   "name": "Lume Cannabis Co. - Gaylord",
+   "city": "Gaylord",
+   "lat": 45.0227917,
+   "lon": -84.6872849,
+   "coord_source": "JointCommerce store page",
+   "miles": 257.9,
+   "minutes": 275
+  },
+  "j:lume-cannabis-co-grand-rapids": {
+   "name": "Lume Cannabis Co. - Grand Rapids",
+   "city": "Grand Rapids",
+   "lat": 42.88802,
+   "lon": -85.6454991,
+   "coord_source": "JointCommerce store page",
+   "miles": 171.2,
+   "minutes": 193
+  },
+  "j:lume-cannabis-co-holly": {
+   "name": "Lume Cannabis Co. - Holly",
+   "city": "Holly",
+   "lat": 42.805956,
+   "lon": -83.6290881,
+   "coord_source": "JointCommerce store page",
+   "miles": 74.6,
+   "minutes": 100
+  },
+  "j:lume-cannabis-co-houghton": {
+   "name": "Lume Cannabis Co. - Houghton",
+   "city": "Houghton",
+   "lat": 47.1094027,
+   "lon": -88.5864094,
+   "coord_source": "JointCommerce store page",
+   "miles": 575.2,
+   "minutes": 663
+  },
+  "j:lume-cannabis-co-iron-mountain": {
+   "name": "Lume Cannabis Co. - Iron Mountain",
+   "city": "Iron Mountain",
+   "lat": 45.821467,
+   "lon": -88.0645909,
+   "coord_source": "JointCommerce store page",
+   "miles": 512.3,
+   "minutes": 570
+  },
+  "j:lume-cannabis-co-lowell": {
+   "name": "Lume Cannabis Co. - Lowell",
+   "city": "Lowell",
+   "lat": 42.9317285,
+   "lon": -85.3559327,
+   "coord_source": "JointCommerce store page",
+   "miles": 157.7,
+   "minutes": 179
+  },
+  "j:lume-cannabis-co-mackinaw-city": {
+   "name": "Lume Cannabis Co. - Mackinaw City",
+   "city": "Mackinaw City",
+   "lat": 45.7690272,
+   "lon": -84.7325574,
+   "coord_source": "JointCommerce store page",
+   "miles": 313.5,
+   "minutes": 329
+  },
+  "j:lume-cannabis-co-manistique": {
+   "name": "Lume Cannabis Co. - Manistique",
+   "city": "Manistique",
+   "lat": 45.950926,
+   "lon": -86.256735,
+   "coord_source": "JointCommerce store page",
+   "miles": 407.7,
+   "minutes": 443
+  },
+  "j:lume-cannabis-co-menominee": {
+   "name": "Lume Cannabis Co. - Menominee",
+   "city": "Menominee",
+   "lat": 45.1245258,
+   "lon": -87.6125902,
+   "coord_source": "JointCommerce store page",
+   "miles": 513.5,
+   "minutes": 574
+  },
+  "j:lume-cannabis-co-monroe": {
+   "name": "Lume Cannabis Co. - Monroe",
+   "city": "Monroe",
+   "lat": 41.8992338,
+   "lon": -83.4127525,
+   "coord_source": "JointCommerce store page",
+   "miles": 1.5,
+   "minutes": 3
+  },
+  "j:lume-cannabis-co-mt-pleasant-broomfield": {
+   "name": "Lume Cannabis Co. - Mt Pleasant Broomfield",
+   "city": "Mount Pleasant",
+   "lat": 43.582854,
+   "lon": -84.766041,
+   "coord_source": "JointCommerce store page",
+   "miles": 170.7,
+   "minutes": 188
+  },
+  "j:lume-cannabis-co-petersburg": {
+   "name": "Lume Cannabis Co. - Petersburg",
+   "city": "Petersburg",
+   "lat": 41.905692,
+   "lon": -83.664308,
+   "coord_source": "JointCommerce store page",
+   "miles": 16.4,
+   "minutes": 25
+  },
+  "j:lume-cannabis-co-petoskey": {
+   "name": "Lume Cannabis Co. - Petoskey",
+   "city": "Petoskey",
+   "lat": 45.3898818,
+   "lon": -84.9079531,
+   "coord_source": "JointCommerce store page",
+   "miles": 296.2,
+   "minutes": 330
+  },
+  "j:lume-cannabis-co-portage": {
+   "name": "Lume Cannabis Co. - Portage",
+   "city": "Portage",
+   "lat": 42.2396547,
+   "lon": -85.5361721,
+   "coord_source": "JointCommerce store page",
+   "miles": 135.4,
+   "minutes": 156
+  },
+  "j:lume-cannabis-co-saginaw": {
+   "name": "Lume Cannabis Co. - Saginaw",
+   "city": "Saginaw",
+   "lat": 43.4369774,
+   "lon": -83.9897817,
+   "coord_source": "JointCommerce store page",
+   "miles": 131.3,
+   "minutes": 149
+  },
+  "j:lume-cannabis-co-sault-ste-marie": {
+   "name": "Lume Cannabis Co. - Sault Ste. Marie",
+   "city": "Sault Sainte Marie",
+   "lat": 46.4632035,
+   "lon": -84.3610461,
+   "coord_source": "JointCommerce store page",
+   "miles": 369.8,
+   "minutes": 392
+  },
+  "j:lume-cannabis-co-southfield": {
+   "name": "Lume Cannabis Co. - Southfield",
+   "city": "Southfield",
+   "lat": 42.48473455,
+   "lon": -83.26079111977853,
+   "coord_source": "JointCommerce store page",
+   "miles": 47.0,
+   "minutes": 62
+  },
+  "j:lume-cannabis-co-traverse-city-munson": {
+   "name": "Lume Cannabis Co. - Traverse City Munson",
+   "city": "Traverse City",
+   "lat": 44.754345,
+   "lon": -85.5721059,
+   "coord_source": "JointCommerce store page",
+   "miles": 279.3,
+   "minutes": 318
+  },
+  "j:lume-cannabis-co-traverse-city": {
+   "name": "Lume Cannabis Co. - Traverse City",
+   "city": "Traverse City",
+   "lat": 44.7638971,
+   "lon": -85.6286023,
+   "coord_source": "JointCommerce store page",
+   "miles": 282.4,
+   "minutes": 324
+  },
+  "j:michigans-finest-cannabis-co": {
+   "name": "Michigan's Finest Cannabis Co",
+   "city": "Wayne",
+   "lat": 42.26623,
+   "lon": -83.424616,
+   "coord_source": "JointCommerce store page",
+   "miles": 27.9,
+   "minutes": 37
+  },
+  "j:mood-cannabis-company-jackson": {
+   "name": "Mood Cannabis Company - Jackson",
+   "city": "Jackson",
+   "lat": 42.2402147,
+   "lon": -84.3636859,
+   "coord_source": "JointCommerce store page",
+   "miles": 74.9,
+   "minutes": 90
+  },
+  "j:moses-roses-chesaning": {
+   "name": "Moses Roses - Chesaning",
+   "city": "Chesaning",
+   "lat": 43.1846948,
+   "lon": -84.1146032,
+   "coord_source": "JointCommerce store page",
+   "miles": 124.7,
+   "minutes": 147
+  },
+  "j:moses-roses-waterford": {
+   "name": "Moses Roses - Waterford",
+   "city": "Waterford",
+   "lat": 42.70301437381006,
+   "lon": -83.40345095639056,
+   "coord_source": "JointCommerce store page",
+   "miles": 60.3,
+   "minutes": 81
+  },
+  "j:moses-roses": {
+   "name": "Moses Roses",
+   "city": "Lincoln Park",
+   "lat": 42.2643326,
+   "lon": -83.1754905,
+   "coord_source": "JointCommerce store page",
+   "miles": 29.9,
+   "minutes": 37
+  },
+  "j:native-son-detroit-llc": {
+   "name": "Native Son Detroit LLC",
+   "city": "Bay City",
+   "lat": 43.601139591836734,
+   "lon": -83.90201171428572,
+   "coord_source": "JointCommerce store page",
+   "miles": 140.6,
+   "minutes": 158
+  },
+  "j:natures-medicines-battle-creek": {
+   "name": "Nature's Medicines - Battle Creek",
+   "city": "Battle Creek",
+   "lat": 42.299368,
+   "lon": -85.176083,
+   "coord_source": "JointCommerce store page",
+   "miles": 115.3,
+   "minutes": 134
+  },
+  "j:natures-releaf-burton": {
+   "name": "Nature's ReLeaf - Burton",
+   "city": "Burton",
+   "lat": 42.9722372,
+   "lon": -83.6533619,
+   "coord_source": "JointCommerce store page",
+   "miles": 83.7,
+   "minutes": 109
+  },
+  "j:natures-releaf-grand-rapids": {
+   "name": "Nature's ReLeaf - Grand Rapids",
+   "city": "Grand Rapids",
+   "lat": 42.9848778,
+   "lon": -85.6851617,
+   "coord_source": "JointCommerce store page",
+   "miles": 175.4,
+   "minutes": 195
+  },
+  "j:olswell-cannabis-co-traverse-city": {
+   "name": "Olswell Cannabis Co - Traverse City",
+   "city": "Traverse City",
+   "lat": 44.7637941,
+   "lon": -85.6058841,
+   "coord_source": "JointCommerce store page",
+   "miles": 281.3,
+   "minutes": 322
+  },
+  "j:outpost-marquette": {
+   "name": "Outpost - Marquette",
+   "city": "Marquette",
+   "lat": 46.54866,
+   "lon": -87.467938,
+   "coord_source": "JointCommerce store page",
+   "miles": 484.4,
+   "minutes": 539
+  },
+  "j:planted-provisioning-bay-city": {
+   "name": "Planted Provisioning - Bay City",
+   "city": "Bay City",
+   "lat": 43.6248054,
+   "lon": -83.9137683,
+   "coord_source": "JointCommerce store page",
+   "miles": 141.6,
+   "minutes": 158
+  },
+  "j:planted-provisioning-flint-rec": {
+   "name": "Planted Provisioning - Flint (Rec)",
+   "city": "Flint",
+   "lat": 42.98110592929293,
+   "lon": -83.71181307070707,
+   "coord_source": "JointCommerce store page",
+   "miles": 92.7,
+   "minutes": 106
+  },
+  "j:planted-provisioning-whitmore-rec": {
+   "name": "Planted Provisioning - Whitmore (Rec)",
+   "city": "Whitmore Lake",
+   "lat": 42.4230058,
+   "lon": -83.76183,
+   "coord_source": "JointCommerce store page",
+   "miles": 50.6,
+   "minutes": 63
+  },
+  "j:premier-cannabis-caro": {
+   "name": "Premier Cannabis - Caro",
+   "city": "Caro",
+   "lat": 43.4965406,
+   "lon": -83.386862,
+   "coord_source": "JointCommerce store page",
+   "miles": 128.4,
+   "minutes": 172
+  },
+  "j:puff-madison-heights": {
+   "name": "PUFF - Madison Heights",
+   "city": "Madison Heights",
+   "lat": 42.511761,
+   "lon": -83.10688,
+   "coord_source": "JointCommerce store page",
+   "miles": 51.5,
+   "minutes": 64
+  },
+  "j:puff-monroe": {
+   "name": "PUFF - Monroe",
+   "city": "Monroe",
+   "lat": 41.885903,
+   "lon": -83.391646,
+   "coord_source": "JointCommerce store page",
+   "miles": 2.3,
+   "minutes": 7
+  },
+  "j:rush-cannabis-saline": {
+   "name": "Rush Cannabis - Saline",
+   "city": "Saline",
+   "lat": 42.1617395,
+   "lon": -83.793164,
+   "coord_source": "JointCommerce store page",
+   "miles": 32.8,
+   "minutes": 51
+  },
+  "j:sapura-coldwater": {
+   "name": "Sapura - Coldwater",
+   "city": "Coldwater",
+   "lat": 41.9346988,
+   "lon": -84.9698394,
+   "coord_source": "JointCommerce store page",
+   "miles": 85.7,
+   "minutes": 124
+  },
+  "j:skymint-east-lansing": {
+   "name": "Skymint - East Lansing",
+   "city": "East Lansing",
+   "lat": 42.76793888,
+   "lon": -84.5037248,
+   "coord_source": "JointCommerce store page",
+   "miles": 107.5,
+   "minutes": 122
+  },
+  "j:skymint-grand-rapids-plainfield": {
+   "name": "Skymint - Grand Rapids (Plainfield)",
+   "city": "Grand Rapids",
+   "lat": 43.0249119,
+   "lon": -85.6331209,
+   "coord_source": "JointCommerce store page",
+   "miles": 174.9,
+   "minutes": 194
+  },
+  "j:smooch": {
+   "name": "Smooch",
+   "city": "Oakley",
+   "lat": 43.141247,
+   "lon": -84.168148,
+   "coord_source": "JointCommerce store page",
+   "miles": 120.6,
+   "minutes": 149
+  },
+  "j:spark-cannabis-co": {
+   "name": "Spark Cannabis Co.",
+   "city": "Caro",
+   "lat": 43.4716349,
+   "lon": -83.4147793,
+   "coord_source": "JointCommerce store page",
+   "miles": 144.3,
+   "minutes": 173
+  },
+  "j:stash-house-traverse-city": {
+   "name": "Stash House - Traverse City",
+   "city": "Traverse City",
+   "lat": 44.7464842,
+   "lon": -85.6363599,
+   "coord_source": "JointCommerce store page",
+   "miles": 276.8,
+   "minutes": 325
+  },
+  "j:sun-provisions": {
+   "name": "Sun Provisions",
+   "city": "Decatur",
+   "lat": 42.108071,
+   "lon": -85.974803,
+   "coord_source": "JointCommerce store page",
+   "miles": 164.0,
+   "minutes": 188
+  },
+  "j:the-botanical-co-middleville": {
+   "name": "The Botanical Co - Middleville",
+   "city": "Middleville",
+   "lat": 42.717377,
+   "lon": -85.4694063,
+   "coord_source": "JointCommerce store page",
+   "miles": 152.9,
+   "minutes": 191
+  },
+  "j:the-exhibit-cannabis-co-port-huron": {
+   "name": "The Exhibit Cannabis Co. - Port Huron",
+   "city": "Port Huron",
+   "lat": 42.984826,
+   "lon": -82.4364409,
+   "coord_source": "JointCommerce store page",
+   "miles": 99.9,
+   "minutes": 119
+  },
+  "j:timber-cannabis-co-allegan": {
+   "name": "Timber Cannabis Co - Allegan",
+   "city": "Allegan",
+   "lat": 42.525295005721226,
+   "lon": -85.84996245645556,
+   "coord_source": "JointCommerce store page",
+   "miles": 155.3,
+   "minutes": 186
+  },
+  "j:timber-cannabis-co-big-rapids": {
+   "name": "Timber Cannabis Co - Big Rapids",
+   "city": "Big Rapids",
+   "lat": 43.68750661249345,
+   "lon": -85.4839377932815,
+   "coord_source": "JointCommerce store page",
+   "miles": 227.1,
+   "minutes": 247
+  },
+  "j:true-leaf-lawrence": {
+   "name": "True Leaf - Lawrence",
+   "city": "Lawrence",
+   "lat": 42.199617,
+   "lon": -86.05224,
+   "coord_source": "JointCommerce store page",
+   "miles": 162.1,
+   "minutes": 183
+  },
+  "j:wacky-jackz-cannabis-rapid-river": {
+   "name": "Wacky Jackz Cannabis - Rapid River",
+   "city": "Rapid River",
+   "lat": 45.89597,
+   "lon": -86.708696,
+   "coord_source": "JointCommerce store page",
+   "miles": 431.8,
+   "minutes": 471
+  },
+  "j:weedys": {
+   "name": "Weedys",
+   "city": "Monroe",
+   "lat": 41.9117868,
+   "lon": -83.4219405,
+   "coord_source": "JointCommerce store page",
+   "miles": 1.9,
+   "minutes": 5
+  },
+  "j:west-coast-meds": {
+   "name": "West Coast Meds",
+   "city": "Detroit",
+   "lat": 42.3954839,
+   "lon": -83.1557019,
+   "coord_source": "JointCommerce store page",
+   "miles": 42.8,
+   "minutes": 53
+  },
+  "j:xplore-cannabis-co": {
+   "name": "Xplore Cannabis Co.",
+   "city": "Lapeer",
+   "lat": 43.0396384074074,
+   "lon": -83.32154140740741,
+   "coord_source": "JointCommerce store page",
+   "miles": 94.2,
+   "minutes": 120
+  },
+  "w:weedys": {
+   "name": "Weedys",
+   "city": "Monroe",
+   "lat": 41.911785,
+   "lon": -83.42196,
+   "coord_source": "Weedmaps listing",
+   "miles": 1.9,
+   "minutes": 5
+  },
+  "w:high-society-saline": {
+   "name": "High Society Saline",
+   "city": "Saline",
+   "lat": 42.17041,
+   "lon": -83.77357,
+   "coord_source": "Weedmaps listing",
+   "miles": 34.6,
+   "minutes": 48
+  },
+  "w:north-coast-provisions-recreational": {
+   "name": "North Coast Provisions Adrian",
+   "city": "Adrian",
+   "lat": 41.889409,
+   "lon": -84.023453,
+   "coord_source": "Weedmaps listing",
+   "miles": 35.3,
+   "minutes": 58
+  },
+  "w:planted-provisioning": {
+   "name": "Planted Provisioning",
+   "city": "Whitmore Lake",
+   "lat": 42.42302,
+   "lon": -83.76197,
+   "coord_source": "Weedmaps listing",
+   "miles": 50.6,
+   "minutes": 63
+  },
+  "w:green-buddha-cannabis-co-adult-use": {
+   "name": "Green Buddha Cannabis Co- Recreational",
+   "city": "Ferndale",
+   "lat": 42.461945,
+   "lon": -83.12341,
+   "coord_source": "Weedmaps listing",
+   "miles": 48.5,
+   "minutes": 61
+  },
+  "w:lume-portage": {
+   "name": "Lume - Berkley",
+   "city": "Berkley",
+   "lat": 42.503,
+   "lon": -83.177,
+   "coord_source": "Weedmaps listing",
+   "miles": 53.0,
+   "minutes": 68
+  },
+  "w:mood-provisioning-center": {
+   "name": "Mood Provisioning Center - Center Line",
+   "city": "Center Line",
+   "lat": 42.47252,
+   "lon": -83.0357,
+   "coord_source": "Weedmaps listing",
+   "miles": 49.5,
+   "minutes": 67
+  },
+  "w:essence-south": {
+   "name": "Essence South",
+   "city": "Harper Woods",
+   "lat": 42.44003,
+   "lon": -82.94831,
+   "coord_source": "Weedmaps listing",
+   "miles": 50.0,
+   "minutes": 65
+  },
+  "w:moses-roses-1": {
+   "name": "Moses Roses",
+   "city": "Waterford",
+   "lat": 42.70243,
+   "lon": -83.40252,
+   "coord_source": "Weedmaps listing",
+   "miles": 60.3,
+   "minutes": 81
+  },
+  "w:mood-jackson": {
+   "name": "Mood Cannabis Company - Jackson",
+   "city": "Jackson",
+   "lat": 42.240279,
+   "lon": -84.363643,
+   "coord_source": "Weedmaps listing",
+   "miles": 74.9,
+   "minutes": 90
+  },
+  "w:dort-hwy-disp": {
+   "name": "Hwy Dispo",
+   "city": "Burton",
+   "lat": 42.9743,
+   "lon": -83.6535,
+   "coord_source": "Weedmaps listing",
+   "miles": 83.8,
+   "minutes": 110
+  },
+  "w:mystic-cannabis-of-memphis": {
+   "name": "Mystic Cannabis of Memphis",
+   "city": "Memphis",
+   "lat": 42.89674,
+   "lon": -82.76881,
+   "coord_source": "Weedmaps listing",
+   "miles": 86.5,
+   "minutes": 110
+  },
+  "w:high-society-wellness-llc": {
+   "name": "High Society Wellness",
+   "city": "Davison",
+   "lat": 43.03335,
+   "lon": -83.51839,
+   "coord_source": "Weedmaps listing",
+   "miles": 84.3,
+   "minutes": 118
+  },
+  "j:bacco-farms": {
+   "name": "Bacco Farms",
+   "city": "Flint",
+   "lat": 43.068857,
+   "lon": -83.673813,
+   "coord_source": "JointCommerce store page",
+   "miles": 100.0,
+   "minutes": 116
+  },
+  "j:bloom-city-club-ann-arbor-rec": {
+   "name": "Bloom City Club - Ann Arbor (Rec)",
+   "city": "Ann Arbor",
+   "lat": 42.28352,
+   "lon": -83.7523736,
+   "coord_source": "JointCommerce store page",
+   "miles": 40.3,
+   "minutes": 57
+  },
+  "j:dunegrass-co-cadillac": {
+   "name": "Dunegrass Co. - Cadillac",
+   "city": "Cadillac",
+   "lat": 44.2507202,
+   "lon": -85.4001792,
+   "coord_source": "JointCommerce store page",
+   "miles": 233.5,
+   "minutes": 265
+  },
+  "j:pleasantrees-dispensary-lincoln-park": {
+   "name": "Pleasantrees Dispensary - Lincoln Park",
+   "city": "Lincoln Park",
+   "lat": 42.2577065,
+   "lon": -83.1825422,
+   "coord_source": "JointCommerce store page",
+   "miles": 28.8,
+   "minutes": 37
+  },
+  "j:pleasantrees-dispensary-mount-clemens": {
+   "name": "Pleasantrees Dispensary - Mount Clemens",
+   "city": "Mount Clemens",
+   "lat": 42.6012484,
+   "lon": -82.8594666,
+   "coord_source": "JointCommerce store page",
+   "miles": 62.9,
+   "minutes": 80
+  },
+  "j:blue-sky-cannabis-co": {
+   "name": "Blue Sky Cannabis Co.",
+   "city": "Belleville",
+   "lat": 42.2028744,
+   "lon": -83.4780301,
+   "coord_source": "JointCommerce store page",
+   "miles": 25.2,
+   "minutes": 40
+  },
+  "j:jazz-cannabis-club-inkster": {
+   "name": "Jazz Cannabis Club - Inkster",
+   "city": "Inkster",
+   "lat": 42.29488209,
+   "lon": -83.30913518,
+   "coord_source": "JointCommerce store page",
+   "miles": 32.4,
+   "minutes": 45
+  },
+  "j:space-station-cannabis-company": {
+   "name": "Space Station Cannabis Company",
+   "city": "White Pigeon",
+   "lat": 41.794456,
+   "lon": -85.659798,
+   "coord_source": "JointCommerce store page",
+   "miles": 142.8,
+   "minutes": 169
+  },
+  "j:strange-rootz-white-cloud": {
+   "name": "Strange Rootz - White Cloud",
+   "city": "White Cloud",
+   "lat": 43.5580896,
+   "lon": -85.7711735,
+   "coord_source": "JointCommerce store page",
+   "miles": 218.4,
+   "minutes": 255
+  },
+  "j:the-hive-at-bdt": {
+   "name": "The Hive at BDT",
+   "city": "Hazel Park",
+   "lat": 42.454148714285715,
+   "lon": -83.10325693877552,
+   "coord_source": "JointCommerce store page",
+   "miles": 47.7,
+   "minutes": 59
+  },
+  "j:utopia-gardens": {
+   "name": "Utopia Gardens",
+   "city": "Detroit",
+   "lat": 42.3485184,
+   "lon": -83.0089334,
+   "coord_source": "JointCommerce store page",
+   "miles": 40.8,
+   "minutes": 53
+  },
+  "w:the-hive-at-bdt-hazel-park": {
+   "name": "The Hive at BDT",
+   "city": "Hazel Park",
+   "lat": 42.454465,
+   "lon": -83.103085,
+   "coord_source": "Weedmaps listing",
+   "miles": 47.7,
+   "minutes": 59
+  },
+  "w:noxx-cannabis": {
+   "name": "NOXX Cannabis - Woodward",
+   "city": "Pleasant Ridge",
+   "lat": 42.468,
+   "lon": -83.139,
+   "coord_source": "Weedmaps listing",
+   "miles": 51.2,
+   "minutes": 64
+  },
+  "w:hydro-budz": {
+   "name": "Hydro Budz",
+   "city": "Brooklyn",
+   "lat": 42.10966,
+   "lon": -84.244745,
+   "coord_source": "Weedmaps listing",
+   "miles": 48.7,
+   "minutes": 74
+  },
+  "l:house-of-dank-monroe": {
+   "name": "House of Dank - Monroe",
+   "city": "Monroe",
+   "lat": 41.886,
+   "lon": -83.3918,
+   "coord_source": "710 Labs shop page",
+   "miles": 2.3,
+   "minutes": 7
+  },
+  "l:puff-kalamazoo": {
+   "name": "PUFF - Kalamazoo",
+   "city": "Kalamazoo",
+   "lat": 42.2476,
+   "lon": -85.5597,
+   "coord_source": "710 Labs shop page",
+   "miles": 135.7,
+   "minutes": 155
+  },
+  "l:puff-traverse-city": {
+   "name": "PUFF - Traverse City",
+   "city": "Traverse City",
+   "lat": 44.7451,
+   "lon": -85.596,
+   "coord_source": "710 Labs shop page",
+   "miles": 277.5,
+   "minutes": 320
+  },
+  "l:puff-new-buffalo": {
+   "name": "PUFF - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7785,
+   "lon": -86.7288,
+   "coord_source": "710 Labs shop page",
+   "miles": 212.2,
+   "minutes": 237
+  },
+  "l:house-of-dank-ann-arbor": {
+   "name": "House of Dank - Ann Arbor",
+   "city": "Ann Arbor",
+   "lat": 42.2822,
+   "lon": -83.7852,
+   "coord_source": "710 Labs shop page",
+   "miles": 41.3,
+   "minutes": 54
+  },
+  "l:house-of-dank-fort-st": {
+   "name": "House of Dank - Fort St",
+   "city": "Detroit",
+   "lat": 42.2639,
+   "lon": -83.1663,
+   "coord_source": "710 Labs shop page",
+   "miles": 29.7,
+   "minutes": 37
+  },
+  "l:house-of-dank-grand-rapids": {
+   "name": "House of Dank - Grand Rapids",
+   "city": "Grand Rapids",
+   "lat": 42.9161,
+   "lon": -85.5827,
+   "coord_source": "710 Labs shop page",
+   "miles": 167.8,
+   "minutes": 187
+  },
+  "l:house-of-dank-kalamazoo": {
+   "name": "House of Dank - Kalamazoo",
+   "city": "Kalamazoo",
+   "lat": 42.271,
+   "lon": -85.5314,
+   "coord_source": "710 Labs shop page",
+   "miles": 133.7,
+   "minutes": 153
+  },
+  "l:house-of-dank-lansing": {
+   "name": "House of Dank - Lansing",
+   "city": "Lansing",
+   "lat": 42.7629,
+   "lon": -84.5431,
+   "coord_source": "710 Labs shop page",
+   "miles": 108.7,
+   "minutes": 125
+  },
+  "l:house-of-dank-new-buffalo": {
+   "name": "House of Dank - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7698,
+   "lon": -86.7271,
+   "coord_source": "710 Labs shop page",
+   "miles": 205.9,
+   "minutes": 236
+  },
+  "l:house-of-dank-traverse-city": {
+   "name": "House of Dank - Traverse City",
+   "city": "Traverse City",
+   "lat": 44.7581,
+   "lon": -85.5786,
+   "coord_source": "710 Labs shop page",
+   "miles": 279.7,
+   "minutes": 319
+  },
+  "l:cloud-cannabis-new-baltimore": {
+   "name": "Cloud Cannabis - New Baltimore",
+   "city": "New Baltimore",
+   "lat": 42.6782,
+   "lon": -82.7512,
+   "coord_source": "710 Labs shop page",
+   "miles": 71.4,
+   "minutes": 89
+  },
+  "l:jars-battle-creek": {
+   "name": "JARS - Battle Creek",
+   "city": "Battle Creek",
+   "lat": 42.2994,
+   "lon": -85.1758,
+   "coord_source": "710 Labs shop page",
+   "miles": 115.3,
+   "minutes": 133
+  },
+  "l:jars-east-detroit": {
+   "name": "JARS - East Detroit",
+   "city": "Detroit",
+   "lat": 42.4485,
+   "lon": -83.0071,
+   "coord_source": "710 Labs shop page",
+   "miles": 47.7,
+   "minutes": 65
+  },
+  "l:jars-grand-rapids-40th-st": {
+   "name": "JARS - Grand Rapids 40th St",
+   "city": "Grand Rapids",
+   "lat": 42.8917,
+   "lon": -85.6423,
+   "coord_source": "710 Labs shop page",
+   "miles": 171.6,
+   "minutes": 195
+  },
+  "l:jars-grand-rapids-alpine": {
+   "name": "JARS - Grand Rapids Alpine",
+   "city": "Grand Rapids",
+   "lat": 42.9966,
+   "lon": -85.6887,
+   "coord_source": "710 Labs shop page",
+   "miles": 176.3,
+   "minutes": 197
+  },
+  "l:jars-hazel-park": {
+   "name": "JARS - Hazel Park",
+   "city": "Hazel Park",
+   "lat": 42.4478,
+   "lon": -83.0837,
+   "coord_source": "710 Labs shop page",
+   "miles": 47.0,
+   "minutes": 59
+  },
+  "l:jars-lansing": {
+   "name": "JARS - Lansing",
+   "city": "Lansing",
+   "lat": 42.6633,
+   "lon": -84.5409,
+   "coord_source": "710 Labs shop page",
+   "miles": 103.9,
+   "minutes": 117
+  },
+  "l:jars-mt-pleasant": {
+   "name": "JARS - Mt Pleasant",
+   "city": "Mount Pleasant",
+   "lat": 43.6123,
+   "lon": -84.7626,
+   "coord_source": "710 Labs shop page",
+   "miles": 173.1,
+   "minutes": 191
+  },
+  "l:jars-muskegon": {
+   "name": "JARS - Muskegon",
+   "city": "Muskegon",
+   "lat": 43.2194,
+   "lon": -86.2448,
+   "coord_source": "710 Labs shop page",
+   "miles": 211.4,
+   "minutes": 236
+  },
+  "l:jars-river-rouge": {
+   "name": "JARS - River Rouge",
+   "city": "River Rouge",
+   "lat": 42.2627,
+   "lon": -83.1369,
+   "coord_source": "710 Labs shop page",
+   "miles": 32.6,
+   "minutes": 42
+  },
+  "l:jars-west-detroit": {
+   "name": "JARS - West Detroit",
+   "city": "Detroit",
+   "lat": 42.4456,
+   "lon": -83.1474,
+   "coord_source": "710 Labs shop page",
+   "miles": 46.8,
+   "minutes": 63
+  },
+  "l:timber-cannabis-co-new-buffalo": {
+   "name": "Timber Cannabis Co. - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7641,
+   "lon": -86.7945,
+   "coord_source": "710 Labs shop page",
+   "miles": 209.5,
+   "minutes": 241
+  },
+  "l:king-of-budz-monroe": {
+   "name": "King of Budz - Monroe",
+   "city": "Monroe",
+   "lat": 41.8819,
+   "lon": -83.3921,
+   "coord_source": "710 Labs shop page",
+   "miles": 2.6,
+   "minutes": 8
+  },
+  "l:king-of-budz-new-buffalo": {
+   "name": "King of Budz - New Buffalo",
+   "city": "New Buffalo",
+   "lat": 41.7711,
+   "lon": -86.7277,
+   "coord_source": "710 Labs shop page",
+   "miles": 205.8,
+   "minutes": 237
+  },
+  "l:puff-bay-city": {
+   "name": "PUFF Bay City",
+   "city": "Bay City",
+   "lat": 43.6176,
+   "lon": -83.8677,
+   "coord_source": "710 Labs shop page",
+   "miles": 143.5,
+   "minutes": 164
+  },
+  "l:king-of-budz-detroit": {
+   "name": "King of Budz - Detroit",
+   "city": "Detroit",
+   "lat": 42.4003,
+   "lon": -83.001,
+   "coord_source": "710 Labs shop page",
+   "miles": 44.2,
+   "minutes": 56
+  },
+  "l:cloud-cannabis-detroit": {
+   "name": "Cloud Cannabis - Detroit",
+   "city": "Detroit",
+   "lat": 42.3902,
+   "lon": -82.9352,
+   "coord_source": "710 Labs shop page",
+   "miles": 47.4,
+   "minutes": 63
+  },
+  "l:cloud-cannabis-kalamazoo": {
+   "name": "Cloud Cannabis - Kalamazoo",
+   "city": "Kalamazoo",
+   "lat": 42.3186,
+   "lon": -85.5773,
+   "coord_source": "710 Labs shop page",
+   "miles": 138.8,
+   "minutes": 163
+  },
+  "l:cloud-cannabis-muskegon": {
+   "name": "Cloud Cannabis - Muskegon",
+   "city": "North Muskegon",
+   "lat": 43.2956,
+   "lon": -86.2604,
+   "coord_source": "710 Labs shop page",
+   "miles": 218.1,
+   "minutes": 242
+  },
+  "l:cloud-cannabis-traverse-city": {
+   "name": "Cloud Cannabis - Traverse City",
+   "city": "Traverse City",
+   "lat": 44.7609,
+   "lon": -85.5834,
+   "coord_source": "710 Labs shop page",
+   "miles": 280.1,
+   "minutes": 320
+  },
+  "l:timber-cannabis-co-muskegon": {
+   "name": "Timber Cannabis Co. - Muskegon",
+   "city": "Muskegon",
+   "lat": 43.2195,
+   "lon": -86.2515,
+   "coord_source": "710 Labs shop page",
+   "miles": 212.9,
+   "minutes": 236
+  },
+  "l:puff-river-rouge": {
+   "name": "PUFF - River Rouge",
+   "city": "River Rouge",
+   "lat": 42.2623,
+   "lon": -83.137,
+   "coord_source": "710 Labs shop page",
+   "miles": 32.7,
+   "minutes": 43
+  },
+  "w:west-coast-meds-4": {
+   "name": "West Coast Meds",
+   "city": "Detroit",
+   "lat": 42.395496,
+   "lon": -83.155688,
+   "coord_source": "Weedmaps listing",
+   "miles": 42.8,
+   "minutes": 53
+  },
+  "w:the-exhibit-cannabis-co-llc": {
+   "name": "The Exhibit Cannabis Co LLC",
+   "city": "Port Huron",
+   "lat": 42.984836,
+   "lon": -82.436361,
+   "coord_source": "Weedmaps listing",
+   "miles": 99.9,
+   "minutes": 119
+  },
+  "j:highwire-farms-adrian": {
+   "name": "Highwire Farms - Adrian",
+   "city": "Adrian",
+   "lat": 41.8867098989899,
+   "lon": -84.04356666666666,
+   "coord_source": "JointCommerce store page",
+   "miles": 36.6,
+   "minutes": 60
+  },
+  "j:highwire-farms-coldwater": {
+   "name": "Highwire Farms - Coldwater",
+   "city": "Coldwater",
+   "lat": 41.936985,
+   "lon": -84.969815,
+   "coord_source": "JointCommerce store page",
+   "miles": 85.7,
+   "minutes": 124
+  },
+  "j:urb-cannabis-vassar-rec": {
+   "name": "URB Cannabis - Vassar (Rec)",
+   "city": "Vassar",
+   "lat": 43.370767,
+   "lon": -83.5789946,
+   "coord_source": "JointCommerce store page",
+   "miles": 108.5,
+   "minutes": 152
+  },
+  "j:wacky-jackz-cannabis-gladstone": {
+   "name": "Wacky Jackz Cannabis - Gladstone",
+   "city": "Gladstone",
+   "lat": 45.8038945,
+   "lon": -87.0650542,
+   "coord_source": "JointCommerce store page",
+   "miles": 456.1,
+   "minutes": 501
+  },
+  "w:the-refinery-2": {
+   "name": "The Refinery",
+   "city": "New Buffalo",
+   "lat": 41.770389,
+   "lon": -86.78573,
+   "coord_source": "Weedmaps listing",
+   "miles": 208.9,
+   "minutes": 240
+  },
+  "j:new-standard-saugatuck": {
+   "name": "New Standard - Saugatuck",
+   "city": "Saugatuck",
+   "lat": 42.6796073,
+   "lon": -86.1745312,
+   "coord_source": "JointCommerce store page",
+   "miles": 178.0,
+   "minutes": 218
+  },
+  "j:canna-klub-luzerne": {
+   "name": "Canna Klub - Luzerne",
+   "city": "Luzerne",
+   "lat": 44.645457,
+   "lon": -84.217731,
+   "coord_source": "JointCommerce store page",
+   "miles": 219.2,
+   "minutes": 251
+  },
+  "j:fire-island-alma": {
+   "name": "Fire Island - Alma",
+   "city": "Alma",
+   "lat": 43.3778446,
+   "lon": -84.60770165075783,
+   "coord_source": "JointCommerce store page",
+   "miles": 152.4,
+   "minutes": 169
+  },
+  "j:five-point-farms": {
+   "name": "Five Point Farms",
+   "city": "Jackson",
+   "lat": 42.226206,
+   "lon": -84.38693,
+   "coord_source": "JointCommerce store page",
+   "miles": 61.1,
+   "minutes": 93
+  },
+  "j:freddies-joint": {
+   "name": "Freddie's Joint",
+   "city": "Clio",
+   "lat": 43.1515258,
+   "lon": -83.6934481,
+   "coord_source": "JointCommerce store page",
+   "miles": 105.9,
+   "minutes": 124
+  },
+  "j:good-vibes-port-huron": {
+   "name": "Good Vibes Port Huron",
+   "city": "Port Huron",
+   "lat": 42.972728,
+   "lon": -82.425369,
+   "coord_source": "JointCommerce store page",
+   "miles": 97.0,
+   "minutes": 117
+  },
+  "j:jazz-cannabis-club-detroit": {
+   "name": "Jazz Cannabis Club - Detroit",
+   "city": "Detroit",
+   "lat": 42.4133477,
+   "lon": -83.2764466,
+   "coord_source": "JointCommerce store page",
+   "miles": 45.6,
+   "minutes": 57
+  },
+  "j:primitiv-niles": {
+   "name": "Primitiv - Niles",
+   "city": "Niles",
+   "lat": 41.8130451,
+   "lon": -86.248359,
+   "coord_source": "JointCommerce store page",
+   "miles": 175.2,
+   "minutes": 207
+  },
+  "j:stoned-goat-cannabis-co": {
+   "name": "Stoned Goat Cannabis Co.",
+   "city": "Osseo",
+   "lat": 41.8852494,
+   "lon": -84.5598073,
+   "coord_source": "JointCommerce store page",
+   "miles": 65.4,
+   "minutes": 103
+  },
+  "j:the-clinic-ypsilanti": {
+   "name": "The Clinic Ypsilanti",
+   "city": "Ypsilanti",
+   "lat": 42.2455157,
+   "lon": -83.6223878,
+   "coord_source": "JointCommerce store page",
+   "miles": 36.0,
+   "minutes": 47
+  },
+  "j:the-releaf-center-niles": {
+   "name": "The Releaf Center - Niles",
+   "city": "Niles",
+   "lat": 41.8551314,
+   "lon": -86.2278788,
+   "coord_source": "JointCommerce store page",
+   "miles": 177.6,
+   "minutes": 212
+  },
+  "j:vibe-the-ultimate-cannabis-experience-ann-arbor": {
+   "name": "Vibe - The Ultimate Cannabis Experience - Ann Arbor",
+   "city": "Ann Arbor",
+   "lat": 42.278043,
+   "lon": -83.7417458,
+   "coord_source": "JointCommerce store page",
+   "miles": 39.5,
+   "minutes": 54
+  },
+  "j:harbor-farmz-provisioning-charlotte": {
+   "name": "Harbor Farmz Provisioning - Charlotte",
+   "city": "Charlotte",
+   "lat": 42.614711,
+   "lon": -84.753776,
+   "coord_source": "JointCommerce store page",
+   "miles": 117.2,
+   "minutes": 133
+  },
+  "j:bloom-city-club-paw-paw": {
+   "name": "Bloom City Club - Paw Paw",
+   "city": "Paw Paw",
+   "lat": 42.2147726,
+   "lon": -85.9121668,
+   "coord_source": "JointCommerce store page",
+   "miles": 155.0,
+   "minutes": 177
+  },
+  "j:confluence-cannabis": {
+   "name": "Confluence Cannabis",
+   "city": "Three Rivers",
+   "lat": 41.9429962,
+   "lon": -85.6521053,
+   "coord_source": "JointCommerce store page",
+   "miles": 160.8,
+   "minutes": 182
+  },
+  "j:dunegrass-co-manistee": {
+   "name": "Dunegrass Co. - Manistee",
+   "city": "Manistee",
+   "lat": 44.2565588,
+   "lon": -86.3183717,
+   "coord_source": "JointCommerce store page",
+   "miles": 278.5,
+   "minutes": 318
+  },
+  "j:dunegrass-co-traverse-city-west": {
+   "name": "Dunegrass Co. - Traverse City West",
+   "city": "Grawn",
+   "lat": 44.6654163,
+   "lon": -85.7008451,
+   "coord_source": "JointCommerce store page",
+   "miles": 269.7,
+   "minutes": 317
+  },
+  "j:emerald-fire-provisioning-center": {
+   "name": "Emerald Fire Provisioning Center",
+   "city": "Coleman",
+   "lat": 43.756429256641006,
+   "lon": -84.59653843409572,
+   "coord_source": "JointCommerce store page",
+   "miles": 176.3,
+   "minutes": 194
+  },
+  "j:green-hippo-provisioning": {
+   "name": "Green Hippo Provisioning",
+   "city": "Lawton",
+   "lat": 42.1136342,
+   "lon": -85.8509823,
+   "coord_source": "JointCommerce store page",
+   "miles": 158.0,
+   "minutes": 184
+  },
+  "j:lacannaville": {
+   "name": "LaCannaville",
+   "city": "Sanford",
+   "lat": 43.6693624,
+   "lon": -84.3690844,
+   "coord_source": "JointCommerce store page",
+   "miles": 163.4,
+   "minutes": 180
+  },
+  "j:love-cannabis-company": {
+   "name": "Love Cannabis Company",
+   "city": "Detroit",
+   "lat": 42.4293502,
+   "lon": -83.2369413,
+   "coord_source": "JointCommerce store page",
+   "miles": 43.2,
+   "minutes": 58
+  },
+  "j:nirvana-center-escanaba": {
+   "name": "Nirvana Center - Escanaba",
+   "city": "Escanaba",
+   "lat": 45.74849375,
+   "lon": -87.08011842530254,
+   "coord_source": "JointCommerce store page",
+   "miles": 460.4,
+   "minutes": 508
+  },
+  "j:nirvana-center-houghton": {
+   "name": "Nirvana Center - Houghton",
+   "city": "Houghton",
+   "lat": 47.1099519,
+   "lon": -88.5881498,
+   "coord_source": "JointCommerce store page",
+   "miles": 575.3,
+   "minutes": 664
+  },
+  "j:nirvana-center-marquette": {
+   "name": "Nirvana Center - Marquette",
+   "city": "Marquette",
+   "lat": 46.54911,
+   "lon": -87.43882,
+   "coord_source": "JointCommerce store page",
+   "miles": 483.3,
+   "minutes": 537
+  },
+  "j:nirvana-center-lowell": {
+   "name": "Nirvana Center - Lowell",
+   "city": "Lowell",
+   "lat": 42.93137202614379,
+   "lon": -85.35389099346405,
+   "coord_source": "JointCommerce store page",
+   "miles": 157.6,
+   "minutes": 178
+  },
+  "j:the-green-bean": {
+   "name": "The Green Bean",
+   "city": "Flint",
+   "lat": 42.9879426,
+   "lon": -83.7018541,
+   "coord_source": "JointCommerce store page",
+   "miles": 93.8,
+   "minutes": 109
+  },
+  "j:7engines-cannabis-dispensary": {
+   "name": "7Engines Cannabis Dispensary",
+   "city": "Buchanan",
+   "lat": 41.827626,
+   "lon": -86.346671,
+   "coord_source": "JointCommerce store page",
+   "miles": 184.7,
+   "minutes": 214
+  },
+  "j:five-buds-cannabis-co": {
+   "name": "Five Buds Cannabis Co.",
+   "city": "Roscommon",
+   "lat": 44.5011565,
+   "lon": -84.5983516,
+   "coord_source": "JointCommerce store page",
+   "miles": 218.4,
+   "minutes": 236
+  },
+  "j:flora": {
+   "name": "Flora",
+   "city": "East Lansing",
+   "lat": 42.775865,
+   "lon": -84.409182,
+   "coord_source": "JointCommerce store page",
+   "miles": 101.9,
+   "minutes": 125
+  },
+  "j:fuel-420": {
+   "name": "Fuel 420",
+   "city": "Jackson",
+   "lat": 42.23556,
+   "lon": -84.344814,
+   "coord_source": "JointCommerce store page",
+   "miles": 75.3,
+   "minutes": 91
+  },
+  "j:green-labs-provisions": {
+   "name": "Green Labs Provisions",
+   "city": "Luna Pier",
+   "lat": 41.810764,
+   "lon": -83.445858,
+   "coord_source": "JointCommerce store page",
+   "miles": 10.0,
+   "minutes": 15
+  },
+  "j:green-pharm-iron-river": {
+   "name": "Green Pharm - Iron River",
+   "city": "Iron River",
+   "lat": 46.09519,
+   "lon": -88.630892,
+   "coord_source": "JointCommerce store page",
+   "miles": 546.5,
+   "minutes": 624
+  },
+  "j:green-stem-provisioning": {
+   "name": "Green Stem Provisioning",
+   "city": "Niles",
+   "lat": 41.8158923,
+   "lon": -86.2484323,
+   "coord_source": "JointCommerce store page",
+   "miles": 174.5,
+   "minutes": 207
+  },
+  "j:hcc-harbor-country-collective": {
+   "name": "HCC (Harbor Country Collective)",
+   "city": "Three Oaks",
+   "lat": 41.7988494,
+   "lon": -86.6178394,
+   "coord_source": "JointCommerce store page",
+   "miles": 195.1,
+   "minutes": 230
+  },
+  "j:luxury-loud": {
+   "name": "Luxury Loud",
+   "city": "Detroit",
+   "lat": 42.3298564,
+   "lon": -83.0877032,
+   "coord_source": "JointCommerce store page",
+   "miles": 36.6,
+   "minutes": 45
+  },
+  "j:moses-roses-port-huron": {
+   "name": "Moses Roses - Port Huron",
+   "city": "Port Huron",
+   "lat": 42.9919051,
+   "lon": -82.4313364,
+   "coord_source": "JointCommerce store page",
+   "miles": 99.4,
+   "minutes": 117
+  },
+  "j:new-standard-edmore": {
+   "name": "New Standard - Edmore",
+   "city": "Edmore",
+   "lat": 43.40813204081633,
+   "lon": -85.04275891836734,
+   "coord_source": "JointCommerce store page",
+   "miles": 174.7,
+   "minutes": 199
+  },
+  "j:new-standard-exit-9": {
+   "name": "New Standard - Exit 9",
+   "city": "Nunica",
+   "lat": 43.0749259,
+   "lon": -86.0942894,
+   "coord_source": "JointCommerce store page",
+   "miles": 198.7,
+   "minutes": 218
+  },
+  "j:new-standard-sand-lake": {
+   "name": "New Standard - Sand Lake",
+   "city": "Sand Lake",
+   "lat": 43.2922942,
+   "lon": -85.5162306,
+   "coord_source": "JointCommerce store page",
+   "miles": 197.9,
+   "minutes": 219
+  },
+  "j:new-standard-whitehall": {
+   "name": "New Standard - Whitehall",
+   "city": "Whitehall",
+   "lat": 43.4100901,
+   "lon": -86.3354101,
+   "coord_source": "JointCommerce store page",
+   "miles": 227.1,
+   "minutes": 250
+  },
+  "j:northern-light-cannabis-co": {
+   "name": "Northern Light Cannabis Co",
+   "city": "Dafter",
+   "lat": 46.373725,
+   "lon": -84.424159,
+   "coord_source": "JointCommerce store page",
+   "miles": 362.4,
+   "minutes": 382
+  },
+  "j:northern-specialty-health": {
+   "name": "Northern Specialty Health",
+   "city": "Houghton",
+   "lat": 47.1115268,
+   "lon": -88.586488,
+   "coord_source": "JointCommerce store page",
+   "miles": 575.1,
+   "minutes": 663
+  },
+  "j:phix": {
+   "name": "Phix",
+   "city": "Decatur",
+   "lat": 42.104773,
+   "lon": -85.981591,
+   "coord_source": "JointCommerce store page",
+   "miles": 164.4,
+   "minutes": 188
+  },
+  "j:skymint-coldwater": {
+   "name": "Skymint - Coldwater",
+   "city": "Coldwater",
+   "lat": 41.93442232,
+   "lon": -84.97184343,
+   "coord_source": "JointCommerce store page",
+   "miles": 85.7,
+   "minutes": 124
+  },
+  "j:skymint-morenci": {
+   "name": "Skymint - Morenci",
+   "city": "Morenci",
+   "lat": 41.7179553,
+   "lon": -84.20435279,
+   "coord_source": "JointCommerce store page",
+   "miles": 51.3,
+   "minutes": 80
+  },
+  "j:skymint-saginaw": {
+   "name": "Skymint - Saginaw",
+   "city": "Saginaw",
+   "lat": 43.4151887,
+   "lon": -83.9708891,
+   "coord_source": "JointCommerce store page",
+   "miles": 129.6,
+   "minutes": 145
+  },
+  "j:pure-lapeer-provisioning-center": {
+   "name": "Pure Lapeer - Provisioning Center",
+   "city": "Lapeer",
+   "lat": 43.049338,
+   "lon": -83.293595,
+   "coord_source": "JointCommerce store page",
+   "miles": 96.3,
+   "minutes": 124
+  },
+  "j:skymint-lansing-saginaw-st": {
+   "name": "Skymint - Lansing - Saginaw St",
+   "city": "Lansing",
+   "lat": 42.74118576,
+   "lon": -84.53751442,
+   "coord_source": "JointCommerce store page",
+   "miles": 106.8,
+   "minutes": 122
+  },
+  "j:skymint-muskegon": {
+   "name": "Skymint - Muskegon",
+   "city": "Muskegon",
+   "lat": 43.2339093,
+   "lon": -86.1856246,
+   "coord_source": "JointCommerce store page",
+   "miles": 212.5,
+   "minutes": 234
+  },
+  "j:skymint-nunica": {
+   "name": "Skymint - Nunica",
+   "city": "Nunica",
+   "lat": 43.07503601,
+   "lon": -86.08586103,
+   "coord_source": "JointCommerce store page",
+   "miles": 198.3,
+   "minutes": 218
+  },
+  "j:skymint-portage": {
+   "name": "Skymint - Portage",
+   "city": "Portage",
+   "lat": 42.1926807,
+   "lon": -85.5985677,
+   "coord_source": "JointCommerce store page",
+   "miles": 140.4,
+   "minutes": 163
+  },
+  "j:the-fire-station-houghton": {
+   "name": "The Fire Station - Houghton",
+   "city": "Houghton",
+   "lat": 47.1105587,
+   "lon": -88.5862334,
+   "coord_source": "JointCommerce store page",
+   "miles": 575.2,
+   "minutes": 663
+  },
+  "j:the-fire-station-munising": {
+   "name": "The Fire Station - Munising",
+   "city": "Munising",
+   "lat": 46.437088,
+   "lon": -86.699266,
+   "coord_source": "JointCommerce store page",
+   "miles": 442.7,
+   "minutes": 487
+  },
+  "j:the-fire-station-negaunee": {
+   "name": "The Fire Station - Negaunee",
+   "city": "Negaunee",
+   "lat": 46.5271533,
+   "lon": -87.562659,
+   "coord_source": "JointCommerce store page",
+   "miles": 489.0,
+   "minutes": 545
+  },
+  "j:the-fire-station-sault-ste-marie": {
+   "name": "The Fire Station - Sault Ste. Marie",
+   "city": "Sault Ste. Marie",
+   "lat": 46.4779526,
+   "lon": -84.3544171,
+   "coord_source": "JointCommerce store page",
+   "miles": 372.0,
+   "minutes": 393
+  },
+  "j:the-hempire-collective-scottville": {
+   "name": "The Hempire Collective - Scottville",
+   "city": "Scottville",
+   "lat": 43.9538128,
+   "lon": -86.279809,
+   "coord_source": "JointCommerce store page",
+   "miles": 272.4,
+   "minutes": 298
+  },
+  "j:vive-cannabis": {
+   "name": "Vive Cannabis",
+   "city": "Detroit",
+   "lat": 42.3774965,
+   "lon": -83.0287778,
+   "coord_source": "JointCommerce store page",
+   "miles": 41.9,
+   "minutes": 53
+  },
+  "j:20-past-4-jackson": {
+   "name": "20 Past 4 - Jackson",
+   "city": "Jackson",
+   "lat": 42.25941855000001,
+   "lon": -84.35081055,
+   "coord_source": "JointCommerce store page",
+   "miles": 71.9,
+   "minutes": 88
+  },
+  "j:arborside-recreational-cannabis-dispensary": {
+   "name": "Arborside Recreational Cannabis Dispensary",
+   "city": "Ann Arbor",
+   "lat": 42.2593253,
+   "lon": -83.7293205,
+   "coord_source": "JointCommerce store page",
+   "miles": 38.4,
+   "minutes": 52
+  },
+  "j:bloc-benton-harbor": {
+   "name": "Bloc - Benton Harbor",
+   "city": "Benton Harbor",
+   "lat": 42.11614,
+   "lon": -86.45349,
+   "coord_source": "JointCommerce store page",
+   "miles": 184.1,
+   "minutes": 209
+  },
+  "j:bloom-blaze": {
+   "name": "Bloom & Blaze",
+   "city": "Saginaw",
+   "lat": 43.4187845,
+   "lon": -83.9237471,
+   "coord_source": "JointCommerce store page",
+   "miles": 126.8,
+   "minutes": 142
+  },
+  "j:bloom-city-club-kalamazoo": {
+   "name": "Bloom City Club - Kalamazoo",
+   "city": "Kalamazoo",
+   "lat": 42.2713398,
+   "lon": -85.6399463,
+   "coord_source": "JointCommerce store page",
+   "miles": 142.6,
+   "minutes": 163
+  },
+  "j:bloom-city-club-ypsilanti": {
+   "name": "Bloom City Club - Ypsilanti",
+   "city": "Ypsilanti",
+   "lat": 42.2413,
+   "lon": -83.6081,
+   "coord_source": "JointCommerce store page",
+   "miles": 35.5,
+   "minutes": 46
+  },
+  "j:canna-klub-rose-city": {
+   "name": "Canna Klub - Rose City",
+   "city": "Rose City",
+   "lat": 44.5231933,
+   "lon": -84.128154,
+   "coord_source": "JointCommerce store page",
+   "miles": 205.5,
+   "minutes": 232
+  },
+  "j:glazed-and-confused": {
+   "name": "Glazed and Confused",
+   "city": "Crystal Falls",
+   "lat": 45.9667651,
+   "lon": -88.3155698,
+   "coord_source": "JointCommerce store page",
+   "miles": 531.2,
+   "minutes": 597
+  },
+  "j:green-pharm-kalkaska-recreational-medical": {
+   "name": "Green Pharm - Kalkaska - Recreational & Medical",
+   "city": "Kalkaska",
+   "lat": 44.721028950000004,
+   "lon": -85.186565,
+   "coord_source": "JointCommerce store page",
+   "miles": 255.8,
+   "minutes": 283
+  },
+  "j:high-q-cannabis": {
+   "name": "High Q Cannabis",
+   "city": "New Baltimore",
+   "lat": 42.666918,
+   "lon": -82.8438764,
+   "coord_source": "JointCommerce store page",
+   "miles": 68.0,
+   "minutes": 85
+  },
+  "j:highway-dispo-burton": {
+   "name": "Highway Dispo - Burton",
+   "city": "Burton",
+   "lat": 42.974321,
+   "lon": -83.6535412,
+   "coord_source": "JointCommerce store page",
+   "miles": 83.8,
+   "minutes": 110
+  },
+  "j:hikers-cannabis-rec-med": {
+   "name": "Hikers Cannabis (Rec & Med)",
+   "city": "White Cloud",
+   "lat": 43.490184,
+   "lon": -85.644661,
+   "coord_source": "JointCommerce store page",
+   "miles": 220.0,
+   "minutes": 249
+  },
+  "j:lightn-up-cannabis-co-flushing": {
+   "name": "Light'N Up Cannabis Co. - Flushing",
+   "city": "Flushing",
+   "lat": 43.0597759,
+   "lon": -83.807917,
+   "coord_source": "JointCommerce store page",
+   "miles": 100.8,
+   "minutes": 116
+  },
+  "j:luckys-cannabis-muskegon": {
+   "name": "Lucky's Cannabis -  Muskegon",
+   "city": "Muskegon",
+   "lat": 43.278715,
+   "lon": -86.23166,
+   "coord_source": "JointCommerce store page",
+   "miles": 217.3,
+   "minutes": 240
+  },
+  "w:liv-cannabis-detroit": {
+   "name": "LIV Cannabis: Detroit",
+   "city": "Detroit",
+   "lat": 42.370205,
+   "lon": -82.957028,
+   "coord_source": "Weedmaps listing",
+   "miles": 43.8,
+   "minutes": 60
+  },
+  "w:zaza-8-mile": {
+   "name": "ZAZA 8 mile",
+   "city": "Detroit",
+   "lat": 42.444805,
+   "lon": -83.186709,
+   "coord_source": "Weedmaps listing",
+   "miles": 44.8,
+   "minutes": 60
+  },
+  "w:20-past-4-provisioning-center": {
+   "name": "20 Past 4 Jackson",
+   "city": "Jackson",
+   "lat": 42.259515,
+   "lon": -84.350666,
+   "coord_source": "Weedmaps listing",
+   "miles": 71.9,
+   "minutes": 88
+  },
+  "w:the-clinic-detroit": {
+   "name": "The Clinic - Detroit 8 Mile",
+   "city": "Detroit",
+   "lat": 42.444885,
+   "lon": -83.183779,
+   "coord_source": "Weedmaps listing",
+   "miles": 45.0,
+   "minutes": 60
+  },
+  "w:skymintflint": {
+   "name": "Skymint Flint",
+   "city": "Flint",
+   "lat": 43.060025,
+   "lon": -83.768278,
+   "coord_source": "Weedmaps listing",
+   "miles": 98.7,
+   "minutes": 112
+  },
+  "w:the-clinic-riverview": {
+   "name": "The Clinic - Riverview",
+   "city": "Riverview",
+   "lat": 42.174679,
+   "lon": -83.189706,
+   "coord_source": "Weedmaps listing",
+   "miles": 23.4,
+   "minutes": 33
+  },
+  "w:herbal-solutions-ypsi": {
+   "name": "Herbal Solutions",
+   "city": "Ypsilanti",
+   "lat": 42.241333,
+   "lon": -83.614187,
+   "coord_source": "Weedmaps listing",
+   "miles": 35.3,
+   "minutes": 46
+  },
+  "w:information-entropy": {
+   "name": "Information Entropy - Ann Arbor",
+   "city": "Ann Arbor",
+   "lat": 42.290179,
+   "lon": -83.737868,
+   "coord_source": "Weedmaps listing",
+   "miles": 40.9,
+   "minutes": 56
+  },
+  "w:skymint-ann-arbor-washtenaw": {
+   "name": "Skymint Ann Arbor - Washtenaw",
+   "city": "Ann Arbor",
+   "lat": 42.254884,
+   "lon": -83.687424,
+   "coord_source": "Weedmaps listing",
+   "miles": 36.1,
+   "minutes": 47
+  },
+  "w:skymint-ann-arbor": {
+   "name": "Skymint Ann Arbor Industrial",
+   "city": "Ann Arbor",
+   "lat": 42.25547,
+   "lon": -83.73551,
+   "coord_source": "Weedmaps listing",
+   "miles": 38.5,
+   "minutes": 52
+  },
+  "w:amazing-budz-1": {
+   "name": "Amazing Budz (Recreational & Medical)",
+   "city": "Adrian",
+   "lat": 41.881836,
+   "lon": -84.043116,
+   "coord_source": "Weedmaps listing",
+   "miles": 36.9,
+   "minutes": 61
+  },
+  "w:skymint-hazel-park": {
+   "name": "Skymint Hazel Park",
+   "city": "Hazel Park",
+   "lat": 42.449153,
+   "lon": -83.102718,
+   "coord_source": "Weedmaps listing",
+   "miles": 46.7,
+   "minutes": 59
+  },
+  "w:lume-southfield": {
+   "name": "Lume Cannabis Co - Southfield",
+   "city": "Southfield",
+   "lat": 42.48467,
+   "lon": -83.26078,
+   "coord_source": "Weedmaps listing",
+   "miles": 47.1,
+   "minutes": 62
+  },
+  "w:skymin-morenci": {
+   "name": "Skymint - Morenci",
+   "city": "Morenci",
+   "lat": 41.71782,
+   "lon": -84.2043,
+   "coord_source": "Weedmaps listing",
+   "miles": 51.3,
+   "minutes": 80
+  },
+  "w:homegrown-cannabis-company-recreational": {
+   "name": "Homegrown : Lansing",
+   "city": "Lansing",
+   "lat": 42.683381,
+   "lon": -84.537648,
+   "coord_source": "Weedmaps listing",
+   "miles": 104.6,
+   "minutes": 119
+  },
+  "w:moses-roses-port-huron": {
+   "name": "Moses Roses Port Huron",
+   "city": "Port Huron",
+   "lat": 42.99191,
+   "lon": -82.431332,
+   "coord_source": "Weedmaps listing",
+   "miles": 99.4,
+   "minutes": 117
+  },
+  "w:green-genie-2": {
+   "name": "Green Genie Redford",
+   "city": "Detroit",
+   "lat": 42.414531,
+   "lon": -83.283783,
+   "coord_source": "Weedmaps listing",
+   "miles": 45.2,
+   "minutes": 57
+  },
+  "w:stay-lifted": {
+   "name": "Stay Lifted",
+   "city": "Jackson",
+   "lat": 42.233425,
+   "lon": -84.345932,
+   "coord_source": "Weedmaps listing",
+   "miles": 75.4,
+   "minutes": 92
+  },
+  "l:house-of-dank-garden-city": {
+   "name": "House of Dank - Garden City",
+   "city": "Garden City",
+   "lat": 42.3268,
+   "lon": -83.3595,
+   "coord_source": "710 Labs shop page",
+   "miles": 35.4,
+   "minutes": 47
+  },
+  "l:bazonzoes-walled-lake": {
+   "name": "Bazonzoes - Walled Lake",
+   "city": "Walled Lake",
+   "lat": 42.5394,
+   "lon": -83.4661,
+   "coord_source": "710 Labs shop page",
+   "miles": 48.3,
+   "minutes": 60
+  },
+  "l:jars-jackson": {
+   "name": "JARS - Jackson",
+   "city": "Jackson",
+   "lat": 42.2623,
+   "lon": -84.4243,
+   "coord_source": "710 Labs shop page",
+   "miles": 75.9,
+   "minutes": 91
+  },
+  "l:jars-port-huron": {
+   "name": "JARS - Port Huron",
+   "city": "Port Huron",
+   "lat": 42.9759,
+   "lon": -82.4237,
+   "coord_source": "710 Labs shop page",
+   "miles": 97.2,
+   "minutes": 117
+  },
+  "l:house-of-dank-saginaw": {
+   "name": "House of Dank - Saginaw",
+   "city": "Saginaw",
+   "lat": 43.4144,
+   "lon": -83.9041,
+   "coord_source": "710 Labs shop page",
+   "miles": 125.6,
+   "minutes": 141
+  },
+  "w:house-of-dank-center-line-med": {
+   "name": "HOUSE OF DANK CENTER LINE REC",
+   "city": "Center Line",
+   "lat": 42.490925,
+   "lon": -83.033099,
+   "coord_source": "Weedmaps listing",
+   "miles": 54.0,
+   "minutes": 67
+  },
+  "w:puff-recreational": {
+   "name": "PUFF Bay City",
+   "city": "Bay City",
+   "lat": 43.61793,
+   "lon": -83.8682,
+   "coord_source": "Weedmaps listing",
+   "miles": 143.5,
+   "minutes": 163
+  },
+  "w:gb-meds": {
+   "name": "Green Bean",
+   "city": "Flint",
+   "lat": 42.988342,
+   "lon": -83.701992,
+   "coord_source": "Weedmaps listing",
+   "miles": 93.7,
+   "minutes": 108
+  },
+  "w:bacco-farms-provisioning-center": {
+   "name": "Bacco Farms",
+   "city": "Flint",
+   "lat": 43.068943,
+   "lon": -83.67255,
+   "coord_source": "Weedmaps listing",
+   "miles": 100.0,
+   "minutes": 116
+  },
+  "w:liberty-detroit": {
+   "name": "Liberty Detroit",
+   "city": "Detroit",
+   "lat": 42.334355,
+   "lon": -83.073202,
+   "coord_source": "Weedmaps listing",
+   "miles": 37.1,
+   "minutes": 45
+  },
+  "w:green-labs-provisions": {
+   "name": "Green Labs Provisions (Now REC)",
+   "city": "Luna Pier",
+   "lat": 41.810659,
+   "lon": -83.445856,
+   "coord_source": "Weedmaps listing",
+   "miles": 10.0,
+   "minutes": 15
+  },
+  "w:midnight-green-ann-arbor": {
+   "name": "Midnight Green",
+   "city": "Ann Arbor",
+   "lat": 42.273181,
+   "lon": -83.738455,
+   "coord_source": "Weedmaps listing",
+   "miles": 39.1,
+   "minutes": 54
+  },
+  "w:depotdispo": {
+   "name": "DepotDispo",
+   "city": "Leslie",
+   "lat": 42.45175,
+   "lon": -84.42922,
+   "coord_source": "Weedmaps listing",
+   "miles": 88.2,
+   "minutes": 104
+  },
+  "w:sozo-flint": {
+   "name": "The Chronic Flint",
+   "city": "Flint",
+   "lat": 43.02481,
+   "lon": -83.6855,
+   "coord_source": "Weedmaps listing",
+   "miles": 97.1,
+   "minutes": 112
+  },
+  "l:puff-menominee": {
+   "name": "PUFF - Menominee",
+   "city": "Menominee",
+   "lat": 45.1079,
+   "lon": -87.6314,
+   "coord_source": "710 Labs shop page",
+   "miles": 515.4,
+   "minutes": 578
+  },
+  "l:puff-monroe": {
+   "name": "PUFF - Monroe",
+   "city": "Monroe",
+   "lat": 41.886,
+   "lon": -83.3918,
+   "coord_source": "710 Labs shop page",
+   "miles": 2.3,
+   "minutes": 7
+  },
+  "w:elevated-exotics-3": {
+   "name": "Elevated Exotics",
+   "city": "New Buffalo",
+   "lat": 41.765273,
+   "lon": -86.788893,
+   "coord_source": "Weedmaps listing",
+   "miles": 209.5,
+   "minutes": 242
+  },
+  "w:olswell-cannabis-co-6": {
+   "name": "Olswell Cannabis Co - Kalkaska",
+   "city": "Kalkaska",
+   "lat": 44.74448,
+   "lon": -85.17522,
+   "coord_source": "Weedmaps listing",
+   "miles": 257.6,
+   "minutes": 286
+  },
+  "w:puff-menominee": {
+   "name": "PUFF Menominee",
+   "city": "Menominee",
+   "lat": 45.120094,
+   "lon": -87.614135,
+   "coord_source": "Weedmaps listing",
+   "miles": 513.8,
+   "minutes": 575
+  }
+ },
+ "updated": "Dec 18, 2026, 4:39 AM ET"
+}

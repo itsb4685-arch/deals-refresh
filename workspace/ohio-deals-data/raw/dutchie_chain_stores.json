@@ -1,0 +1,515 @@
+[
+{
+"id": "6421c82005094e005b136766",
+"name": "AYR - Woodmere",
+"cName": "ayr-oh-woodmere",
+"location": {
+"ln1": "27900 Chagrin Blvd",
+"city": "Woodmere",
+"state": "OH",
+"zipcode": "44122",
+"geometry": {
+"coordinates": [
+-81.4814662,
+41.4619165
+]
+}
+},
+"recDispensary": true,
+"status": "open"
+},
+{
+"id": "650d8e6eb0042b0009688fa1",
+"name": "AYR - Goshen",
+"cName": "ayr-oh-goshen",
+"location": {
+"ln1": "6722 OH-132",
+"city": "Goshen",
+"state": "OH",
+"zipcode": "45122",
+"geometry": {
+"coordinates": [
+-84.1631604,
+39.2300432
+]
+}
+},
+"recDispensary": true,
+"status": "open"
+},
+{
+"id": "650d8ea5907fbe00091a56c6",
+"name": "AYR - Dayton",
+"cName": "ayr-oh-dayton",
+"location": {
+"ln1": "4918 Airway Rd",
+"city": "Dayton",
+"state": "OH",
+"zipcode": "45431",
+"geometry": {
+"coordinates": [
+-84.12071279999999,
+39.7693918
+]
+}
+},
+"recDispensary": true,
+"status": "open"
+},
+{
+"id": "6724f2ae3da1b0bd02219a00",
+"name": "AYR - Streetsboro",
+"cName": "ayr-oh-streetsboro",
+"location": {
+"ln1": "9800 OH-14",
+"city": "Streetsboro",
+"state": "OH",
+"zipcode": "44241",
+"geometry": {
+"coordinates": [
+-81.3639433,
+41.2534917
+]
+}
+},
+"recDispensary": true,
+"status": "open"
+},
+{
+"id": "67366c507aca359a37be57bd",
+"name": "AYR - Niles",
+"cName": "ayr-oh-niles",
+"location": {
+"ln1": "1212 Youngstown Warren Rd",
+"city": "Niles",
+"state": "OH",
+"zipcode": "44446",
+"geometry": {
+"coordinates": [
+-80.73732000000001,
+41.2026025
+]
+}
+},
+"recDispensary": true,
+"status": "open"
+},
+{
+"id": "67e55f691a6e1e345a53eb1c",
+"name": "AYR - Lewis Center",
+"cName": "ayr-oh-lewis-center",
+"location": {
+"ln1": "8990 S Old State Rd",
+"city": "Lewis Center",
+"state": "OH",
+"zipcode": "43035",
+"geometry": {
+"coordinates": [
+-82.9978148,
+40.1516797
+]
+}
+},
+"recDispensary": true,
+"status": "open"
+},
+{
+"id": "68c3238b7c67c76dc9e22c88",
+"name": "AYR - Parma Heights",
+"cName": "ayr-oh-parma-heights",
+"location": {
+"ln1": "6555 Pearl Rd",
+"city": "Parma Heights",
+"state": "OH",
+"zipcode": "44130",
+"geometry": {
+"coordinates": [
+-81.7753905,
+41.3833788
+]
+}
+},
+"recDispensary": true,
+"status": "open"
+},
+{
+"id": "69fcdd77162e21023cabfde4",
+"name": "AYR - Akron",
+"cName": "ayr-akron",
+"location": {
+"ln1": "10 Canton Rd",
+"city": "Akron",
+"state": "OH",
+"zipcode": "44312",
+"geometry": {
+"coordinates": [
+-81.43960009999999,
+41.0632123
+]
+}
+},
+"recDispensary": true,
+"status": "open"
+},
+{
+"id": "63e1693c7459ab0054d01b61",
+"name": "Trulieve of Columbus (Westerville)",
+"cName": "trulieve-medical-marijuana-dispensary-westerville",
+"location": {
+"ln1": "8295 Sancus Blvd",
+"city": "Westerville",
+"state": "OH",
+"zipcode": "43081",
+"geometry": {
+"coordinates": [
+-82.9925188,
+40.1349008
+]
+}
+},
+"recDispensary": true,
+"status": "open"
+},
+{
+"id": "60ecaed1e950d100a7bd7c87",
+"name": "Trulieve Clintonville",
+"cName": "harvest-of-columbus",
+"location": {
+"ln1": "2950 N High St",
+"city": "Columbus",
+"state": "OH",
+"zipcode": "43202",
+"geometry": {
+"coordinates": [
+-83.0130997,
+40.0223833
+]
+}
+},
+"recDispensary": true,
+"status": "open"
+},
+{
+"id": "60ecaf1a0af6034dad4bd1e3",
+"name": "Trulieve of Beavercreek",
+"cName": "harvest-of-beaver-creek",
+"location": {
+"ln1": "4370 Tonawanda Trail",
+"city": "Beavercreek",
+"state": "OH",
+"zipcode": "45430",
+"geometry": {
+"coordinates": [
+-84.0999248,
+39.6975476
+]
+}
+},
+"recDispensary": true,
+"status": "open"
+},
+{
+"id": "6722541d48e2127116c59b40",
+"name": "Trulieve of Zanesville",
+"cName": "trulieve-zanesville",
+"location": {
+"ln1": "3674 Maple Ave",
+"city": "Zanesville",
+"state": "OH",
+"zipcode": "43701",
+"geometry": {
+"coordinates": [
+-82.02602619999999,
+39.9920467
+]
+}
+},
+"recDispensary": true,
+"status": "open"
+},
+{
+"id": "6761f9ceed01999e98077fb1",
+"name": "Trulieve German Village",
+"cName": "trulieve-of-columbus-south-high",
+"location": {
+"ln1": "601 S High St",
+"city": "Columbus",
+"state": "OH",
+"zipcode": "43215",
+"geometry": {
+"coordinates": [
+-82.9985763,
+39.9497511
+]
+}
+},
+"recDispensary": true,
+"status": "open"
+},
+{
+"id": "67cf40bcc190fdf65b775363",
+"name": "Trulieve Lorain",
+"cName": "trulieve-lorain",
+"location": {
+"ln1": "7420 Oak Point Rd",
+"city": "Lorain",
+"state": "OH",
+"zipcode": "44053",
+"geometry": {
+"coordinates": [
+-82.2395423,
+41.4139642
+]
+}
+},
+"recDispensary": true,
+"status": "open"
+},
+{
+"id": "682e3240143ce8cac543da48",
+"name": "Trulieve of Cincinnati",
+"cName": "trulieve-of-cincinnati",
+"location": {
+"ln1": "3528 Columbia Pkwy",
+"city": "Cincinnati",
+"state": "OH",
+"zipcode": "45226",
+"geometry": {
+"coordinates": [
+-84.437893,
+39.1169159
+]
+}
+},
+"recDispensary": true,
+"status": "open"
+},
+{
+"id": "69151537d484712152b54aba",
+"name": "Trulieve - Findlay",
+"cName": "trulieve-findlay",
+"location": {
+"ln1": " ",
+"city": "Findlay",
+"state": "OH",
+"zipcode": "45840",
+"geometry": {
+"coordinates": [
+-83.6502309,
+41.0391283
+]
+}
+},
+"recDispensary": true,
+"status": "open"
+},
+{
+"id": "62619dd170f14f0b28c95272",
+"name": "Greenlight Dispensary \u2013 Columbus",
+"cName": "verdant-creations-columbus",
+"location": {
+"ln1": "1243 N Cassady Ave",
+"city": "Columbus",
+"state": "OH",
+"zipcode": "43219",
+"geometry": {
+"coordinates": [
+-82.93087009999999,
+39.9957704
+]
+}
+},
+"recDispensary": true,
+"status": "open"
+},
+{
+"id": "68792cc7ca4f0850e02934e2",
+"name": "Greenlight Dispensary \u2013 Ironton",
+"cName": "greenlight-ironton",
+"location": {
+"ln1": " ",
+"city": "Ironton",
+"state": "OH",
+"zipcode": "45638",
+"geometry": {
+"coordinates": [
+-82.6835064,
+38.53661839999999
+]
+}
+},
+"recDispensary": true,
+"status": "open"
+},
+{
+"id": "63d13bdf7d267e00622fae4b",
+"name": "Greenlight Dispensary \u2013 Marengo",
+"cName": "verdant-creations-marengo",
+"location": {
+"ln1": "876 State Rte 61",
+"city": "Marengo",
+"state": "OH",
+"zipcode": "43334",
+"geometry": {
+"coordinates": [
+-82.829081,
+40.385153
+]
+}
+},
+"recDispensary": true,
+"status": "open"
+},
+{
+"id": "68792c987cfd8f51f76a713a",
+"name": "Greenlight Dispensary \u2013 Marietta",
+"cName": "greenlight-marietta",
+"location": {
+"ln1": " ",
+"city": "Marietta",
+"state": "OH",
+"zipcode": "45750",
+"geometry": {
+"coordinates": [
+-81.45484359999999,
+39.41535200000001
+]
+}
+},
+"recDispensary": true,
+"status": "open"
+},
+{
+"id": "6019d00c1eaccf00d6a320c7",
+"name": "Greenlight Dispensary - Sandusky",
+"cName": "the-forest-sandusky",
+"location": {
+"ln1": "5020 Milan Rd",
+"city": "Sandusky",
+"state": "OH",
+"zipcode": "44870",
+"geometry": {
+"coordinates": [
+-82.6614719,
+41.40657580000001
+]
+}
+},
+"recDispensary": true,
+"status": "open"
+},
+{
+"id": "68792cfbf3bcd659ccc448e6",
+"name": "Greenlight Dispensary \u2013 South Point",
+"cName": "greenlight-south-point",
+"location": {
+"ln1": "211 Township Rd 1013",
+"city": "South Point",
+"state": "OH",
+"zipcode": "45680",
+"geometry": {
+"coordinates": [
+-82.52104159999999,
+38.4125873
+]
+}
+},
+"recDispensary": true,
+"status": "open"
+},
+{
+"id": "601aec9cab614c45d6639ee4",
+"name": "Greenlight Dispensary - Springfield",
+"cName": "the-forest-springfield",
+"location": {
+"ln1": "2140 E Main St",
+"city": "Springfield",
+"state": "OH",
+"zipcode": "45503",
+"geometry": {
+"coordinates": [
+-83.7763102,
+39.9237124
+]
+}
+},
+"recDispensary": true,
+"status": "open"
+},
+{
+"id": "635994c80a6e9600dd9b2f28",
+"name": "Greenlight Dispensary \u2013 Wintersville",
+"cName": "ohio-valley-natural-relief",
+"location": {
+"ln1": "840 Canton Rd",
+"city": "Wintersville",
+"state": "OH",
+"zipcode": "43953",
+"geometry": {
+"coordinates": [
+-80.7231958,
+40.39036300000001
+]
+}
+},
+"recDispensary": true,
+"status": "open"
+},
+{
+"id": "68cc3867a78958840b29355e",
+"name": "CERTIFIED Columbus",
+"cName": "certified-columbus",
+"location": {
+"ln1": "2375 Silver Dr",
+"city": "Columbus",
+"state": "OH",
+"zipcode": "43211",
+"geometry": {
+"coordinates": [
+-82.9936417,
+40.01224819999999
+]
+}
+},
+"recDispensary": true,
+"status": "open"
+},
+{
+"id": "62bc713691b36900825e97de",
+"name": "Klutch Cannabis - Canton",
+"cName": "klutch-canton-oh",
+"location": {
+"ln1": "401 Cherry Ave NE",
+"city": "Canton",
+"state": "OH",
+"zipcode": "44702",
+"geometry": {
+"coordinates": [
+-81.37061609999999,
+40.799983
+]
+}
+},
+"recDispensary": true,
+"status": "open"
+},
+{
+"id": "6408f46cf1bec90069864d5c",
+"name": "Shangri-La Monroe SuperStore (Warren County)",
+"cName": "shangri-la-monroe-warren-county",
+"location": {
+"ln1": "211 Brooks Dr",
+"city": "Monroe",
+"state": "OH",
+"zipcode": "45050",
+"geometry": {
+"coordinates": [
+-84.3281701,
+39.4407453
+]
+}
+},
+"recDispensary": true,
+"status": "open"
+}
+]

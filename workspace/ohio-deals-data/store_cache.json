@@ -1,0 +1,1562 @@
+{
+"w:certified-dispensary": {
+"name": "CERTIFIED Dispensary",
+"city": "South Euclid",
+"lat": 41.50168,
+"lon": -81.518388,
+"street": "14481 Cedar Road, South Euclid, OH 44121",
+"county": "Cuyahoga",
+"min": 151,
+"mi": 124.4
+},
+"w:culture-cannabis-club-1": {
+"name": "Culture Cannabis Club",
+"city": "Akron",
+"lat": 41.0478,
+"lon": -81.470873,
+"street": "1568 E Archwood Ave, Akron, OH 44306",
+"county": "Summit",
+"min": 161,
+"mi": 138.4
+},
+"w:feel-state": {
+"name": "Feel State",
+"city": "Urbana",
+"lat": 40.108342,
+"lon": -83.75247,
+"street": "962 N. MAIN STREET, Urbana, OH 43078",
+"county": "Champaign",
+"min": 153,
+"mi": 112.1
+},
+"w:feel-state-lewis-center": {
+"name": "Feel State - Lewis Center",
+"city": "Lewis Center",
+"lat": 40.17432,
+"lon": -83.02101,
+"street": "8020 Orange Centre Dr, Lewis Center, OH 43035",
+"county": "Delaware",
+"min": 149,
+"mi": 125.2
+},
+"w:firelands-scientific-dispensary-huron": {
+"name": "Firelands Scientific- Huron",
+"city": "Huron",
+"lat": 41.39711,
+"lon": -82.58793,
+"street": "2344 University Dr E, Huron, OH 44839",
+"county": "Erie",
+"min": 79,
+"mi": 64.1
+},
+"w:frx-elyria-craft-cannabis-medical-dispensary": {
+"name": "FRX Health Elyria",
+"city": "Elyria",
+"lat": 41.35831,
+"lon": -82.073592,
+"street": "709 Sugar Ln, Elyria, OH 44035",
+"county": "Lorain",
+"min": 109,
+"mi": 92.0
+},
+"w:garden-club-dispensary": {
+"name": "Garden Club Dispensary",
+"city": "Springdale",
+"lat": 39.28733,
+"lon": -84.4716,
+"street": "109 W Kemper Rd, Springdale, OH 45246",
+"county": "Hamilton",
+"min": 211,
+"mi": 187.7
+},
+"w:harvest-of-ohio-beavercreek": {
+"name": "Trulieve - Beavercreek",
+"city": "Beavercreek",
+"lat": 39.697593,
+"lon": -84.099837,
+"street": "4370 Tonawanda Trail, Beavercreek, OH 45430",
+"county": "Greene",
+"min": 178,
+"mi": 157.3
+},
+"w:harvest-of-ohio-columbus": {
+"name": "Trulieve - Columbus High Street",
+"city": "Columbus",
+"lat": 40.02269,
+"lon": -83.01306,
+"street": "2950 N High St, Columbus, OH 43202",
+"county": "Franklin",
+"min": 168,
+"mi": 136.3
+},
+"w:italian-herbs-dispensary": {
+"name": "Italian Herbs Dispensary",
+"city": "Ashtabula",
+"lat": 41.85225,
+"lon": -80.820353,
+"street": "2712 W Prospect Rd, Ashtabula, OH 44004",
+"county": "Ashtabula",
+"min": 201,
+"mi": 169.4
+},
+"w:klutch-cannabis-cleveland": {
+"name": "Klutch Cannabis Cleveland",
+"city": "Cleveland",
+"lat": 41.497981,
+"lon": -81.690379,
+"street": "300 Prospect Avenue E, Cleveland, OH 44115",
+"county": "Cuyahoga",
+"min": 134,
+"mi": 113.6
+},
+"w:klutch-cannabis-northfield": {
+"name": "Klutch Cannabis Northfield",
+"city": "Northfield",
+"lat": 41.34827,
+"lon": -81.52762,
+"street": "10650 Northfield Road, Northfield, OH 44067",
+"county": "Summit",
+"min": 148,
+"mi": 128.0
+},
+"w:leaf-relief": {
+"name": "Leaf Relief - Youngstown",
+"city": "Youngstown",
+"lat": 41.055212,
+"lon": -80.662685,
+"street": "4323 Market St, Youngstown, OH 44512",
+"county": "Mahoning",
+"min": 198,
+"mi": 173.3
+},
+"w:leaf-relief-reynoldsburg": {
+"name": "Leaf Relief - Reynoldsburg",
+"city": "Columbus",
+"lat": 39.923474,
+"lon": -82.83082,
+"street": "2765 Brice Road, Columbus, OH 43068",
+"county": "Franklin",
+"min": 183,
+"mi": 153.7
+},
+"w:locals-cannabis": {
+"name": "Locals Cannabis - Columbus",
+"city": "Columbus",
+"lat": 39.982729,
+"lon": -82.989096,
+"street": "914 Cleveland Ave, Columbus, OH 43201",
+"county": "Franklin",
+"min": 170,
+"mi": 144.3
+},
+"w:locals-cannabis-cincinnati": {
+"name": "Locals Cannabis - Cincinnati",
+"city": "Cincinnati",
+"lat": 39.103747,
+"lon": -84.536037,
+"street": "1187 W 8th St, Cincinnati, OH 45203",
+"county": "Hamilton",
+"min": 229,
+"mi": 201.4
+},
+"w:main-street-medical-cannabis": {
+"name": "Main Street Medical Cannabis",
+"city": "Columbus",
+"lat": 39.956278,
+"lon": -82.915028,
+"street": "3111 E Main St, Columbus, OH 43209",
+"county": "Franklin",
+"min": 180,
+"mi": 149.7
+},
+"w:nar-cannabis-2": {
+"name": "Nar Cannabis - Delaware",
+"city": "Delaware",
+"lat": 40.26284,
+"lon": -83.066886,
+"street": "60 Coughlin Ln, Delaware, OH 43015",
+"county": "Delaware",
+"min": 140,
+"mi": 118.6
+},
+"w:nar-cannabis-columbus": {
+"name": "Nar Cannabis - Columbus",
+"city": "Columbus",
+"lat": 39.966245,
+"lon": -82.99179,
+"street": "350 E Long Street, Columbus, OH 43215",
+"county": "Franklin",
+"min": 172,
+"mi": 145.6
+},
+"w:nectar-4126": {
+"name": "Nectar - Bowling Green",
+"city": "Bowling Green",
+"lat": 41.359505,
+"lon": -83.6501,
+"street": "1011 S. Main Street, Bowling Green, OH 43402",
+"county": "Wood",
+"min": 31,
+"mi": 24.9
+},
+"w:nectar-4127": {
+"name": "Nectar - Euclid",
+"city": "Euclid",
+"lat": 41.58164,
+"lon": -81.534095,
+"street": "21100 St. Clair Ave, Euclid, OH 44117",
+"county": "Cuyahoga",
+"min": 146,
+"mi": 123.6
+},
+"w:nirvana-elyria": {
+"name": "Nirvana - Elyria",
+"city": "Elyria",
+"lat": 41.37995,
+"lon": -82.070207,
+"street": "914 Cleveland St Elyria, Ohio 44035, Elyria, OH 44035",
+"county": "Lorain",
+"min": 107,
+"mi": 90.9
+},
+"w:off-the-charts-dayton-2": {
+"name": "Off the Charts - Dayton",
+"city": "Dayton",
+"lat": 39.790576,
+"lon": -84.240813,
+"street": "3145 Salem Ave., Dayton, OH 45406",
+"county": "Montgomery",
+"min": 166,
+"mi": 148.7
+},
+"w:pure-ohio-wellness-dayton": {
+"name": "Pure Ohio Wellness - Dayton",
+"city": "Dayton",
+"lat": 39.819761,
+"lon": -84.201888,
+"street": "1875 Needmore Road, Dayton, OH 45414",
+"county": "Montgomery",
+"min": 159,
+"mi": 144.9
+},
+"w:ratio-cannabis-llc": {
+"name": "Ratio Cannabis",
+"city": "New Philadelphia",
+"lat": 40.49359,
+"lon": -81.46849,
+"street": "1145 W High Ave, New Philadelphia, OH 44663",
+"county": "Tuscarawas",
+"min": 193,
+"mi": 154.1
+},
+"w:roam-dispensary": {
+"name": "ROAM Dispensary",
+"city": "Seven Hills",
+"lat": 41.354203,
+"lon": -81.684019,
+"street": "7781 Broadview Rd, Seven Hills, OH 44131",
+"county": "Cuyahoga",
+"min": 137,
+"mi": 112.9
+},
+"w:seven-legendz-fountain-square-llc": {
+"name": "The Garden Dispensary - Sycamore",
+"city": "Montgomery",
+"lat": 39.239167,
+"lon": -84.349002,
+"street": "415 Vine St, Montgomery, OH 45242",
+"county": "Hamilton",
+"min": 219,
+"mi": 194.2
+},
+"w:shangri-la-cincinnati": {
+"name": "Shangri-La Cincinnati",
+"city": "Cincinnati",
+"lat": 39.108747,
+"lon": -84.598868,
+"street": "4505 W 8th St., Cincinnati, OH 45238",
+"county": "Hamilton",
+"min": 236,
+"mi": 203.9
+},
+"w:shangri-la-cleveland": {
+"name": "Shangri-La - Cleveland",
+"city": "Cleveland",
+"lat": 41.5183,
+"lon": -81.6509,
+"street": "4618 St. Clair Ave, Cleveland, OH 44103",
+"county": "Cuyahoga",
+"min": 136,
+"mi": 115.4
+},
+"w:shangri-la-monroe-west": {
+"name": "Shangri-La Monroe West",
+"city": "Monroe",
+"lat": 39.441677,
+"lon": -84.343905,
+"street": "100 Clarence F Warner Dr, Monroe, OH 45050",
+"county": "Butler",
+"min": 194,
+"mi": 173.8
+},
+"w:story-cannabis-dublin": {
+"name": "Story Cannabis Dublin",
+"city": "Dublin",
+"lat": 40.076156,
+"lon": -83.141065,
+"street": "6075 Emerald Pkwy, Dublin, OH 43016",
+"county": "Franklin",
+"min": 160,
+"mi": 122.8
+},
+"w:story-cleveland": {
+"name": "Story - Cleveland",
+"city": "Cleveland",
+"lat": 41.418985,
+"lon": -81.731367,
+"street": "6400 Brookpark Rd, Cleveland, OH 44129",
+"county": "Cuyahoga",
+"min": 126,
+"mi": 107.5
+},
+"w:story-forest-park-cincinnati": {
+"name": "Story Forest Park",
+"city": "Cincinnati",
+"lat": 39.30192,
+"lon": -84.52543,
+"street": "1233 Omniplex Dr, Cincinnati, OH 45240",
+"county": "Hamilton",
+"min": 214,
+"mi": 190.0
+},
+"w:story-massillon": {
+"name": "Story Massillon",
+"city": "Massillon",
+"lat": 40.7996,
+"lon": -81.49843,
+"street": "1930 Lincoln Way E., Massillon, OH 44646",
+"county": "Stark",
+"min": 179,
+"mi": 152.4
+},
+"w:supergood": {
+"name": "Supergood - Ravenna",
+"city": "Ravenna",
+"lat": 41.165155,
+"lon": -81.242405,
+"street": "554 N Chestnut, Ravenna, OH 44266",
+"county": "Portage",
+"min": 160,
+"mi": 138.0
+},
+"w:the-citizen-by-klutch-lorain": {
+"name": "Klutch Cannabis - Lorain",
+"city": "Lorain",
+"lat": 41.4221,
+"lon": -82.11986,
+"street": "5152 Grove Ave, Lorain, OH 44055",
+"county": "Lorain",
+"min": 102,
+"mi": 87.8
+},
+"w:the-garden-colerain-township": {
+"name": "The Garden Colerain Township",
+"city": "Cincinnati",
+"lat": 39.25198,
+"lon": -84.59697,
+"street": "9880-A Colerain Avenue, Cincinnati, OH 45251",
+"county": "Hamilton",
+"min": 220,
+"mi": 195.6
+},
+"w:the-garden-dispendary": {
+"name": "The Garden Dispensary - Camp Washington",
+"city": "Cincinnati",
+"lat": 39.135808,
+"lon": -84.537238,
+"street": "2927 Colerain Ave., Cincinnati, OH 45225",
+"county": "Hamilton",
+"min": 225,
+"mi": 198.9
+},
+"w:the-landing-berea": {
+"name": "The Landing - Berea",
+"city": "Berea",
+"lat": 41.37193,
+"lon": -81.88697,
+"street": "1085 W Bagley Rd., Berea, OH 44017",
+"county": "Cuyahoga",
+"min": 121,
+"mi": 100.0
+},
+"w:therapy-cannabis": {
+"name": "Therapy Cannabis - Cleveland",
+"city": "Cleveland",
+"lat": 41.470187,
+"lon": -81.784242,
+"street": "13429 Lakewood Heights Blv, Cleveland, OH 44107",
+"county": "Cuyahoga",
+"min": 125,
+"mi": 106.4
+},
+"w:therapy-cannabis-1": {
+"name": "Therapy Cannabis - Cincinnati",
+"city": "Cincinnati",
+"lat": 39.157678,
+"lon": -84.539838,
+"street": "3934 Spring Grove Ave, Cincinnati, OH 45223",
+"county": "Hamilton",
+"min": 225,
+"mi": 197.7
+},
+"w:trulieve-columbus": {
+"name": "Trulieve - Columbus Westerville",
+"city": "Westerville",
+"lat": 40.134875,
+"lon": -82.992543,
+"street": "8295 Sancus Blvd, Westerville, OH 43081",
+"county": "Franklin",
+"min": 156,
+"mi": 129.0
+},
+"w:trulieve-columbus-south-high-street": {
+"name": "Trulieve - Columbus South High Street - NOW OPEN!",
+"city": "Columbus",
+"lat": 39.949762,
+"lon": -82.998544,
+"street": "601 S High St, Columbus, OH 43215",
+"county": "Franklin",
+"min": 176,
+"mi": 142.3
+},
+"w:trulieve-of-zanesville": {
+"name": "Trulieve of Zanesville",
+"city": "Zanesville",
+"lat": 39.992022,
+"lon": -82.026025,
+"street": "3674 Maple Avenue, Zanesville, OH 43701",
+"county": "Muskingum",
+"min": 222,
+"mi": 181.9
+},
+"w:uplift-miamitown": {
+"name": "Uplift - Miamitown",
+"city": "Cleves",
+"lat": 39.206982,
+"lon": -84.708473,
+"street": "6175 Hamilton Cleves Rd, Cleves, OH 45002",
+"county": "Hamilton",
+"min": 227,
+"mi": 202.1
+},
+"w:uplift-milford": {
+"name": "UpLift - Milford",
+"city": "Milford",
+"lat": 39.16075,
+"lon": -84.27143,
+"street": "401 Rivers Edge Drive, Milford, OH 45150",
+"county": "Clermont",
+"min": 229,
+"mi": 202.2
+},
+"w:uplift-mount-orab": {
+"name": "UpLift - Mount Orab",
+"city": "Mount Orab",
+"lat": 39.04345,
+"lon": -83.92162,
+"street": "101 Mercy Blvd, Mount Orab, OH 45154",
+"county": "Brown",
+"min": 258,
+"mi": 226.2
+},
+"w:zen-leaf-antwerp": {
+"name": "Zen Leaf Antwerp",
+"city": "Antwerp",
+"lat": 41.179081,
+"lon": -84.747371,
+"street": "503 W River St, Antwerp, OH 45813",
+"county": "Paulding",
+"min": 90,
+"mi": 76.2
+},
+"w:zen-leaf-bowling-green": {
+"name": "Zen Leaf Bowling Green",
+"city": "Bowling Green",
+"lat": 41.39362,
+"lon": -83.65109,
+"street": "1155 N Main St, Bowling Green, OH 43402",
+"county": "Wood",
+"min": 29,
+"mi": 21.3
+},
+"w:zen-leaf-canton": {
+"name": "Zen Leaf - Canton",
+"city": "Canton",
+"lat": 40.83434,
+"lon": -81.38763,
+"street": "3224 Cleveland Ave NW, Canton, OH 44709",
+"county": "Stark",
+"min": 181,
+"mi": 155.6
+},
+"w:zen-leaf-cincinnati": {
+"name": "Zen Leaf - Cincinnati",
+"city": "Cincinnati",
+"lat": 39.216159,
+"lon": -84.473405,
+"street": "8420 Vine Street, Cincinnati, OH 45216",
+"county": "Hamilton",
+"min": 217,
+"mi": 192.3
+},
+"w:zen-leaf-dayton": {
+"name": "Zen Leaf - Dayton",
+"city": "Riverside",
+"lat": 39.770816,
+"lon": -84.106042,
+"street": "5604 Airway Rd, Riverside, OH 45431",
+"county": "Montgomery",
+"min": 171,
+"mi": 151.9
+},
+"d:amplify-bedford": {
+"name": "Amplify - Bedford",
+"city": "Bedford",
+"lat": 41.4081693,
+"lon": -81.5228451,
+"street": "22803 Rockside Rd, Bedford, OH 44146",
+"county": "Cuyahoga",
+"min": 143,
+"mi": 120.0
+},
+"d:amplify-columbus": {
+"name": "Amplify - Columbus",
+"city": "Columbus",
+"lat": 40.0648578,
+"lon": -82.8611598,
+"street": "5304 N Hamilton Rd, Columbus, OH 43230",
+"county": "Franklin",
+"min": 173,
+"mi": 144.6
+},
+"d:amplify-coventry": {
+"name": "Amplify - Cleveland Hts",
+"city": "Cleveland Heights",
+"lat": 41.5109597,
+"lon": -81.580314,
+"street": "1782 Coventry Rd, Cleveland Heights, OH 44118",
+"county": "Cuyahoga",
+"min": 143,
+"mi": 118.2
+},
+"d:amplify-eastlake-llc-dba-amplify": {
+"name": "Amplify Eastlake, LLC (dba Amplify)",
+"city": "Eastlake",
+"lat": 41.6422685,
+"lon": -81.4423765,
+"street": "34480 Vine St, Eastlake, OH 44095",
+"county": "Lake",
+"min": 155,
+"mi": 130.5
+},
+"d:amplify-pt-llc-dba-amplify": {
+"name": "Amplify PT (Painesville)",
+"city": "Painesville",
+"lat": 41.6871743,
+"lon": -81.29165180000001,
+"street": "2150 Mentor Ave, Painesville, OH 44077",
+"county": "Lake",
+"min": 171,
+"mi": 140.1
+},
+"d:ascend-cincinnati-ohio": {
+"name": "Ascend Dispensary - Cincinnati",
+"city": "Cincinnati",
+"lat": 39.1068452,
+"lon": -84.5052777,
+"street": "830 Reedy St, Cincinnati, OH 45202",
+"county": "Hamilton",
+"min": 230,
+"mi": 200.1
+},
+"d:ascend-englewood-ohio": {
+"name": "Ascend Dispensary - Englewood",
+"city": "Clayton",
+"lat": 39.856254,
+"lon": -84.3315051,
+"street": "7701 Hoke Rd, Clayton, OH 45315",
+"county": "Montgomery",
+"min": 166,
+"mi": 148.9
+},
+"d:ascend-lewis-center-ohio": {
+"name": "Ascend Dispensary - Lewis Center",
+"city": "Lewis Center",
+"lat": 40.1496877,
+"lon": -82.9556989,
+"street": "3812 E Powell Rd, Lewis Center, OH 43035",
+"county": "Delaware",
+"min": 158,
+"mi": 131.9
+},
+"d:athens-landing-dispensary": {
+"name": "The Landing - Athens",
+"city": "Athens",
+"lat": 39.3378901,
+"lon": -82.0658244,
+"street": "932 E State St, Athens, OH 45701",
+"county": "Athens",
+"min": 261,
+"mi": 218.9
+},
+"d:certified-reynoldsburg": {
+"name": "CERTIFIED Reynoldsburg",
+"city": "Reynoldsburg",
+"lat": 39.9453197,
+"lon": -82.7967839,
+"street": "7365 E Livingston Ave, Reynoldsburg, OH 43068",
+"county": "Franklin",
+"min": 185,
+"mi": 154.1
+},
+"d:culture-retail-partners-of-ohio-warren": {
+"name": "Commons Cannabis",
+"city": "Warren",
+"lat": 41.2776276,
+"lon": -80.84420109999999,
+"street": "4301 Mahoning Ave NW, Warren, OH 44483",
+"county": "Trumbull",
+"min": 180,
+"mi": 158.7
+},
+"d:debbies-dispensary-athens": {
+"name": "HWC Athens",
+"city": "Athens",
+"lat": 39.3034268,
+"lon": -82.1022918,
+"street": "544 Richland Ave, Athens, OH 45701",
+"county": "Athens",
+"min": 260,
+"mi": 221.0
+},
+"d:debbies-dispensary-jeffersonville": {
+"name": "HWC Jeffersonville",
+"city": "Jeffersonville",
+"lat": 39.654333,
+"lon": -83.536529,
+"street": "1122 McArthur Rd, Jeffersonville, OH 43128",
+"county": "Fayette",
+"min": 213,
+"mi": 151.5
+},
+"d:farmaceuticalrx-waterloo": {
+"name": "FRX Akron",
+"city": "Akron",
+"lat": 41.029076,
+"lon": -81.4937678,
+"street": "926 E Waterloo Rd, Akron, OH 44306",
+"county": "Summit",
+"min": 160,
+"mi": 138.7
+},
+"d:greenlight-ironton": {
+"name": "Greenlight Dispensary \u2013 Ironton",
+"city": "Ironton",
+"lat": 38.53661839999999,
+"lon": -82.6835064,
+"street": ", Ironton, OH 45638",
+"county": "Lawrence",
+"min": 317,
+"mi": 248.6
+},
+"d:greenlight-marietta": {
+"name": "Greenlight Dispensary \u2013 Marietta",
+"city": "Marietta",
+"lat": 39.41535200000001,
+"lon": -81.45484359999999,
+"street": ", Marietta, OH 45750",
+"county": "Washington",
+"min": 283,
+"mi": 235.9
+},
+"d:greenlight-south-point": {
+"name": "Greenlight Dispensary \u2013 South Point",
+"city": "South Point",
+"lat": 38.4125873,
+"lon": -82.52104159999999,
+"street": "211 Township Rd 1013, South Point, OH 45680",
+"county": "Lawrence",
+"min": 331,
+"mi": 261.6
+},
+"d:herbal-wellness-center": {
+"name": "HWC Jackson",
+"city": "Jackson",
+"lat": 39.0368658,
+"lon": -82.6199462,
+"street": "820 Veterans Dr, Jackson, OH 45640",
+"county": "Jackson",
+"min": 269,
+"mi": 208.0
+},
+"d:hive-keowee": {
+"name": "FarmaceuticalRX (Keowee)",
+"city": "Dayton",
+"lat": 39.7832759,
+"lon": -84.189526,
+"street": "1401 N Keowee St, Dayton, OH 45404",
+"county": "Montgomery",
+"min": 162,
+"mi": 147.0
+},
+"d:hive-new-paris": {
+"name": "Hive - New Paris",
+"city": "New Paris",
+"lat": 39.8569934,
+"lon": -84.7932918,
+"street": ", New Paris, OH 45347",
+"county": "Preble",
+"min": 197,
+"mi": 177.7
+},
+"d:hive-verity": {
+"name": "FarmaceuticalRX (Verity)",
+"city": "Middletown",
+"lat": 39.4993212,
+"lon": -84.4100012,
+"street": "Verity Pkwy, Middletown, OH 45044",
+"county": "Butler",
+"min": 197,
+"mi": 174.6
+},
+"d:hwc-fairfield": {
+"name": "HWC Fairfield",
+"city": "Fairfield",
+"lat": 39.3373754,
+"lon": -84.52726249999999,
+"street": "8760 Michael Ln, Fairfield, OH 45014",
+"county": "Butler",
+"min": 215,
+"mi": 189.6
+},
+"d:hwc-portsmouth": {
+"name": "HWC Portsmouth",
+"city": "Portsmouth",
+"lat": 38.7538709,
+"lon": -82.99198849999999,
+"street": "2543 Scioto Trail, Portsmouth, OH 45662",
+"county": "Scioto",
+"min": 290,
+"mi": 221.4
+},
+"d:klutch-columbus-oh": {
+"name": "Klutch Cannabis - Bethel",
+"city": "Columbus",
+"lat": 40.065773,
+"lon": -83.0943049,
+"street": "5429 Bethel Sawmill Center, Columbus, OH 43235",
+"county": "Franklin",
+"min": 165,
+"mi": 125.4
+},
+"d:leaf-relief-columbus": {
+"name": "Leaf Relief - Reynoldsburg",
+"city": "Columbus",
+"lat": 39.92343109999999,
+"lon": -82.83078069999999,
+"street": "2765 Brice Rd, Columbus, OH 43232",
+"county": "Franklin",
+"min": 183,
+"mi": 153.7
+},
+"d:liberty-clairsville": {
+"name": "Liberty (St. Clairsville)",
+"city": "St Clairsville",
+"lat": 40.0720644,
+"lon": -80.8542983,
+"street": "51710 National Rd E, St Clairsville, OH 43950",
+"county": "Belmont",
+"min": 267,
+"mi": 206.3
+},
+"d:liberty-marietta": {
+"name": "Liberty (Marietta)",
+"city": "Marietta",
+"lat": 39.4134632,
+"lon": -81.4469323,
+"street": "414 Greene St, Marietta, OH 45750",
+"county": "Washington",
+"min": 281,
+"mi": 235.3
+},
+"d:liberty-norwalk": {
+"name": "Liberty (Norwalk)",
+"city": "Norwalk",
+"lat": 41.27213,
+"lon": -82.609674,
+"street": "383 Milan Ave, Norwalk, OH 44857",
+"county": "Huron",
+"min": 78,
+"mi": 64.1
+},
+"d:mavuno-of-athens-detroit": {
+"name": "Mavuno of Cleveland",
+"city": "Cleveland",
+"lat": 41.4851559,
+"lon": -81.7266028,
+"street": "5808 Detroit Ave, Cleveland, OH 44102",
+"county": "Cuyahoga",
+"min": 130,
+"mi": 110.2
+},
+"d:n2b-ohio": {
+"name": "Zips Dispensary - Central Parkway",
+"city": "Cincinnati",
+"lat": 39.1168797,
+"lon": -84.52311809999999,
+"street": "1801 Central Pkwy, Cincinnati, OH 45214",
+"county": "Hamilton",
+"min": 229,
+"mi": 201.0
+},
+"d:ohiocannabisco-dublin": {
+"name": "Dublin - Ohio Cannabis Co. ",
+"city": "Dublin",
+"lat": 40.088825,
+"lon": -83.09084899999999,
+"street": "2780 Tuller Pkwy, Dublin, OH 43017",
+"county": "Franklin",
+"min": 163,
+"mi": 132.0
+},
+"d:piqua-ohio": {
+"name": "Ascend Dispensary - Piqua",
+"city": "Piqua",
+"lat": 40.1504445,
+"lon": -84.2159338,
+"street": "1206 Recker Rd, Piqua, OH 45356",
+"county": "Miami",
+"min": 133,
+"mi": 120.8
+},
+"d:sandusky-ohio": {
+"name": "Ascend Dispensary - Sandusky",
+"city": "Sandusky",
+"lat": 41.3961536,
+"lon": -82.6525218,
+"street": "6019 Milan Rd, Sandusky, OH 44870",
+"county": "Erie",
+"min": 75,
+"mi": 60.6
+},
+"d:southern-ohio-botanicals": {
+"name": "Southern Ohio Botanicals - Waverly",
+"city": "Waverly",
+"lat": 39.1688123,
+"lon": -82.976249,
+"street": "15451 US-23, Waverly, OH 45690",
+"county": "Pike",
+"min": 247,
+"mi": 191.4
+},
+"d:southern-ohio-botanicals-portsmouth": {
+"name": "Southern Ohio Botanicals - Portsmouth",
+"city": "Portsmouth",
+"lat": 38.7317431,
+"lon": -82.9976742,
+"street": ", Portsmouth, OH 45662",
+"county": "Scioto",
+"min": 294,
+"mi": 223.0
+},
+"d:story-steelyard-commons-ch28-ohio-llc": {
+"name": "Story Steelyard Commons",
+"city": "Cleveland",
+"lat": 41.4652007,
+"lon": -81.6889205,
+"street": "3270 Steelyard Dr, Cleveland, OH 44109",
+"county": "Cuyahoga",
+"min": 132,
+"mi": 111.1
+},
+"d:sycamore-township-cincinnati": {
+"name": "The Garden Sycamore",
+"city": "Cincinnati",
+"lat": 39.2588533,
+"lon": -84.3415904,
+"street": "10793 Montgomery Rd, Cincinnati, OH 45242",
+"county": "Hamilton",
+"min": 217,
+"mi": 192.9
+},
+"d:terrasana-livingston": {
+"name": "Terrasana - Livingston",
+"city": "Columbus",
+"lat": 39.948109,
+"lon": -82.944648,
+"street": "1971 E Livingston Ave, Columbus, OH 43209",
+"county": "Franklin",
+"min": 176,
+"mi": 148.8
+},
+"d:terrasana-middletown": {
+"name": "Terrasana - Middletown",
+"city": "Middletown",
+"lat": 39.4971372,
+"lon": -84.3354902,
+"street": "3616 S Dixie Hwy, Middletown, OH 45005",
+"county": "Warren",
+"min": 190,
+"mi": 170.3
+},
+"d:terrasana-parma": {
+"name": "Terrasana - Parma",
+"city": "Parma",
+"lat": 41.4180547,
+"lon": -81.7670811,
+"street": "11575 Brookpark Rd, Parma, OH 44130",
+"county": "Cuyahoga",
+"min": 123,
+"mi": 105.3
+},
+"d:the-forest-cleveland-heights": {
+"name": "The Forest Cleveland Heights",
+"city": "Cleveland",
+"lat": 41.4998183,
+"lon": -81.5649007,
+"street": "2203 Lee Rd, Cleveland, OH 44118",
+"county": "Cuyahoga",
+"min": 145,
+"mi": 118.8
+},
+"d:the-forest-lakewood": {
+"name": "The Forest Lakewood",
+"city": "Lakewood",
+"lat": 41.48133350000001,
+"lon": -81.8274388,
+"street": "18605 Detroit Ave, Lakewood, OH 44107",
+"county": "Cuyahoga",
+"min": 123,
+"mi": 104.7
+},
+"d:the-mothership-cannabis-dispensary": {
+"name": "The Mothership Cannabis Dispensary",
+"city": "Streetsboro",
+"lat": 41.2397056,
+"lon": -81.3416616,
+"street": "9156 OH-14, Streetsboro, OH 44241",
+"county": "Portage",
+"min": 148,
+"mi": 130.1
+},
+"d:the-vault-medrec": {
+"name": "The Vault (Med/Rec)",
+"city": "Zanesville",
+"lat": 39.8979346,
+"lon": -82.033946,
+"street": "2600 Maysville Pike, Zanesville, OH 43701",
+"county": "Muskingum",
+"min": 232,
+"mi": 187.2
+},
+"d:theherbcellar-wellington": {
+"name": "The Herb Cellar - Wellington",
+"city": "Wellington",
+"lat": 41.1694875,
+"lon": -82.21532180000001,
+"street": "136 Taylor St, Wellington, OH 44090",
+"county": "Lorain",
+"min": 112,
+"mi": 87.3
+},
+"d:trulieve-findlay": {
+"name": "Trulieve - Findlay",
+"city": "Findlay",
+"lat": 41.0391283,
+"lon": -83.6502309,
+"street": ", Findlay, OH 45840",
+"county": "Hancock",
+"min": 54,
+"mi": 45.9
+},
+"d:woodward-fine-cannabis-dispensary-columbus": {
+"name": "Woodward - Columbus",
+"city": "Columbus",
+"lat": 39.9735509,
+"lon": -83.1489132,
+"street": "5440 Fisher Rd, Columbus, OH 43228",
+"county": "Franklin",
+"min": 172,
+"mi": 131.7
+},
+"w:ayr-cannabis-dispensary-parma-heights": {
+"name": "AYR Cannabis Dispensary - Parma Heights",
+"city": "Parma Heights",
+"lat": 41.38345,
+"lon": -81.77541,
+"street": "6555 Pearl Road, Parma Heights, OH 44130",
+"county": "Cuyahoga",
+"min": 127,
+"mi": 107.8
+},
+"w:columbia-care-dayton": {
+"name": "Columbia Care - Dayton",
+"city": "Dayton",
+"lat": 39.756601,
+"lon": -84.181823,
+"street": "333 Wayne Avenue, Dayton, OH 45410",
+"county": "Montgomery",
+"min": 166,
+"mi": 149.1
+},
+"w:columbia-care-logan": {
+"name": "Columbia Care - Logan",
+"city": "Logan",
+"lat": 39.54026,
+"lon": -82.413047,
+"street": "245 West Main Street, Logan, OH 43138",
+"county": "Hocking",
+"min": 230,
+"mi": 193.7
+},
+"w:columbia-care-monroe": {
+"name": "Columbia Care - Monroe",
+"city": "Monroe",
+"lat": 39.454535,
+"lon": -84.353649,
+"street": "300 North Main Street, Monroe, OH 45050",
+"county": "Butler",
+"min": 195,
+"mi": 173.2
+},
+"w:gleaf-warren": {
+"name": "gLeaf - Warren",
+"city": "Warren",
+"lat": 41.221236,
+"lon": -80.782379,
+"street": "2932 Youngstown Rd SE, Warren, OH 44484",
+"county": "Trumbull",
+"min": 185,
+"mi": 160.1
+},
+"w:greenleaf-apothecary-akron": {
+"name": "The Botanist - Akron",
+"city": "Akron",
+"lat": 41.08309,
+"lon": -81.514081,
+"street": "46 S Summit St, Akron, OH 44308",
+"county": "Summit",
+"min": 156,
+"mi": 135.0
+},
+"w:greenleaf-apothecary-canton": {
+"name": "The Botanist - Canton",
+"city": "Canton",
+"lat": 40.754087,
+"lon": -81.402496,
+"street": "3840 Greentree SW, Canton, OH 44706",
+"county": "Stark",
+"min": 187,
+"mi": 160.4
+},
+"w:greenleaf-apothecary-columbus": {
+"name": "The Botanist - Columbus",
+"city": "Columbus",
+"lat": 39.971471,
+"lon": -83.005755,
+"street": "115 Vine St, Columbus, OH 43215",
+"county": "Franklin",
+"min": 172,
+"mi": 140.2
+},
+"w:herbal-wellness-center-columbus": {
+"name": "Herbal Wellness Center Columbus",
+"city": "Columbus",
+"lat": 39.956921,
+"lon": -82.919772,
+"street": "2950 E Main Street, Columbus, OH 43209",
+"county": "Franklin",
+"min": 180,
+"mi": 150.0
+},
+"w:italian-herbs-geneva": {
+"name": "Italian Herbs - Geneva",
+"city": "Geneva",
+"lat": 41.860872,
+"lon": -80.946769,
+"street": "5316 Lake Road East, Geneva, OH 44041",
+"county": "Ashtabula",
+"min": 201,
+"mi": 166.2
+},
+"w:leaf-relief-1": {
+"name": "Leaf Relief - Austintown - NOW OPEN",
+"city": "Austintown",
+"lat": 41.1162,
+"lon": -80.7688,
+"street": "5511 Silica rd, Austintown, OH 44515",
+"county": "Mahoning",
+"min": 185,
+"mi": 164.1
+},
+"w:story-columbus-161": {
+"name": "Story Columbus 161",
+"city": "Columbus",
+"lat": 40.08791,
+"lon": -82.98368,
+"street": "1264 E Dublin Granville Road, Columbus, OH 43229",
+"county": "Franklin",
+"min": 163,
+"mi": 137.2
+},
+"w:the-botanist-solon": {
+"name": "The Botanist - Solon",
+"city": "Solon",
+"lat": 41.38608,
+"lon": -81.443881,
+"street": "33113 Aurora Rd, Solon, OH 44139",
+"county": "Cuyahoga",
+"min": 148,
+"mi": 124.9
+},
+"w:the-botanist-wickliffe-cleveland": {
+"name": "The Botanist - Wickliffe",
+"city": "Wickliffe",
+"lat": 41.616209,
+"lon": -81.461767,
+"street": "30133 Euclid Avenue, Wickliffe, OH 44092",
+"county": "Lake",
+"min": 154,
+"mi": 128.5
+},
+"d:ayr-oh-dayton": {
+"name": "AYR - Dayton",
+"city": "Dayton",
+"lat": 39.7693918,
+"lon": -84.12071279999999,
+"street": "4918 Airway Rd, Dayton, OH 45431",
+"county": "Montgomery",
+"min": 170,
+"mi": 151.1
+},
+"j:6013": {
+"name": "RISE Dispensaries Cleveland Pearl - Adult Use",
+"city": "Cleveland",
+"lat": 41.420353,
+"lon": -81.7272471,
+"street": "5100 Pearl Rd., Cleveland, OH 44129",
+"county": "Cuyahoga",
+"min": 126,
+"mi": 107.7
+},
+"j:6098": {
+"name": "Consume Oxford (ADULT USE)",
+"city": "Oxford",
+"lat": 39.490565,
+"lon": -84.72087,
+"street": "3620 Southpointe Parkway, Oxford, OH 45056",
+"county": "Butler",
+"min": 228,
+"mi": 194.8
+},
+"j:6256": {
+"name": "Consume Cincinnati (ADULT USE)",
+"city": "Cincinnati",
+"lat": 39.0729693,
+"lon": -84.3239644,
+"street": "8320 Beechmont Avenue, Cincinnati, OH 45255",
+"county": "Hamilton",
+"min": 236,
+"mi": 209.5
+},
+"j:6472": {
+"name": "BEYOND / HELLO - Mansfield (REC)",
+"city": "Mansfield",
+"lat": 40.7177222,
+"lon": -82.5464404,
+"street": "1515 Lexington Avenue, Mansfield, OH 44907",
+"county": "Richland",
+"min": 140,
+"mi": 119.6
+},
+"j:6501": {
+"name": "Consume Alliance (ADULT USE)",
+"city": "Alliance",
+"lat": 40.9016471,
+"lon": -81.1424639,
+"street": "2160 W State Street, Alliance, OH 44601",
+"county": "Stark",
+"min": 194,
+"mi": 159.6
+},
+"j:7125": {
+"name": "Consume Ashtabula (ADULT USE)",
+"city": "Ashtabula",
+"lat": 41.8824054,
+"lon": -80.7472402,
+"street": "2202 Metcalf Dr, Ashtabula, OH 44004",
+"county": "Ashtabula",
+"min": 204,
+"mi": 174.1
+},
+"w:ayr-cannabis-dispensary-akron": {
+"name": "Ayr Cannabis Dispensary - Akron",
+"city": "Akron",
+"lat": 41.063118,
+"lon": -81.439615,
+"street": "10 Canton Rd, Akron, OH 44312",
+"county": "Summit",
+"min": 162,
+"mi": 139.4
+},
+"w:ayr-lewis-center": {
+"name": "AYR Lewis Center",
+"city": "Columbus",
+"lat": 40.15168,
+"lon": -82.99777,
+"street": "8990 South Old State Rd, Columbus, OH 43035",
+"county": "Delaware",
+"min": 154,
+"mi": 127.8
+},
+"w:ayr-niles": {
+"name": "Ayr - Niles",
+"city": "Niles",
+"lat": 41.20261,
+"lon": -80.73733,
+"street": "1212 Youngstown Warren Rd, Niles, OH 44446",
+"county": "Trumbull",
+"min": 190,
+"mi": 162.9
+},
+"w:ayr-streetsboro": {
+"name": "AYR - Streetsboro",
+"city": "Streetsboro",
+"lat": 41.253365,
+"lon": -81.364208,
+"street": "9800 State Rd 14 St 2, Streetsboro, OH 44241",
+"county": "Portage",
+"min": 146,
+"mi": 128.9
+},
+"w:ayr-wellness-goshen": {
+"name": "AYR Wellness - Goshen",
+"city": "Goshen",
+"lat": 39.230624,
+"lon": -84.163074,
+"street": "6722 OH-132, Goshen, OH 45122",
+"county": "Clermont",
+"min": 229,
+"mi": 191.4
+},
+"w:ayr-wellness-woodmere": {
+"name": "AYR Wellness - Woodmere",
+"city": "Woodmere",
+"lat": 41.461844,
+"lon": -81.481454,
+"street": "27900 Chagrin Boulevard, Woodmere, OH 44122",
+"county": "Cuyahoga",
+"min": 145,
+"mi": 122.6
+},
+"w:beyond-hello-cincinnati": {
+"name": "Beyond Hello - Cincinnati",
+"city": "Cincinnati",
+"lat": 39.10542,
+"lon": -84.28372,
+"street": "693 Old State Rte 74, Cincinnati, OH 45245",
+"county": "Clermont",
+"min": 233,
+"mi": 206.5
+},
+"w:beyond-hello-oxford": {
+"name": "Beyond Hello - Oxford",
+"city": "Oxford",
+"lat": 39.52007,
+"lon": -84.75903,
+"street": "5280 College Corner Pike, Oxford, OH 45056",
+"county": "Butler",
+"min": 229,
+"mi": 195.4
+},
+"w:beyond-hello-parma": {
+"name": "Beyond Hello - Parma",
+"city": "Parma",
+"lat": 41.378513,
+"lon": -81.733437,
+"street": "6891 Ridge Rd, Parma, OH 44129",
+"county": "Cuyahoga",
+"min": 132,
+"mi": 110.8
+},
+"w:beyond-hello-springdale": {
+"name": "Beyond Hello - Northern Cincinnati",
+"city": "Springdale",
+"lat": 39.30076,
+"lon": -84.484388,
+"street": "12140 Springfield Pike, Springdale, OH 45246",
+"county": "Hamilton",
+"min": 211,
+"mi": 188.0
+},
+"w:beyond-hello-toledo": {
+"name": "Beyond Hello - Toledo",
+"city": "Toledo",
+"lat": 41.65299,
+"lon": -83.62734,
+"street": "3534 Dorr St., Toledo, OH 43607",
+"county": "Lucas",
+"min": 10,
+"mi": 4.9
+},
+"w:rise-cleveland": {
+"name": "RISE Dispensary Cleveland",
+"city": "Cleveland",
+"lat": 41.499392,
+"lon": -81.682089,
+"street": "1222 Prospect Avenue, Cleveland, OH 44115",
+"county": "Cuyahoga",
+"min": 133,
+"mi": 113.6
+},
+"w:rise-lakewood-madison": {
+"name": "RISE Dispensary Lakewood on Madison",
+"city": "Lakewood",
+"lat": 41.47688,
+"lon": -81.770381,
+"street": "11818 Madison Ave, Lakewood, OH 44107",
+"county": "Cuyahoga",
+"min": 126,
+"mi": 108.0
+},
+"w:rise-lorain": {
+"name": "RISE Dispensary Lorain",
+"city": "Lorain",
+"lat": 41.41875,
+"lon": -82.201218,
+"street": "1920 Cooper Foster Park Road, Lorain, OH 44053",
+"county": "Lorain",
+"min": 101,
+"mi": 84.9
+},
+"w:rise-toledo": {
+"name": "RISE Dispensary Toledo",
+"city": "Toledo",
+"lat": 41.6916,
+"lon": -83.620496,
+"street": "3157 W Sylvania Ave, Toledo, OH 43613",
+"county": "Lucas",
+"min": 10,
+"mi": 5.9
+},
+"jc:bear-river-dispensary": {
+"name": "Bear River Dispensary",
+"city": "Delaware",
+"lat": 40.298637674614,
+"lon": -83.048739229646,
+"street": "26 Moore St, Delaware, OH 43015",
+"county": "Delaware",
+"min": 137,
+"mi": 116.5
+},
+"jc:bloom-akron-dispensary": {
+"name": "Bloom Akron Dispensary",
+"city": "Akron",
+"lat": 41.087695356895,
+"lon": -81.491025777163,
+"street": "737 E North St, Akron, OH 44305",
+"county": "Summit",
+"min": 156,
+"mi": 134.3
+},
+"jc:bloom-west-columbus-dispensary": {
+"name": "Bloom West Columbus Dispensary",
+"city": "Columbus",
+"lat": 39.925857619604,
+"lon": -83.117526923627,
+"street": "1361 Georgesville Rd, Columbus, OH 43228",
+"county": "Franklin",
+"min": 172,
+"mi": 133.5
+},
+"jc:certified-dispensary-columbus": {
+"name": "CERTIFIED Dispensary Columbus",
+"city": "Columbus",
+"lat": 40.012667798365,
+"lon": -82.993586784512,
+"street": "2375 Silver Dr, Columbus, OH 43211",
+"county": "Franklin",
+"min": 167,
+"mi": 141.9
+},
+"jc:curaleaf-cannabis-dispensary-new-albany": {
+"name": "Curaleaf Cannabis Dispensary New Albany",
+"city": "Westerville",
+"lat": 40.092257663352,
+"lon": -82.849031616639,
+"street": "6500 N Hamilton Rd, Westerville, OH 43081",
+"county": "Franklin",
+"min": 171,
+"mi": 143.7
+},
+"jc:klutch-cannabis-canton": {
+"name": "Klutch Cannabis - Canton",
+"city": "Canton",
+"lat": 40.800155825309,
+"lon": -81.370355598351,
+"street": "401 Cherry Ave NE, Canton, OH 44702",
+"county": "Stark",
+"min": 183,
+"mi": 157.5
+},
+"w:saphyre-dispensary": {
+"name": "Saphyre Dispensary",
+"city": "Columbus",
+"lat": 40.059285,
+"lon": -82.906125,
+"street": "4066 Morse Road, Columbus, OH 43230",
+"county": "Franklin",
+"min": 168,
+"mi": 142.1
+},
+"w:story-of-cincinnati": {
+"name": "Story Cincinnati",
+"city": "Cincinnati",
+"lat": 39.15178,
+"lon": -84.442,
+"street": "3950 Edwards Rd., Cincinnati, OH 45209",
+"county": "Hamilton",
+"min": 224,
+"mi": 198.5
+},
+"w:story-of-coshocton": {
+"name": "Story Coshocton",
+"city": "Coshocton",
+"lat": 40.274545,
+"lon": -81.869271,
+"street": "115 N 2nd Street, Coshocton, OH 43812",
+"county": "Coshocton",
+"min": 213,
+"mi": 161.4
+},
+"w:trulieve-cincinnati": {
+"name": "Trulieve - Cincinnati",
+"city": "Cincinnati",
+"lat": 39.116899,
+"lon": -84.43794,
+"street": "3528 Columbia Pkwy, Cincinnati, OH 45226",
+"county": "Hamilton",
+"min": 232,
+"mi": 201.5
+},
+"w:trullieve-lorain": {
+"name": "Trulieve - Lorain",
+"city": "Lorain",
+"lat": 41.41403,
+"lon": -82.23942,
+"street": "7420 Oak Point Rd Suite C, Lorain, OH 44053",
+"county": "Lorain",
+"min": 99,
+"mi": 82.8
+},
+"jc:bloom-medicinals-seven-mile": {
+"name": "Bloom Medicinals - Seven Mile",
+"city": "Seven Mile",
+"lat": 39.480056,
+"lon": -84.5518916,
+"street": "403 South Main Street, Seven Mile, OH 45062",
+"county": "Butler",
+"min": 214,
+"mi": 184.5
+},
+"jc:shangri-la-monroe-superstore": {
+"name": "Shangri-La - Monroe Superstore",
+"city": "Monroe",
+"lat": 39.4432691,
+"lon": -84.363365,
+"street": "211 Brooks Dr, Monroe, OH 45050",
+"county": "Butler",
+"min": 196,
+"mi": 175.0
+},
+"d:ohio-valley-natural-relief": {
+"name": "Greenlight Dispensary \u2013 Wintersville",
+"city": "Wintersville",
+"lat": 40.39036300000001,
+"lon": -80.7231958,
+"street": "840 Canton Rd, Wintersville, OH 43953",
+"county": "Jefferson",
+"min": 256,
+"mi": 204.3
+},
+"d:the-forest-sandusky": {
+"name": "Greenlight Dispensary - Sandusky",
+"city": "Sandusky",
+"lat": 41.40657580000001,
+"lon": -82.6614719,
+"street": "5020 Milan Rd, Sandusky, OH 44870",
+"county": "Erie",
+"min": 76,
+"mi": 60.9
+},
+"d:the-forest-springfield": {
+"name": "Greenlight Dispensary - Springfield",
+"city": "Springfield",
+"lat": 39.9237124,
+"lon": -83.7763102,
+"street": "2140 E Main St, Springfield, OH 45503",
+"county": "Clark",
+"min": 177,
+"mi": 128.2
+},
+"w:greenlight-columbus": {
+"name": "Greenlight - Columbus",
+"city": "Columbus",
+"lat": 39.995799,
+"lon": -82.930827,
+"street": "1243 N Cassady Ave, Columbus, OH 43219",
+"county": "Franklin",
+"min": 173,
+"mi": 146.6
+},
+"w:greenlight-marengo": {
+"name": "Greenlight - Marengo",
+"city": "Marengo",
+"lat": 40.38521,
+"lon": -82.828712,
+"street": "876 State Rte 61, Marengo, OH 43334",
+"county": "Morrow",
+"min": 145,
+"mi": 122.0
+},
+"d:certified-columbus": {
+"name": "CERTIFIED Columbus",
+"city": "Columbus",
+"lat": 40.01224819999999,
+"lon": -82.9936417,
+"street": "2375 Silver Dr, Columbus, OH 43211",
+"county": "Franklin",
+"min": 168,
+"mi": 142.0
+},
+"d:klutch-canton-oh": {
+"name": "Klutch Cannabis - Canton",
+"city": "Canton",
+"lat": 40.799983,
+"lon": -81.37061609999999,
+"street": "401 Cherry Ave NE, Canton, OH 44702",
+"county": "Stark",
+"min": 183,
+"mi": 157.4
+},
+"d:shangri-la-monroe-warren-county": {
+"name": "Shangri-La Monroe SuperStore (Warren County)",
+"city": "Monroe",
+"lat": 39.4407453,
+"lon": -84.3281701,
+"street": "211 Brooks Dr, Monroe, OH 45050",
+"county": "Warren",
+"min": 194,
+"mi": 173.8
+}
+}
